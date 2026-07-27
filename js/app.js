@@ -364,13 +364,10 @@ function sourceFallbackLinks(row) {
 }
 
 function sourceLinksFor(row, kind) {
-  // Exact join: explicit Source IDs column (semicolon-separated, 'NONE' = no sources)
-  const explicitIds = String(row['Source IDs'] || '').trim();
-  if (explicitIds) {
-    if (/^none$/i.test(explicitIds)) return [];
+  const linksFromSourceIds = (sourceIds) => {
     const byId = new Map(D.sources().map(s => [String(s['Source ID'] || '').trim(), s]));
     const seen = new Set();
-    const links = explicitIds.split(/[;,]/).map(t => t.trim()).filter(Boolean)
+    return String(sourceIds || '').split(/[;,]/).map(t => t.trim()).filter(Boolean)
       .map(id => byId.get(id))
       .filter(s => s && s.URL && !seen.has(s.URL) && seen.add(s.URL))
       .map(s => ({
@@ -378,12 +375,28 @@ function sourceLinksFor(row, kind) {
         label: s['Source type'] || s.Allocator || 'source',
         title: s['Title / publication'] || s.URL
       }));
+  };
+  // Exact join: explicit Source IDs column (semicolon-separated, 'NONE' = no sources)
+  const explicitIds = String(row['Source IDs'] || '').trim();
+  if (explicitIds) {
+    if (/^none$/i.test(explicitIds)) return [];
+    const links = linksFromSourceIds(explicitIds);
     if (links.length) return links;
   }
   if (row['Source URL']) {
     return [{ url: row['Source URL'], label: row['Source (short)'] || 'source' }];
   }
   const vehicleName = row['Fund / Vehicle / Deal name'] || row['Fund / Vehicle'] || '';
+  if (kind === 'fund' && vehicleName) {
+    const vehicleKey = searchText(vehicleName);
+    const inheritedIds = D.commitments()
+      .filter(c => searchText(c['Fund / Vehicle / Client'] || c['Fund / Vehicle / Deal name']) === vehicleKey)
+      .map(c => c['Source IDs'])
+      .filter(Boolean)
+      .join(';');
+    const inheritedLinks = linksFromSourceIds(inheritedIds);
+    if (inheritedLinks.length) return inheritedLinks;
+  }
   const fallbackLinks = sourceFallbackLinks(row);
   if (fallbackLinks.length) return fallbackLinks;
   const sourceRows = D.sources().filter(s => s.URL);

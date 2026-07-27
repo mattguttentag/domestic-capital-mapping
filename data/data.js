@@ -7088,7 +7088,7 @@ const DATASET = {
     "Allocator type": "Public PF (via mgr)",
     "Commitment type": "Fund LP / unlisted equity holding",
     "GP or counterparty": "Virunga Africa Fund",
-    "Fund / Vehicle / Client": "Virunga Africa Fund 1",
+    "Fund / Vehicle / Client": "Virunga Africa Fund I",
     "Asset class": "Private Equity / growth equity",
     "Geographic focus": "Africa",
     "Vintage / Year": 2025,
@@ -7097,12 +7097,12 @@ const DATASET = {
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Confidence": "H",
-    "Notes": "GEPF 2025 AFS annexure lists Virunga Africa Fund 1 under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
+    "Notes": "GEPF 2025 AFS annexure lists Virunga Africa Fund I under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable. Normalized from annexure numeral style \"Fund 1\" to dashboard style \"Fund I\".",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
-    "Fund / Vehicle / Deal name": "Virunga Africa Fund 1"
+    "Fund / Vehicle / Deal name": "Virunga Africa Fund I"
   },
   {
     "Allocator (institution)": "GEPF (via PIC)",
@@ -12724,12 +12724,12 @@ const DATASET = {
     "Fund size (USD m)": 250,
     "Asset class": "Private equity / growth / multi-sector",
     "Geographic focus": "Pan-Africa",
-    "African PF/SWF LPs (count)": 1,
-    "Named African PF/SWF LPs": "RSSB (Rwanda Social Security Board) - anchor investor (commitment amount not separately disclosed)",
+    "African PF/SWF LPs (count)": 2,
+    "Named African PF/SWF LPs": "RSSB (Rwanda Social Security Board) - anchor investor (commitment amount not separately disclosed); GEPF (via PIC) - 2025 annexure fair-value holding",
     "DFI LPs (count)": 1,
     "Named DFI LPs": "Qatar Investment Authority (QIA)",
     "Other named LPs": "Not disclosed",
-    "Co-investor pattern note": "KIFC/RSSB launch announcement names QIA and RSSB as the two anchor/cornerstone investors in the USD 250m pan-African fund. Managed by Admaius and domiciled in KIFC.",
+    "Co-investor pattern note": "KIFC/RSSB launch announcement names QIA and RSSB as the two anchor/cornerstone investors in the USD 250m pan-African fund. Managed by Admaius and domiciled in KIFC. GEPF 2025 AFS annexures separately disclose GEPF/PIC exposure to the same vehicle, recorded in the commitments table as a fair-value holding.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Healthcare; Education; Digital / Technology; Financial Inclusion / Financial Services; Multi-Sector",
     "Investment approach": "Fund LP"
@@ -13718,23 +13718,6 @@ const DATASET = {
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Real Estate",
     "Sector / thematic focus": "Affordable Housing",
-    "Investment approach": "Fund LP"
-  },
-  {
-    "Fund / Vehicle": "Virunga Africa Fund 1",
-    "Manager / GP": "Virunga Africa Fund",
-    "Vintage": 2025,
-    "Fund size (USD m)": "2025 GEPF annexure fair value disclosed",
-    "Asset class": "Private Equity / growth equity",
-    "Geographic focus": "Africa",
-    "African PF/SWF LPs (count)": 1,
-    "Named African PF/SWF LPs": "GEPF (via PIC)",
-    "DFI LPs (count)": "unknown",
-    "Named DFI LPs": null,
-    "Other named LPs": null,
-    "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
-    "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
     "Investment approach": "Fund LP"
   },
   {
@@ -16092,11 +16075,11 @@ const DATASET = {
   {
     "Sheet": "Commitments Database",
     "Original row": "added 2026-07-27",
-    "Vehicle / entity": "Virunga Africa Fund 1",
+    "Vehicle / entity": "Virunga Africa Fund I",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
     "Audit confidence": "Include",
-    "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
+    "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding; dashboard vehicle name normalized from Fund 1 to Fund I.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
   {

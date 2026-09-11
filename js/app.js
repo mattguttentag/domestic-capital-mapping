@@ -739,7 +739,7 @@ function renderOverview() {
       <td class="num">${n}</td>
       <td style="width:120px">
         <div style="height:8px;background:#e4e8f0;border-radius:4px;overflow:hidden">
-          <div style="height:100%;width:${Math.round(n/topAlloc[0][1]*100)}%;background:#1e7b5e;border-radius:4px"></div>
+          <div style="height:100%;width:${Math.round(n/topAlloc[0][1]*100)}%;background:var(--teal);border-radius:4px"></div>
         </div>
       </td>
     </tr>`
@@ -764,7 +764,7 @@ function renderOverview() {
       byFocus[k] = (byFocus[k] || 0) + 1;
     });
   });
-  renderBreakdownTable('focus-breakdown', byFocus, { total: Math.max(...Object.values(byFocus), 1), barColor: '#1e7b5e' });
+  renderBreakdownTable('focus-breakdown', byFocus, { total: Math.max(...Object.values(byFocus), 1), barColor: '#1a7fa8' });
 
   const byApproach = {};
   comms.forEach(r => {
@@ -1272,7 +1272,7 @@ function renderDFIChart() {
     type: 'bar',
     data: {
       labels,
-      datasets: [{ data: vals, backgroundColor: '#1e7b5e', borderRadius: 4, borderSkipped: false }]
+      datasets: [{ data: vals, backgroundColor: '#1a7fa8', borderRadius: 4, borderSkipped: false }]
     },
     options: {
       indexAxis: 'y',

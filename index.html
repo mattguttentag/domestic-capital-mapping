@@ -4,7 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>African PF &amp; SWF Capital Mapping</title>
-<link rel="stylesheet" href="css/style.css?v=20260617-entity-filters">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=20260911-gfa-no-logo">
 <script>
 window.goatcounter = {
     path: function(path) {
@@ -20,10 +23,13 @@ window.goatcounter = {
 <body>
 
 <header id="app-header">
+  <div class="header-copy">
+  <p class="header-eyebrow">Domestic Capital Mapping</p>
   <h1>African Pension Fund and Sovereign Wealth Fund <span>Alternative Asset Mapping</span></h1>
+  </div>
 </header>
 
-<nav id="tab-bar">
+<nav id="tab-bar" aria-label="Dashboard views">
   <button class="tab-btn active" data-tab="overview">Overview</button>
   <button class="tab-btn" data-tab="institutions">Institutions</button>
   <button class="tab-btn" data-tab="commitments">Commitments</button>
@@ -758,7 +764,7 @@ window.goatcounter = {
     <section class="card about-card">
       <div class="section-title">About the Dataset</div>
       <p>This dashboard maps publicly disclosed alternative-asset activity by African pension funds and sovereign wealth funds. It is meant to make a scattered market easier to see: which institutions are allocating, which funds or vehicles they are backing, and where DFIs, foundations, banks, insurers, and other catalytic investors appear alongside them.</p>
-      <p>The data was assembled from public reports, press releases, fund announcements, DFI disclosures, regulator material, and market research available as of May 2026. It focuses on named or well-evidenced participation in private equity, venture capital, infrastructure, private credit, fund-of-funds, direct equity, platform equity, and related vehicles that mobilise long-term domestic capital.</p>
+      <p>The dataset is updated using weekly web scrapes of public reports, press releases, fund announcements, DFI disclosures, regulator material, and market research. It focuses on named or well-evidenced participation in private equity, venture capital, infrastructure, private credit, fund-of-funds, direct equity, platform equity, and related vehicles that mobilise long-term domestic capital.</p>
     </section>
 
     <section class="card about-card">
@@ -785,7 +791,7 @@ window.goatcounter = {
 <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js"></script>
-    <script src="js/app.js?v=20260727-source-inheritance"></script>
+    <script src="js/app.js?v=20260911-gfa"></script>
 <script src="js/network.js?v=20260623-focused-labels"></script>
 
 </body>

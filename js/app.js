@@ -1328,6 +1328,35 @@ function renderDFIChart() {
 }
 
 // ─── INIT ──────────────────────────────────────────────────────────
+function initTableTextControls() {
+  for (const table of document.querySelectorAll('table')) {
+    if (!table.querySelector('td.truncate')) continue;
+    const wrap = table.closest('.data-table-wrap');
+    if (!wrap) continue;
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'btn-clear table-text-control';
+    button.textContent = 'Expand long text';
+    button.setAttribute('aria-expanded', 'false');
+    if (!table.id) table.id = table.tBodies[0].id + '-table';
+    button.setAttribute('aria-controls', table.id);
+    wrap.before(button);
+    button.addEventListener('click', () => {
+      const expanded = table.classList.toggle('wrap-table-text');
+      table.querySelectorAll('.wrap-cell-text').forEach(cell => cell.classList.remove('wrap-cell-text'));
+      button.setAttribute('aria-expanded', String(expanded));
+      button.textContent = expanded ? 'Collapse long text' : 'Expand long text';
+    });
+    table.addEventListener('click', event => {
+      const cell = event.target.closest('td.truncate');
+      if (!cell || event.target.closest('button, a') || table.classList.contains('wrap-table-text')) return;
+      if (cell.classList.contains('wrap-cell-text') || cell.scrollWidth > cell.clientWidth) {
+        cell.classList.toggle('wrap-cell-text');
+      }
+    });
+  }
+}
+
 window.addEventListener('DOMContentLoaded', () => {
   initTabs();
   initViewToggles();
@@ -1335,5 +1364,6 @@ window.addEventListener('DOMContentLoaded', () => {
   initInstitutions();
   initCommitments();
   initPipeline();
+  initTableTextControls();
   // Network init deferred to first click
 });

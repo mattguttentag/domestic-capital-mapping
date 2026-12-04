@@ -2,6 +2,8 @@
 Extract data from African PF/SWF dataset Excel file into data/data.js for the web app.
 Run: python extract_data.py
 """
+from sector_tags import classify_sector_tags
+
 import pandas as pd
 import json
 import os
@@ -43,6 +45,11 @@ def sheet_to_records(sheet_name, header_row=0):
     records = []
     for _, row in df.iterrows():
         rec = {k: safe_val(v) for k, v in row.items()}
+        if "Sector / thematic focus" in rec:
+            vehicle = rec.get("Fund / Vehicle / Client") or rec.get("Fund / Vehicle")
+            rec["Sector"], rec["Investment theme"] = classify_sector_tags(
+                rec.pop("Sector / thematic focus"), vehicle
+            )
         if 'Fund / Vehicle / Client' in rec and 'Fund / Vehicle / Deal name' not in rec:
             rec['Fund / Vehicle / Deal name'] = rec['Fund / Vehicle / Client']
         # skip rows that are entirely None

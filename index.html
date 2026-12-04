@@ -75,10 +75,11 @@ window.goatcounter = {
     </div>
 
     <div class="card">
-      <div class="section-title">Commitments by Sector / Focus Area</div>
+      <div class="section-title">Commitments by Sector</div>
+      <p class="helper-text">A commitment can appear in several sectors. Multi-sector covers diversified investments whose individual sectors are unspecified.</p>
       <div class="data-table-wrap">
         <table class="data-table">
-          <thead><tr><th>Sector / Focus</th><th>Count</th><th></th></tr></thead>
+          <thead><tr><th>Sector</th><th>Count</th><th></th></tr></thead>
           <tbody id="focus-breakdown"></tbody>
         </table>
       </div>
@@ -163,7 +164,8 @@ window.goatcounter = {
       <div class="filters-bar">
         <input type="text" id="comm-search" placeholder="Allocator, fund, client, GP…">
         <select id="comm-asset-filter"><option value="">All asset classes</option></select>
-        <select id="comm-focus-filter"><option value="">All sector / focus areas</option></select>
+        <select id="comm-focus-filter" aria-label="Sector"><option value="">All sectors</option></select>
+        <select id="comm-theme-filter" aria-label="Investment theme"><option value="">All investment themes</option></select>
         <select id="comm-approach-filter"><option value="">All approaches</option></select>
         <select id="comm-country-filter"><option value="">All allocator countries</option></select>
         <select id="comm-geo-filter">
@@ -190,7 +192,8 @@ window.goatcounter = {
               <th data-col="Fund / Vehicle / Deal name">Fund / Vehicle / Client <span class="sort-arrow"></span></th>
               <th>GP / Manager</th>
               <th>Asset</th>
-              <th>Focus</th>
+              <th>Sector</th>
+              <th>Investment theme</th>
               <th>Approach</th>
               <th>Geography</th>
               <th data-col="Vintage / Year">Year <span class="sort-arrow">↓</span></th>
@@ -218,7 +221,8 @@ window.goatcounter = {
       <div class="filters-bar">
         <input type="text" id="fund-search" placeholder="Fund, manager, LP name…">
         <select id="fund-asset-filter"><option value="">All asset classes</option></select>
-        <select id="fund-focus-filter"><option value="">All sector / focus areas</option></select>
+        <select id="fund-focus-filter" aria-label="Sector"><option value="">All sectors</option></select>
+        <select id="fund-theme-filter" aria-label="Investment theme"><option value="">All investment themes</option></select>
         <select id="fund-approach-filter"><option value="">All vehicle / instrument types</option></select>
         <select id="fund-geo-filter">
           <option value="">All geographies</option>
@@ -797,11 +801,11 @@ window.goatcounter = {
 
 <!-- ═══════════════ CHARTS ═══════════════ -->
 <!-- ── Scripts ─────────────────────────────────────────────────── -->
-    <script src="data/data.js?v=20261204-display"></script>
+    <script src="data/data.js?v=20261204-sectors"></script>
 <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js"></script>
-    <script src="js/app.js?v=20261204-display"></script>
+    <script src="js/app.js?v=20261204-sectors"></script>
 <script src="js/network.js?v=20260623-focused-labels"></script>
 
 </body>

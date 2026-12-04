@@ -121,21 +121,6 @@ const VEHICLE_INSTRUMENT_TYPES = [
   'Securitized Debt'
 ];
 
-const FOCUS_TAXONOMY = [
-  'Infrastructure',
-  'SME Finance',
-  'Agriculture / Food Security',
-  'Financial Inclusion / Financial Services',
-  'Healthcare',
-  'Education',
-  'Climate / Energy Transition',
-  'Real Estate / Housing',
-  'Digital / Technology',
-  'Gender Lens',
-  'Generalist',
-  'Multi-Sector'
-];
-
 function normalizedAsset(row) {
   return row['Asset class normalized'] || row['Asset class'] || 'Unknown / Not Disclosed';
 }
@@ -167,8 +152,8 @@ function vehicleInstrumentRows() {
   return D.funds().filter(vehicleInstrumentType);
 }
 
-function focusTags(row) {
-  return parseSemicolon(row['Sector / thematic focus']);
+function sectorTags(row) {
+  return parseSemicolon(row.Sector);
 }
 
 function populateTaxonomyFilter(id, values) {
@@ -297,7 +282,7 @@ function activateTab(target) {
 
 function showAllocatorCommitments(name) {
   const filterName = canonicalAllocatorFilterName(name) || name;
-  clearControls(['comm-search','comm-asset-filter','comm-focus-filter','comm-approach-filter','comm-country-filter','comm-geo-filter','comm-year-filter']);
+  clearControls(['comm-search','comm-asset-filter','comm-focus-filter','comm-theme-filter','comm-approach-filter','comm-country-filter','comm-geo-filter','comm-year-filter']);
   const search = document.getElementById('comm-search');
   if (search) search.value = filterName;
   activateTab('commitments');
@@ -306,7 +291,7 @@ function showAllocatorCommitments(name) {
 
 function showDfiVehicles(name) {
   const filterName = canonicalDfiFilterName(name);
-  clearControls(['fund-search','fund-asset-filter','fund-focus-filter','fund-approach-filter','fund-geo-filter']);
+  clearControls(['fund-search','fund-asset-filter','fund-focus-filter','fund-theme-filter','fund-approach-filter','fund-geo-filter']);
   const search = document.getElementById('fund-search');
   if (search) search.value = filterName;
   activateTab('funds');
@@ -756,7 +741,7 @@ function renderOverview() {
 
   const byFocus = {};
   comms.forEach(r => {
-    const tags = focusTags(r);
+    const tags = sectorTags(r);
     (tags.length ? tags : ['Unknown / Not Disclosed']).forEach(k => {
       byFocus[k] = (byFocus[k] || 0) + 1;
     });
@@ -953,6 +938,7 @@ function renderCommitments() {
   const q    = document.getElementById('comm-search')?.value || '';
   const asst = document.getElementById('comm-asset-filter')?.value || '';
   const focus = document.getElementById('comm-focus-filter')?.value || '';
+  const theme = document.getElementById('comm-theme-filter')?.value || '';
   const approach = document.getElementById('comm-approach-filter')?.value || '';
   const country = document.getElementById('comm-country-filter')?.value || '';
   const geo  = document.getElementById('comm-geo-filter')?.value || '';
@@ -961,7 +947,8 @@ function renderCommitments() {
   rows = rows.filter(r => {
     if (!rowMatchesSearch(r, ['Allocator (institution)','Fund / Vehicle / Deal name','GP or counterparty','Allocator country'], q)) return false;
     if (asst && classifiedAsset(r) !== asst) return false;
-    if (focus && !focusTags(r).includes(focus)) return false;
+    if (focus && !sectorTags(r).includes(focus)) return false;
+    if (theme && !parseSemicolon(r['Investment theme']).includes(theme)) return false;
     if (approach && investmentApproach(r) !== approach) return false;
     if (country && r['Allocator country'] !== country) return false;
     if (geo && !String(r['Geographic focus']||'').toLowerCase().includes(geo.toLowerCase())) return false;
@@ -993,7 +980,7 @@ function renderCommitments() {
 
   const tbody = document.getElementById('comm-tbody');
   if (!rows.length) {
-    tbody.innerHTML = `<tr><td colspan="10"><div class="empty-state"><div class="icon">🔍</div>No commitments match.</div></td></tr>`;
+    tbody.innerHTML = `<tr><td colspan="11"><div class="empty-state"><div class="icon">🔍</div>No commitments match.</div></td></tr>`;
     return;
   }
   tbody.innerHTML = rows.map(r => `<tr>
@@ -1002,7 +989,8 @@ function renderCommitments() {
     <td class="truncate" style="max-width:180px" title="${escHtml(r['Fund / Vehicle / Deal name'])}">${escHtml(r['Fund / Vehicle / Deal name']||'—')}</td>
     <td>${escHtml(r['GP or counterparty']||'—')}</td>
     <td>${assetTag(classifiedAsset(r))}</td>
-    <td>${escHtml(r['Sector / thematic focus']||'—')}</td>
+    <td>${escHtml(r.Sector)}</td>
+    <td>${escHtml(r['Investment theme']||'—')}</td>
     <td>${escHtml(r['Investment approach']||'—')}</td>
     <td>${escHtml(r['Geographic focus']||'—')}</td>
     <td class="num">${escHtml(r['Vintage / Year']||'—')}</td>
@@ -1040,13 +1028,15 @@ function renderFunds() {
   const q    = document.getElementById('fund-search')?.value || '';
   const asst = document.getElementById('fund-asset-filter')?.value || '';
   const focus = document.getElementById('fund-focus-filter')?.value || '';
+  const theme = document.getElementById('fund-theme-filter')?.value || '';
   const approach = document.getElementById('fund-approach-filter')?.value || '';
   const geo  = document.getElementById('fund-geo-filter')?.value || '';
 
   rows = rows.filter(r => {
     if (!rowMatchesSearch(r, ['Fund / Vehicle','Manager / GP','Named African PF/SWF LPs','Named DFI LPs'], q)) return false;
     if (asst && classifiedAsset(r) !== asst) return false;
-    if (focus && !focusTags(r).includes(focus)) return false;
+    if (focus && !sectorTags(r).includes(focus)) return false;
+    if (theme && !parseSemicolon(r['Investment theme']).includes(theme)) return false;
     if (approach && vehicleInstrumentType(r) !== approach) return false;
     if (geo && !fundGeoTags(r['Geographic focus']).has(geo)) return false;
     return true;
@@ -1074,7 +1064,7 @@ function renderFunds() {
         ${escHtml(r['Geographic focus']||'—')} &nbsp;·&nbsp;
         <strong>${fmtAUM(r['Fund size (USD m)'])}</strong>
       </div>
-      <div class="fund-lps"><strong>Focus:</strong> ${escHtml(r['Sector / thematic focus']||'—')} &nbsp; <strong>Type:</strong> ${escHtml(vehicleInstrumentType(r))}</div>
+      <div class="fund-lps"><strong>Sector:</strong> ${escHtml(r.Sector)} ${r['Investment theme'] ? ' &nbsp; <strong>Investment theme:</strong> ' + escHtml(r['Investment theme']) : ''} &nbsp; <strong>Type:</strong> ${escHtml(vehicleInstrumentType(r))}</div>
       ${lps.length ? `<div class="fund-lps"><strong>African LPs:</strong> ${lps.map(l => clickableEntityHtml(l, 'allocator-commitments', canonicalAllocatorFilterName(l), 'pill entity-pill')).join(' ')}</div>` : ''}
       ${dfis.length ? `<div class="fund-lps"><strong>DFIs and Other LPs:</strong> ${dfis.map(d => clickableEntityHtml(d, 'dfi-vehicles', canonicalDfiFilterName(d), 'pill entity-pill dfi-pill')).join(' ')}</div>` : ''}
       <div class="source-link"><strong>Sources:</strong> ${sources}</div>
@@ -1085,33 +1075,36 @@ function renderFunds() {
 function initCommitments() {
   populateAssetFilter('comm-asset-filter', D.commitments());
   populateAssetFilter('fund-asset-filter', vehicleInstrumentRows());
-  ['comm-focus-filter','fund-focus-filter'].forEach(id => populateTaxonomyFilter(id, FOCUS_TAXONOMY));
+  for (const [prefix, rows] of [['comm', D.commitments()], ['fund', vehicleInstrumentRows()]]) {
+    populateTaxonomyFilter(prefix + '-focus-filter', uniq(rows.flatMap(sectorTags)));
+    populateTaxonomyFilter(prefix + '-theme-filter', uniq(rows.flatMap(r => parseSemicolon(r['Investment theme']))));
+  }
   populateTaxonomyFilter('comm-approach-filter', APPROACH_TAXONOMY);
   populateTaxonomyFilter('fund-approach-filter', VEHICLE_INSTRUMENT_TYPES);
   populateFundGeoFilter();
   populateCommitmentCountryFilter();
 
-  ['comm-search','comm-asset-filter','comm-focus-filter','comm-approach-filter','comm-country-filter','comm-geo-filter','comm-year-filter'].forEach(id => {
+  ['comm-search','comm-asset-filter','comm-focus-filter','comm-theme-filter','comm-approach-filter','comm-country-filter','comm-geo-filter','comm-year-filter'].forEach(id => {
     document.getElementById(id)?.addEventListener('input', renderCommitments);
     document.getElementById(id)?.addEventListener('change', renderCommitments);
   });
   document.getElementById('comm-tbody')?.addEventListener('click', handleEntityFilterClick);
   document.getElementById('comm-map')?.addEventListener('click', handleEntityFilterClick);
   document.getElementById('comm-clear')?.addEventListener('click', () => {
-    ['comm-search','comm-asset-filter','comm-focus-filter','comm-approach-filter','comm-country-filter','comm-geo-filter','comm-year-filter'].forEach(id => {
+    ['comm-search','comm-asset-filter','comm-focus-filter','comm-theme-filter','comm-approach-filter','comm-country-filter','comm-geo-filter','comm-year-filter'].forEach(id => {
       const el = document.getElementById(id);
       if (el) el.value = '';
     });
     renderCommitments();
   });
 
-  ['fund-search','fund-asset-filter','fund-focus-filter','fund-approach-filter','fund-geo-filter'].forEach(id => {
+  ['fund-search','fund-asset-filter','fund-focus-filter','fund-theme-filter','fund-approach-filter','fund-geo-filter'].forEach(id => {
     document.getElementById(id)?.addEventListener('input', renderFunds);
     document.getElementById(id)?.addEventListener('change', renderFunds);
   });
   document.getElementById('funds-list')?.addEventListener('click', handleEntityFilterClick);
   document.getElementById('fund-clear')?.addEventListener('click', () => {
-    ['fund-search','fund-asset-filter','fund-focus-filter','fund-approach-filter','fund-geo-filter'].forEach(id => {
+    ['fund-search','fund-asset-filter','fund-focus-filter','fund-theme-filter','fund-approach-filter','fund-geo-filter'].forEach(id => {
       const el = document.getElementById(id);
       if (el) el.value = '';
     });

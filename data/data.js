@@ -3093,9 +3093,10 @@ const DATASET = {
     "Source (short)": "Africa50 announcement Apr 2025",
     "Notes": "PIC became 36th shareholder of Africa50 with USD 40m investment, signalling continental infrastructure commitment.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S001",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Africa50"
   },
   {
@@ -3114,9 +3115,10 @@ const DATASET = {
     "Source (short)": "Africa Capital Digest reporting",
     "Notes": "PIC was an anchor LP at fund formation. Source confirms Pembani Remgro Infrastructure Fund first close and private-pension participation but does not name PIC/GEPF; retain for review unless named PIC evidence is found.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S251",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Pembani Remgro Infrastructure Fund"
   },
   {
@@ -3135,9 +3137,10 @@ const DATASET = {
     "Source (short)": "AVCA fund close reporting",
     "Notes": "PIC participated in Convergence Partners' digital infrastructure platform.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure; Digital / Technology",
     "Investment approach": "Fund LP",
     "Source IDs": "S252",
+    "Sector": "Infrastructure; Technology & telecoms",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Convergence Partners Communications Infrastructure Fund"
   },
   {
@@ -3156,9 +3159,10 @@ const DATASET = {
     "Source (short)": "PIC Corporate Plan 2025/26",
     "Notes": "Isibaya programme deploys to unlisted equity and infrastructure across SA and rest of Africa; PIC reports ~20% to alternatives overall.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure; Multi-Sector",
     "Investment approach": "Direct Investment",
     "Source IDs": "S002;S219;S220",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Isibaya developmental investments portfolio"
   },
   {
@@ -3177,9 +3181,10 @@ const DATASET = {
     "Source (short)": "EPPF investment strategy",
     "Notes": "EPPF has been investing in PE for 10+ years; ~10% to alts total, ~4% to PE; selectively includes pan-Africa funds.",
     "Asset class normalized": "Mixed / Multi-Asset",
-    "Sector / thematic focus": "Multi-Sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S032;S033",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Multiple PE funds"
   },
   {
@@ -3198,9 +3203,10 @@ const DATASET = {
     "Source (short)": "Africa50 announcement",
     "Notes": "GEPF is ultimate asset owner; PIC executes.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure; Financial Inclusion / Financial Services",
     "Investment approach": "Platform / Anchor Sponsor",
     "Source IDs": "S001",
+    "Sector": "Financial services; Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Africa50"
   },
   {
@@ -3219,9 +3225,10 @@ const DATASET = {
     "Source (short)": "NSIA announcement Feb 2026",
     "Notes": "Latest committed fund LP investment; aligns with NIF sub-fund mandate.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S004;S088",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Africa50 Infrastructure Acceleration Fund (IAF)"
   },
   {
@@ -3240,9 +3247,10 @@ const DATASET = {
     "Source (short)": "NSIA disclosure on additional govt funding",
     "Notes": "Federal Government injected USD 550m to scale energy infra; NIF is the direct-deal vehicle.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure; Multi-Sector",
     "Investment approach": "Direct Investment",
     "Source IDs": "S006",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Nigeria Infrastructure Fund (NIF) direct deals"
   },
   {
@@ -3261,9 +3269,10 @@ const DATASET = {
     "Source (short)": "NSIA NIF portfolio disclosures",
     "Notes": "Notable NIF direct PPP equity stake.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Direct Investment",
     "Source IDs": "S006",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Lekki Deep Sea Port (PPP equity)"
   },
   {
@@ -3282,9 +3291,10 @@ const DATASET = {
     "Source (short)": "NSIA NIF portfolio",
     "Notes": "NIF agribusiness anchor investment.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Agriculture / Food Security",
     "Investment approach": "Direct Investment",
     "Source IDs": "S006",
+    "Sector": "Agriculture & food",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Pandagric Novum (agribusiness)"
   },
   {
@@ -3303,9 +3313,10 @@ const DATASET = {
     "Source (short)": "First fund local-pension participation",
     "Notes": "Landmark first Nigerian-pension-funded infra fund.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S030;S031",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "ARM-Harith Infrastructure Fund I"
   },
   {
@@ -3324,9 +3335,10 @@ const DATASET = {
     "Source (short)": "PenCom Multi-Fund disclosures",
     "Notes": "Largest PFA; alts are growing portion of portfolio under Multi-Fund Structure but per-fund sizes are not publicly disclosed. Stanbic multi-fund/public material supports structure and aggregate alternatives context but not named fund-level commitments; consider moving to reference/aggregate exposure if no named fund evidence is found.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure; Multi-Sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S260",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Multiple funds"
   },
   {
@@ -3345,9 +3357,10 @@ const DATASET = {
     "Source (short)": "ARM group disclosures",
     "Notes": "ARM Pension and ARM-Harith are part of the same group; intra-group LP commitments are an obvious starting point.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S030;S031",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "ARM-Harith funds (intra-group affiliate)"
   },
   {
@@ -3366,9 +3379,10 @@ const DATASET = {
     "Source (short)": "TSFE Healthcare & Pharma Subfund announcement",
     "Notes": "Co-invested via Healthcare & Pharma Subfund with B Investments and El-Ezaby Pharmacy.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Healthcare",
     "Investment approach": "Co-investment",
     "Source IDs": "S023",
+    "Sector": "Healthcare",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "EZ International (El-Ezaby Pharmacy logistics JV)"
   },
   {
@@ -3387,9 +3401,10 @@ const DATASET = {
     "Source (short)": "ADQ-TSFE healthcare platform",
     "Notes": "Strategic healthcare platform co-developed with ADQ.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Healthcare",
     "Investment approach": "Platform / Anchor Sponsor",
     "Source IDs": "S023;S024",
+    "Sector": "Healthcare",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "TSFE-ADQ Egyptian Health Platform"
   },
   {
@@ -3408,9 +3423,10 @@ const DATASET = {
     "Source (short)": "Repeated Gulf SWF co-investment announcements",
     "Notes": "TSFE has been the on-ground co-investment vehicle for Gulf SWF deployment into Egypt across financial services, healthcare, infra.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure; Financial Inclusion / Financial Services; Healthcare; Multi-Sector",
     "Investment approach": "Platform / Anchor Sponsor",
     "Source IDs": "S023;S024",
+    "Sector": "Financial services; Healthcare; Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Various Gulf-Egypt platforms"
   },
   {
@@ -3429,9 +3445,10 @@ const DATASET = {
     "Source (short)": "CDG Group annual report",
     "Notes": "CDG Invest's direct-equity portfolio of Moroccan corporate stakes.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure; Multi-Sector",
     "Investment approach": "Direct Investment",
     "Source IDs": "S027;S028",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Fipar-Holding (CDG Invest)"
   },
   {
@@ -3450,9 +3467,10 @@ const DATASET = {
     "Source (short)": "CDG Capital materials",
     "Notes": "CDG Invest manages CapMezzanine III, a mezzanine fund for Moroccan SMEs.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "SME Finance",
     "Investment approach": "Fund LP",
     "Source IDs": "S224;S027",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "CapMezzanine III"
   },
   {
@@ -3471,9 +3489,10 @@ const DATASET = {
     "Source (short)": "CDG Capital materials",
     "Notes": "CDG-managed infra investment vehicle.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S027;S224",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "InfraMaroc"
   },
   {
@@ -3492,9 +3511,10 @@ const DATASET = {
     "Source (short)": "IFC announcement 2024",
     "Notes": "Joint investment with IFC and Fipar-Holding in retail/food platform.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Agriculture / Food Security",
     "Investment approach": "Direct Investment",
     "Source IDs": "S028;S027",
+    "Sector": "Agriculture & food",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Retail Holding (food distribution, Morocco + Côte d'Ivoire)"
   },
   {
@@ -3513,9 +3533,10 @@ const DATASET = {
     "Source (short)": "Ithmar portfolio: Wessal",
     "Notes": "Ithmar describes Wessal as an investment vehicle / joint venture equally owned by five SWFs, not a conventional GP-managed fund. Named projects include Wessal Bouregreg and Wessal Casa-Port.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure; Real Estate / Housing",
     "Investment approach": "Platform / Anchor Sponsor",
     "Source IDs": "S179",
+    "Sector": "Infrastructure; Real estate",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Wessal Capital (SWF joint investment vehicle)"
   },
   {
@@ -3534,9 +3555,10 @@ const DATASET = {
     "Source (short)": "Mohammed VI Fund framework",
     "Notes": "Newly-capitalised; intended as anchor for Moroccan sectoral funds. FM6I official material supports thematic/sectoral fund platform role; specific fund manager/vehicle rows should be split once selected funds close.",
     "Asset class normalized": "Mixed / Multi-Asset",
-    "Sector / thematic focus": "Multi-Sector",
     "Investment approach": "Platform / Anchor Sponsor",
     "Source IDs": "S253",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Sectoral co-investment funds"
   },
   {
@@ -3555,9 +3577,10 @@ const DATASET = {
     "Source (short)": "GIPF unlisted-investments disclosures 2024/25",
     "Notes": "GIPF Unlisted Investment Policy mandates ~10% PE + 5% RE; 307 underlying companies.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "Infrastructure; Multi-Sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S007;S218",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "77 indirect funds (covering PE, VC, private credit, infra, RE)"
   },
   {
@@ -3576,9 +3599,10 @@ const DATASET = {
     "Source (short)": "Stimulus Investments materials",
     "Notes": "Stimulus is a flagship Namibian unlisted manager; GIPF is an anchor LP.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "Generalist",
     "Investment approach": "Fund LP",
     "Source IDs": "S007;S218",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Stimulus Investments Funds"
   },
   {
@@ -3597,9 +3621,10 @@ const DATASET = {
     "Source (short)": "Eos Capital materials",
     "Notes": "Eos manages multiple unlisted funds anchored by GIPF.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-Sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S218",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Eos Capital funds (Allegrow, Euphrates, etc.)"
   },
   {
@@ -3618,9 +3643,10 @@ const DATASET = {
     "Source (short)": "OMIGNAM materials",
     "Notes": null,
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S218",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "OMIGNAM unlisted programmes"
   },
   {
@@ -3639,9 +3665,10 @@ const DATASET = {
     "Source (short)": "GIPF disclosures",
     "Notes": "Domestic housing facility — a developmental-investment direct programme.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure; Real Estate / Housing",
     "Investment approach": "Direct Investment",
     "Source IDs": "S218",
+    "Sector": "Infrastructure; Real estate",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Housing financing programme"
   },
   {
@@ -3660,9 +3687,10 @@ const DATASET = {
     "Source (short)": "BPOPF private equity incubation programme",
     "Notes": "Part of BPOPF's domestic PE incubation programme.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Generalist",
     "Investment approach": "Fund LP",
     "Source IDs": "S017;S018",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Aleyo Capital Fund I"
   },
   {
@@ -3681,9 +3709,10 @@ const DATASET = {
     "Source (short)": "BPOPF private equity incubation programme",
     "Notes": "Part of BPOPF's incubation programme; anchor LP.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Generalist",
     "Investment approach": "Fund LP",
     "Source IDs": "S017;S018",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Africa Lighthouse Capital Fund I"
   },
   {
@@ -3702,9 +3731,10 @@ const DATASET = {
     "Source (short)": "Industry reporting",
     "Notes": "Disclosed in industry sources; sizes not public.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "Generalist",
     "Investment approach": "Fund LP",
     "Source IDs": "S017;S128;S127",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Vantage Capital Mezzanine funds"
   },
   {
@@ -3723,9 +3753,10 @@ const DATASET = {
     "Source (short)": "BPOPF disclosures",
     "Notes": "BPOPF targets ~10% in alternatives including PE, infra, RE.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure; Multi-Sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S017",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Various"
   },
   {
@@ -3744,9 +3775,10 @@ const DATASET = {
     "Source (short)": "Yield Uganda Investment Fund disclosures",
     "Notes": "NSSF Uganda was a founding LP alongside EU and IFAD; fund now at EUR 20m total commitments. [CORRECTED in Phase 6: NSSF Uganda's actual founding ticket was EUR 2m, alongside EUR 10m from EU/IFAD, for the EUR 12m total first close. Fund subsequently grew to EUR 20m via FCA Investments + Soros Economic Development Fund.]",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Agriculture / Food Security",
     "Investment approach": "Fund LP",
     "Source IDs": "S014;S143;S144",
+    "Sector": "Agriculture & food",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Yield Uganda Investment Fund"
   },
   {
@@ -3765,9 +3797,10 @@ const DATASET = {
     "Source (short)": "NSSF Uganda Integrated Report",
     "Notes": "NSSF Uganda discloses ~20% alts; real estate dominant historically, infra/PE growing.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure; Real Estate / Housing; Multi-Sector",
     "Investment approach": "Direct Investment",
     "Source IDs": "S013;S074;S012",
+    "Sector": "Infrastructure; Real estate",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "~20% alternatives portfolio (mostly RE, growing infra/PE)"
   },
   {
@@ -3786,9 +3819,10 @@ const DATASET = {
     "Source (short)": "AVCA fund close coverage",
     "Notes": "Reported among Catalyst II's LPs.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S102;S101",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Catalyst Fund II"
   },
   {
@@ -3807,9 +3841,10 @@ const DATASET = {
     "Source (short)": "AltAssets reporting",
     "Notes": "Joint pan-African infra fund announced 9 December 2025. FSDEA seeds with USD 50m (rising to USD 200m subject to conditions); Gemcorp commits up to USD 50m. Fund targets critical minerals, water, food security, energy transition across Africa. Domiciled in Abu Dhabi to tap Gulf institutional capital. Kassai asset management (Walter Pacheco, former Bodiva CEO) launched in late 2025 to mobilise complementary Angolan capital.",
     "Asset class normalized": "Platform / Holding Company",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Platform / Anchor Sponsor",
     "Source IDs": "S019;S206",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Gemcorp-FSDEA Pan-African Infrastructure Fund"
   },
   {
@@ -3828,9 +3863,10 @@ const DATASET = {
     "Source (short)": "Lobito Corridor announcement",
     "Notes": "Multi-party rail-and-port infrastructure development. FSDEA source supports strategic-plan/Lobito platform context, but not a discrete closed commitment; consider Pipeline/Reference unless transaction evidence is found.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Direct Investment",
     "Source IDs": "S254",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Lobito Corridor partnership"
   },
   {
@@ -3849,9 +3885,10 @@ const DATASET = {
     "Source (short)": "FSDEA / IFSWF disclosures",
     "Notes": "FSDEA portfolio includes PE funds among other asset classes; per-fund detail not publicly disclosed.",
     "Asset class normalized": "Mixed / Multi-Asset",
-    "Sector / thematic focus": "Infrastructure; Multi-Sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S021;S020",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Diversified portfolio incl. private equity funds"
   },
   {
@@ -3870,9 +3907,10 @@ const DATASET = {
     "Source (short)": "FONSIS announcement Jan 2024",
     "Notes": "FONSIS and KfW/World Bank launched Oyass Capital as an SME-focused private-equity fund/financing vehicle; FONSIS says SEAF received the management mandate after an international tender.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "SME Finance; Financial Inclusion / Financial Services",
     "Investment approach": "Platform / Anchor Sponsor",
     "Source IDs": "S025",
+    "Sector": "Financial services",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Oyass Capital (SME fund)"
   },
   {
@@ -3891,9 +3929,10 @@ const DATASET = {
     "Source (short)": "FONSIS portfolio disclosures",
     "Notes": "FONSIS's primary mandate is direct strategic investment in Senegalese transformational projects.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure; Agriculture / Food Security; Multi-Sector",
     "Investment approach": "Direct Investment",
     "Source IDs": "S026",
+    "Sector": "Agriculture & food; Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Strategic projects portfolio (Teyliom Industries, agribusiness, hospitality)"
   },
   {
@@ -3912,9 +3951,10 @@ const DATASET = {
     "Source (short)": "AgDF disclosures",
     "Notes": "AgDF holds equity in selected Rwandan strategic companies. AgDF annual report supports aggregate equity allocation; no named direct strategic investments listed in this row.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Generalist",
     "Investment approach": "Direct Investment",
     "Source IDs": "S255",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Domestic strategic investments"
   },
   {
@@ -3933,9 +3973,10 @@ const DATASET = {
     "Source (short)": "RSSB disclosures",
     "Notes": "RSSB holds significant direct equity in Rwandan strategic enterprises. Source supports RSSB/BK Group ownership; row remains aggregate because RwandAir/other strategic stakes need separate source support.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Generalist",
     "Investment approach": "Direct Investment",
     "Source IDs": "S256",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "BK Group, RwandAir, other strategic stakes"
   },
   {
@@ -3954,9 +3995,10 @@ const DATASET = {
     "Source (short)": "SSNIT 2022/23 Annual Report",
     "Notes": "34% of portfolio in alts as of 2023; 2024 strategy shift to rebalance toward fixed income announced.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure; Real Estate / Housing; Multi-Sector",
     "Investment approach": "Direct Investment",
     "Source IDs": "S034",
+    "Sector": "Infrastructure; Real estate",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Alternatives portfolio (real estate, PE, direct equity)"
   },
   {
@@ -3975,9 +4017,10 @@ const DATASET = {
     "Source (short)": "SSNIT disclosures",
     "Notes": "Significant historic direct-equity holdings in listed and unlisted Ghanaian firms.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Agriculture / Food Security; Financial Inclusion / Financial Services; Real Estate / Housing",
     "Investment approach": "Direct Investment",
     "Source IDs": "S034;S035",
+    "Sector": "Agriculture & food; Financial services; Real estate",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Direct stakes in Ghanaian banks, agribusiness, real estate"
   },
   {
@@ -3996,9 +4039,10 @@ const DATASET = {
     "Source (short)": "GIIF disclosures",
     "Notes": "Domestic infrastructure direct-deal mandate.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure; Multi-Sector",
     "Investment approach": "Direct Investment",
     "Source IDs": "S257",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Domestic infrastructure deals (toll roads, energy, water)"
   },
   {
@@ -4017,9 +4061,10 @@ const DATASET = {
     "Source (short)": "FGIS disclosures",
     "Notes": "FGIS has built equity stakes in Gabonese banking and infrastructure. Source supports FGIS strategic investment/state-asset role, but not specific financial/infra stakes; keep as aggregate unless holdings are named.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure; Financial Inclusion / Financial Services; Multi-Sector",
     "Investment approach": "Direct Investment",
     "Source IDs": "S258",
+    "Sector": "Financial services; Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Gabonese financial and infra stakes"
   },
   {
@@ -4038,9 +4083,10 @@ const DATASET = {
     "Source (short)": "FSD disclosures",
     "Notes": "Mandate includes strategic co-investments. Source supports FSD co-investment mandate; no discrete closed platform transaction identified.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure; Multi-Sector",
     "Investment approach": "Platform / Anchor Sponsor",
     "Source IDs": "S259",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Domestic strategic partnerships"
   },
   {
@@ -4059,9 +4105,10 @@ const DATASET = {
     "Source (short)": "BII / Axis Pension Trust / Norfund joint announcement April 2026",
     "Notes": "First disclosed Ghanaian pension trustee commitment to SME debt under Ghana's new 5% alternative-assets rule. Co-committed alongside Norfund (USD 15m); GIP capital base raised to ~USD 70m.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "SME Finance",
     "Investment approach": "Co-investment",
     "Source IDs": "S075;S077;S076",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Growth Investment Partners Ghana"
   },
   {
@@ -4080,9 +4127,10 @@ const DATASET = {
     "Source (short)": "Ci Gaba FoF first close March 2026",
     "Notes": "Ghanaian pension capital is >2/3 of Ci Gaba's first-close commitments. West Africa's first domestically-domiciled private fund of funds; target size GHS 1bn / USD 91m.",
     "Asset class normalized": "Fund of Funds",
-    "Sector / thematic focus": "SME Finance",
     "Investment approach": "Fund of Funds LP",
     "Source IDs": "S080;S081",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Ci Gaba Fund of Funds"
   },
   {
@@ -4101,9 +4149,10 @@ const DATASET = {
     "Source (short)": "Ci Gaba FoF first close March 2026",
     "Notes": "One of Ghana's largest private trustees; LP alongside AXIS, Stanbic IMS, CAL Asset Management, FSDAi, Small Foundation, FMO.",
     "Asset class normalized": "Fund of Funds",
-    "Sector / thematic focus": "SME Finance",
     "Investment approach": "Fund of Funds LP",
     "Source IDs": "S080;S081",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Ci Gaba Fund of Funds"
   },
   {
@@ -4122,9 +4171,10 @@ const DATASET = {
     "Source (short)": "AFC announcement of PIC $100m equity investment Dec 2022",
     "Notes": "Separate from the 2025 PIC-Africa50 commitment. PIC's largest disclosed pan-African institutional equity position.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Direct Investment",
     "Source IDs": "S087;S220",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Africa Finance Corporation (AFC)"
   },
   {
@@ -4143,9 +4193,10 @@ const DATASET = {
     "Source (short)": "AFC press release on Indian Ocean shareholders",
     "Notes": "First Indian Ocean shareholder of AFC; joined with Sierra Leone and GIIF Ghana.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Direct Investment",
     "Source IDs": "S083;S087",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Africa Finance Corporation (AFC)"
   },
   {
@@ -4164,9 +4215,10 @@ const DATASET = {
     "Source (short)": "AFC press release on Ghana/Sierra Leone/Seychelles shareholders",
     "Notes": "GIIF deploys its own balance sheet into AFC; aligns with GIIF's domestic-infra mandate.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Direct Investment",
     "Source IDs": "S083;S087",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Africa Finance Corporation (AFC)"
   },
   {
@@ -4185,9 +4237,10 @@ const DATASET = {
     "Source (short)": "AFC press release on Côte d'Ivoire / Mauritius shareholders",
     "Notes": "Mauritius participates via NPF and NSF jointly.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Direct Investment",
     "Source IDs": "S084;S087",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Africa Finance Corporation (AFC)"
   },
   {
@@ -4206,9 +4259,10 @@ const DATASET = {
     "Source (short)": "AFC press release on Mauritius shareholders",
     "Notes": "Joint Mauritian participation alongside NPF.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Direct Investment",
     "Source IDs": "S084;S087",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Africa Finance Corporation (AFC)"
   },
   {
@@ -4227,9 +4281,10 @@ const DATASET = {
     "Source (short)": "Business in Cameroon — CNPS Cameroon joins AFC as shareholder",
     "Notes": "First Central African pension fund to take AFC equity. Important precedent for CIPRES-supervised funds.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Direct Investment",
     "Source IDs": "S082",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Africa Finance Corporation (AFC)"
   },
   {
@@ -4248,9 +4303,10 @@ const DATASET = {
     "Source (short)": "AFC equity-shareholder list",
     "Notes": "Distinct from CNSS Gabon and FGIS. NEW entity vs Phase 1 roster — should be added to Pension Funds tab.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Direct Investment",
     "Source IDs": "S087",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Africa Finance Corporation (AFC)"
   },
   {
@@ -4269,9 +4325,10 @@ const DATASET = {
     "Source (short)": "AFC press release on Côte d'Ivoire / Mauritius shareholders",
     "Notes": "Ivorian sovereign equity participation.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Direct Investment",
     "Source IDs": "S084;S087",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Africa Finance Corporation (AFC)"
   },
   {
@@ -4290,9 +4347,10 @@ const DATASET = {
     "Source (short)": "AFC press release",
     "Notes": null,
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Direct Investment",
     "Source IDs": "S083;S087",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Africa Finance Corporation (AFC)"
   },
   {
@@ -4311,9 +4369,10 @@ const DATASET = {
     "Source (short)": "AFC – Egypt becomes first North African shareholder (2024)",
     "Notes": "First North African shareholder of AFC; widens TSFE-NOSI Egypt's institutional alts footprint outside the country.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Direct Investment",
     "Source IDs": "S085;S001;S082",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Africa Finance Corporation (AFC)"
   },
   {
@@ -4332,9 +4391,10 @@ const DATASET = {
     "Source (short)": "Africa50 IAF first-close announcement",
     "Notes": "Distinct from FONSIS; Senegal's civil-service deposit institution. Africa50-IAF was named 'African first' as it was majority African-LP funded.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S088;S089;S090",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Africa50 Infrastructure Acceleration Fund (IAF)"
   },
   {
@@ -4353,9 +4413,10 @@ const DATASET = {
     "Source (short)": "Africa50 IAF first-close announcement",
     "Notes": "Beninese deposit-and-investment institution joining Africa50-IAF.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S088;S089;S090",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Africa50 Infrastructure Acceleration Fund (IAF)"
   },
   {
@@ -4374,9 +4435,10 @@ const DATASET = {
     "Source (short)": "Africa50 IAF first-close announcement",
     "Notes": "First disclosed CIPRES-zone pension fund LP commitment to a pan-African PE-style infrastructure fund.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S088;S089;S090",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Africa50 Infrastructure Acceleration Fund (IAF)"
   },
   {
@@ -4395,9 +4457,10 @@ const DATASET = {
     "Source (short)": "Africa50 IAF first-close announcement",
     "Notes": "CDG Invest is the asset-management subsidiary of CDG Morocco.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S088;S089;S090",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Africa50 Infrastructure Acceleration Fund (IAF)"
   },
   {
@@ -4416,9 +4479,10 @@ const DATASET = {
     "Source (short)": "AVCA – AfricInvest FIVE second close Oct 2018 announcement",
     "Notes": "CBK Pension Fund (Central Bank of Kenya staff pension) committed alongside Norfund and IFU. CBK PF remained LP through subsequent closes.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Financial Inclusion / Financial Services",
     "Investment approach": "Fund LP",
     "Source IDs": "S092;S095;S093",
+    "Sector": "Financial services",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "AfricInvest FIVE (Financial Inclusion Vehicle, evergreen)"
   },
   {
@@ -4437,9 +4501,10 @@ const DATASET = {
     "Source (short)": "BII launch of GIP Zambia Jan 2025",
     "Notes": "NAPSA is the third anchor alongside BII (USD 37.5m) and Swedfund (USD 15m); GIP Zambia plans to deploy USD 300m over 15 years to ~150 Zambian SMEs in local currency. Largest single disclosed Zambian-pension alts commitment.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "SME Finance",
     "Investment approach": "Direct Investment",
     "Source IDs": "S096;S097;S098",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Growth Investment Partners Zambia (GIP Zambia)"
   },
   {
@@ -4458,9 +4523,10 @@ const DATASET = {
     "Source (short)": "Adenia April 2024 fund-close press release; Africa Global Funds; Bloomberg coverage",
     "Notes": "Adenia Capital V LP roster includes 'Kenyan pension funds' but no specific funds named at close-disclosure level. Likely candidates: schemes that participate via KEPFIC consortium.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Generalist",
     "Investment approach": "Fund LP",
     "Source IDs": "S103;S104",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Adenia Capital V"
   },
   {
@@ -4479,9 +4545,10 @@ const DATASET = {
     "Source (short)": "Adenia April 2024 fund-close press release",
     "Notes": "Adenia Capital V LP roster includes 'Ghanaian pension funds' but no specific trustees named at close-disclosure level.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Generalist",
     "Investment approach": "Fund LP",
     "Source IDs": "S103;S104",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Adenia Capital V"
   },
   {
@@ -4500,9 +4567,10 @@ const DATASET = {
     "Source (short)": "Adenia April 2024 fund-close press release",
     "Notes": "Specifically named as LP in Adenia V's hard-cap close; PIC commitment size not disclosed.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Generalist",
     "Investment approach": "Fund LP",
     "Source IDs": "S103;S104",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Adenia Capital V"
   },
   {
@@ -4521,9 +4589,10 @@ const DATASET = {
     "Source (short)": "Catalyst Fund II close coverage; EIB profile",
     "Notes": "Catalyst Fund II disclosed 'local pension funds and family offices' as LPs alongside CDC/BII USD 30m, EIB, IFC, Proparco, Swedfund. NSSF Uganda is known to have committed (per earlier industry reporting); other names not publicly disclosed.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S102;S101;S104",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Catalyst Fund II"
   },
   {
@@ -4542,9 +4611,10 @@ const DATASET = {
     "Source (short)": "IFC 2023 Pooling Pensions in Kenya; MiDA Lot 3 update",
     "Notes": "Retained as an aggregate consortium archetype only. IFC reports KEPFIC mobilized $113m into two housing projects and facilitated two member-fund investments, with a road infrastructure bond near closing. Individual KEPFIC member-only rows removed because membership alone is not allocator-to-vehicle commitment evidence.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure; Real Estate / Housing; Multi-Sector",
     "Investment approach": "Mandate / Pipeline Only",
     "Source IDs": "S106;S107;S105",
+    "Sector": "Infrastructure; Real estate",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "KEPFIC-facilitated housing + infrastructure investments"
   },
   {
@@ -4563,9 +4633,10 @@ const DATASET = {
     "Source (short)": "Africa Global Funds — ARVF first close July 2014 (KPLC PF named as 'first pension fund in East African PE')",
     "Notes": "Historical first: described as 'the first pension fund in East African private equity'. ARVF I total first close USD 50m.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "SME Finance",
     "Investment approach": "Fund LP",
     "Source IDs": "S114;S113",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Ascent Rift Valley Fund I (ARVF I)"
   },
   {
@@ -4584,9 +4655,10 @@ const DATASET = {
     "Source (short)": "Africa Global Funds — 'NMG Pension Fund commits $1m to Ascent' (25 Feb 2015)",
     "Notes": "Commitment made via STANLIB Kenya as fund manager. Trustee Wallace Kantai: 'first of many investments of this kind by our fund'.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "SME Finance",
     "Investment approach": "Fund LP",
     "Source IDs": "S113",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Ascent Rift Valley Fund I (ARVF I)"
   },
   {
@@ -4605,9 +4677,10 @@ const DATASET = {
     "Source (short)": "BIO / IFC project disclosures; Africa Global Funds; AVCA Ascent interview",
     "Notes": "Source notes 'three pension funds (two from Kenya Power Pension Fund and one from Nation Media Group Staff Pension Fund)'. Two KPLC PF commitments likely reflect the KPLC main scheme + KPLC Staff Retirement Benefits Scheme separately.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "SME Finance",
     "Investment approach": "Fund LP",
     "Source IDs": "S115;S116;S117",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Ascent Rift Valley Fund II (ARVF II)"
   },
   {
@@ -4626,9 +4699,10 @@ const DATASET = {
     "Source (short)": "IFC ARVF II project disclosure; Africa Global Funds",
     "Notes": "Re-up after ARVF I; NMG remains an LP.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "SME Finance",
     "Investment approach": "Fund LP",
     "Source IDs": "S115;S116",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Ascent Rift Valley Fund II (ARVF II)"
   },
   {
@@ -4647,9 +4721,10 @@ const DATASET = {
     "Source (short)": "NSIA Sahel Capital FAFIN final close announcement",
     "Notes": "NSIA was an LP alongside AfDB, CDC Group/BII, and Dutch Good Growth Fund (DGGF) in Sahel's FAFIN. NSIA's earliest disclosed PE fund LP position alongside DFIs.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Agriculture / Food Security",
     "Investment approach": "Fund LP",
     "Source IDs": "S139;S140;S141",
+    "Sector": "Agriculture & food",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Fund for Agricultural Finance in Nigeria (FAFIN)"
   },
   {
@@ -4668,9 +4743,10 @@ const DATASET = {
     "Source (short)": "EMPEA / GPCA ACA interview",
     "Notes": "ACA founder Okechukwu Enelamah stated that ACA received about USD 45m from local pension funds into its third fund. Individual PFAs not publicly named.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Generalist",
     "Investment approach": "Fund LP",
     "Source IDs": "S261;S145",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Capital Alliance Private Equity III (CAPE III)"
   },
   {
@@ -4689,9 +4765,10 @@ const DATASET = {
     "Source (short)": "PenCom 2020; BII mobilisation study; ACA/GPCA final close",
     "Notes": "Public evidence confirms aggregate Nigerian pension participation in CAPE IV: PenCom reports CPFA capital calls on CAPE IV, and BII states the CAPE IV local-currency vehicle directly attracted local pension funds. Individual PFAs/CPFAs not publicly named.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Generalist",
     "Investment approach": "Fund LP",
     "Source IDs": "S147;S262;S263;S264",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Capital Alliance Private Equity IV (CAPE IV)"
   },
   {
@@ -4710,9 +4787,10 @@ const DATASET = {
     "Source (short)": "FSDA — RSSB Anchors First Close of USD 100m Rwanda SME Fund (28 April 2026)",
     "Notes": "Three regional firsts per RSSB CEO Regis Rugemanshuro: (i) FIRST public pension-fund-led initiative focused exclusively on SME financing; (ii) FIRST permanent capital vehicle anchored by a pension fund; (iii) FIRST pension fund dedicating a TA facility in a fund. Fund target USD 100m. Enko Capital parent has USD 1.6bn AUM. FSDA structured the deal + potential guarantee facility.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "SME Finance",
     "Investment approach": "Fund LP",
     "Source IDs": "S153;S154;S155",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Rwanda SME Growth Fund"
   },
   {
@@ -4731,9 +4809,10 @@ const DATASET = {
     "Source (short)": "Engineering News 2022; MiDA/USAID AOFSA case materials",
     "Notes": "Retained as an aggregate consortium archetype only. Public sources report actual collective AOFSA member commitments; individual member-only rows removed because the public evidence does not allocate the commitments by named member fund.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure; Multi-Sector",
     "Investment approach": "Mandate / Pipeline Only",
     "Source IDs": "S158;S156;S175",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "SA infrastructure + alts mandates"
   },
   {
@@ -4752,9 +4831,10 @@ const DATASET = {
     "Source (short)": "Mirepa Investment Advisors press release / The Innovation Spark / B&FT",
     "Notes": "Second Ghana fund anchored solely by local investors (after Injaro IGVCF). Petra Trust named alongside Axis Pensions, VCTF, and CAMCOL schemes. Mirepa fund focuses on light manufacturing, technology, cleantech, agribusiness, healthcare, financial services.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "SME Finance; Agriculture / Food Security; Financial Inclusion / Financial Services; Healthcare; Climate / Energy Transition; Digital / Technology",
     "Investment approach": "Fund LP",
     "Source IDs": "S165;S166;S168",
+    "Sector": "Agriculture & food; Financial services; Healthcare; Technology & telecoms",
+    "Investment theme": "Climate & environment; SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Mirepa Capital SME Fund I"
   },
   {
@@ -4773,9 +4853,10 @@ const DATASET = {
     "Source (short)": "Mirepa Investment Advisors press release",
     "Notes": "Axis Pensions named LP alongside Petra Trust, VCTF, CAMCOL schemes. Predates Axis's later commitments to GIP Ghana (Apr 2026) and Ci-Gaba FoF (Mar 2026).",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "SME Finance",
     "Investment approach": "Fund LP",
     "Source IDs": "S165;S168",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Mirepa Capital SME Fund I"
   },
   {
@@ -4794,9 +4875,10 @@ const DATASET = {
     "Source (short)": "Mirepa Investment Advisors press release",
     "Notes": "CAL Asset Management Company Limited (CAMCOL) is one of the major Ghanaian pension asset managers. Underlying pension scheme identities not individually disclosed.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "SME Finance",
     "Investment approach": "Fund LP",
     "Source IDs": "S165;S167;S168",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Mirepa Capital SME Fund I"
   },
   {
@@ -4815,9 +4897,10 @@ const DATASET = {
     "Source (short)": "AVCA — Injaro announces final close; Africa Global Funds; Africa PE News",
     "Notes": "FIRST Ghana fund of its kind anchored by local pension funds (per Injaro press release). Predates Mirepa I (2023) and Ci-Gaba (2026). Specific Ghanaian pension fund names not disclosed in public sources but precedent-setting.",
     "Asset class normalized": "Venture Capital",
-    "Sector / thematic focus": "SME Finance",
     "Investment approach": "Fund LP",
     "Source IDs": "S172;S170;S169",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Injaro Ghana Venture Capital Fund (IGVCF)"
   },
   {
@@ -4836,9 +4919,10 @@ const DATASET = {
     "Source (short)": "DGGF news release, Jan 2019",
     "Notes": "DGGF names PIC on behalf of GEPF among first-round AFSF investors alongside AfDB, CDC Group/BII, DGGF, IFU, and EBID; Kuramo later joined, bringing fund commitments to USD 84m.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Agriculture / Food Security",
     "Investment approach": "Fund LP",
     "Source IDs": "S178",
+    "Sector": "Agriculture & food",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Africa Food Security Fund (AFSF)"
   },
   {
@@ -4857,9 +4941,10 @@ const DATASET = {
     "Source (short)": "NSIA sustainability article Apr 2026",
     "Notes": "NSIA names Alitheia IDF among investments supporting women-led and women-impacting businesses. Specific NSIA ticket size not publicly disclosed.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Infrastructure; Gender Lens",
     "Investment approach": "Fund LP",
     "Source IDs": "S180",
+    "Sector": "Infrastructure",
+    "Investment theme": "Gender lens",
     "Fund / Vehicle / Deal name": "Alitheia IDF Fund"
   },
   {
@@ -4878,9 +4963,10 @@ const DATASET = {
     "Source (short)": "NSIA sustainability article Apr 2026",
     "Notes": "NSIA names Ingressive Capital among investments supporting women-led and women-impacting businesses. Public NSIA source does not identify a specific vintage, so retained as platform/fund exposure.",
     "Asset class normalized": "Venture Capital",
-    "Sector / thematic focus": "Infrastructure; SME Finance; Digital / Technology",
     "Investment approach": "Fund LP",
     "Source IDs": "S180",
+    "Sector": "Infrastructure; Technology & telecoms",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Ingressive Capital Fund / funds"
   },
   {
@@ -4899,9 +4985,10 @@ const DATASET = {
     "Source (short)": "NSIA Development Impact Report 2021",
     "Notes": "NSIA impact report states the Authority invested USD 5m in Verod Growth Fund II in 2017.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S181;S180",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Verod Growth Fund II"
   },
   {
@@ -4920,9 +5007,10 @@ const DATASET = {
     "Source (short)": "NSIA Development Impact Report 2021",
     "Notes": "NSIA impact report states the Authority subsequently invested in Verod Growth Fund III, with 8% of the USD 7.5m commitment disbursed at the time of reporting.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S181;S180",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Verod Growth Fund III"
   },
   {
@@ -4941,9 +5029,10 @@ const DATASET = {
     "Source (short)": "IFC-NSIA MedServe financing Feb 2026",
     "Notes": "IFC and NSIA partnered to finance MedServe, NSIA's wholly owned healthcare subsidiary, to scale diagnostic centers, cancer care facilities and cath labs across Nigerian states.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Healthcare",
     "Investment approach": "Direct Investment",
     "Source IDs": "S182",
+    "Sector": "Healthcare",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "MedServe"
   },
   {
@@ -4962,9 +5051,10 @@ const DATASET = {
     "Source (short)": "NSIA InfraCredit portfolio; NSIA FY2025 financial statements",
     "Notes": "InfraCredit is a specialised infrastructure credit enhancement facility established by NSIA with GuarantCo/PIDG. NSIA FY2025 statements report a 43.88% retained ownership interest after shareholder changes.",
     "Asset class normalized": "Guarantee / Credit Enhancement",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Guarantee-backed Instrument",
     "Source IDs": "S187;S191;S190",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "InfraCredit"
   },
   {
@@ -4983,9 +5073,10 @@ const DATASET = {
     "Source (short)": "InfraCredit CFWF announcement Oct 2023",
     "Notes": "NSIA invested NGN 10bn into a multi-funder revolving construction finance facility developed with InfraCredit to support greenfield infrastructure projects backed by InfraCredit guarantees.",
     "Asset class normalized": "Guarantee / Credit Enhancement",
-    "Sector / thematic focus": "Infrastructure; Climate / Energy Transition",
     "Investment approach": "Guarantee-backed Instrument",
     "Source IDs": "S188;S186",
+    "Sector": "Infrastructure",
+    "Investment theme": "Climate & environment",
     "Fund / Vehicle / Deal name": "Construction Finance Warehouse Facility (CFWF)"
   },
   {
@@ -5004,9 +5095,10 @@ const DATASET = {
     "Source (short)": "VCTF 2015 Annual Report; DGGF Oasis first-close announcement; DGGF catalytic-capital paper",
     "Notes": "VCTF 2015 annual report states VCTF made a USD 2m commitment to Oasis Africa Fund Limited, Oasis Capital Partners second fund. DGGF later described OAF as Ghana-domiciled to access VCTF government co-investment and noted the structure helped crowd in international DFIs.",
     "Asset class normalized": "Venture Capital",
-    "Sector / thematic focus": "Infrastructure; SME Finance",
     "Investment approach": "Fund LP",
     "Source IDs": "S194;S193;S197",
+    "Sector": "Infrastructure",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Oasis Africa VC Fund (OAF)"
   },
   {
@@ -5025,9 +5117,10 @@ const DATASET = {
     "Source (short)": "Mirepa initial-close sources; Afrikan Heroes VCTF lead role",
     "Notes": "VCTF is named in the Mirepa LP group alongside Petra Trust, Axis Pensions and CAMCOL-managed pension schemes; public coverage describes VCTF as leading the investment.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "SME Finance",
     "Investment approach": "Fund LP",
     "Source IDs": "S168;S167;S165",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Mirepa Capital SME Fund I"
   },
   {
@@ -5046,9 +5139,10 @@ const DATASET = {
     "Source (short)": "Injaro final-close sources; Graphic VCTF impact-report coverage",
     "Notes": "VCTF is disclosed as an LP/other named investor for IGVCF, and Graphic coverage of the VCTF impact report identifies Injaro Ghana Venture Fund as one of the impactful funds anchored by VCTF.",
     "Asset class normalized": "Venture Capital",
-    "Sector / thematic focus": "Infrastructure; SME Finance",
     "Investment approach": "Fund LP",
     "Source IDs": "S192;S172;S170",
+    "Sector": "Infrastructure",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Injaro Ghana Venture Capital Fund (IGVCF)"
   },
   {
@@ -5067,9 +5161,10 @@ const DATASET = {
     "Source (short)": "KIFC/RSSB - Virunga Africa Fund I launch (2 Nov 2021)",
     "Notes": "KIFC/RSSB PDF names QIA and RSSB as anchor/cornerstone investors. Fund managed by Admaius, headquartered in Kigali and domiciled in KIFC; targets healthcare, education, digital infrastructure, financial services, and wider economic transformation across Africa.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Healthcare; Education; Digital / Technology; Financial Inclusion / Financial Services; Multi-Sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S199",
+    "Sector": "Education; Financial services; Healthcare; Technology & telecoms",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Virunga Africa Fund I"
   },
   {
@@ -5088,9 +5183,10 @@ const DATASET = {
     "Source (short)": "World Bank Ghana PE/VC Ecosystem Study (2016); SSNIT investment disclosures",
     "Notes": "CIFA was a USD 212m pan-African PE fund co-managed by Actis and Cordiant, anchored by the Government of Canada (USD 81m) and CDC (USD 40m). SSNIT committed USD 5.04m in June 2005 -- one of the earliest documented Ghanaian pension LP commitments to an international PE fund. Fund is now liquidated.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Generalist",
     "Investment approach": "Fund LP",
     "Source IDs": "S204;S203",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Canada Investment Fund for Africa (CIFA)"
   },
   {
@@ -5109,9 +5205,10 @@ const DATASET = {
     "Source (short)": "World Bank Ghana PE/VC Ecosystem Study (2016); SSNIT investment disclosures",
     "Notes": "ECP Africa Fund III closed at USD 613m in 2008, one of the largest Africa-focused PE funds at the time. SSNIT named as LP in the World Bank 2016 Ghana PE/VC Ecosystem Study. Other DFI LPs include AfDB, IFC, OPIC, and CDC. ECP sought controlling or influential minority positions across financial services, media, insurance, and food processing.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Generalist",
     "Investment approach": "Fund LP",
     "Source IDs": "S203",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "ECP Africa Fund III"
   },
   {
@@ -5130,9 +5227,10 @@ const DATASET = {
     "Source (short)": "World Bank Ghana PE/VC Ecosystem Study (2016); SSNIT investment disclosures; AfDB project documentation",
     "Notes": "PAIDF commenced operations September 2007 with USD 625m from nine investors including GEPF (via PIC) and AfDB. Invested in energy, transport, and ICT infrastructure across Africa. SSNIT named as LP in World Bank 2016 Ghana PE/VC Ecosystem Study; SSNIT-specific commitment not separately confirmed by fund disclosures. Fund later sold assets to Harith InfraCo for USD 360m (2023).",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S203",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Pan-African Infrastructure Development Fund (PAIDF)"
   },
   {
@@ -5151,9 +5249,10 @@ const DATASET = {
     "Source (short)": "World Bank Ghana PE/VC Ecosystem Study (2016); SIFEM portfolio listing",
     "Notes": "Fidelity Equity Fund II invests USD 500k-USD 3.5m in unlisted Ghanaian SMEs, managed by Fidelity Capital Partners Limited (FCPL), Accra. SSNIT named as LP in World Bank 2016 Ghana PE/VC Ecosystem Study. SIFEM (Switzerland) also confirmed as LP per their portfolio disclosure. Vintage estimated ~2012; exact close date not publicly confirmed.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "SME Finance",
     "Investment approach": "Fund LP",
     "Source IDs": "S205;S203",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Fidelity Equity Fund II"
   },
   {
@@ -5172,9 +5271,10 @@ const DATASET = {
     "Source (short)": "Thusano Capital website; Business Weekly (BPOPF incubation programme reporting)",
     "Notes": "BPOPF incubation-programme vehicle. Thusano Capital website states explicitly: \"specializing in the management of a P1 billion infrastructure fund on behalf of BPOPF.\" Thusano is 100% citizen-owned and managed. Investment sectors: energy (grid-scale and off-grid), logistics, communications (cell towers, data centres, fibre), agriculture (grain storage, cold chain), and bulk infrastructure/real estate. Geographic focus: Botswana. Same incubation structure as Africa Lighthouse Capital Fund I and Aleyo Capital Fund I (both now graduated). Vintage estimated ~2020; exact close date not publicly disclosed. BPOPF is sole LP. 5th Quarter Investment Managers is a further BPOPF incubation beneficiary but has no named fund or disclosed AUM yet -- flag for future monitoring.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure; Energy; Agriculture / Food Security; Digital / Technology",
     "Investment approach": "Fund LP",
     "Source IDs": "S207;S208",
+    "Sector": "Agriculture & food; Energy; Infrastructure; Technology & telecoms",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Thusano Capital Infrastructure Fund (BPOPF mandate)"
   },
   {
@@ -5193,9 +5293,10 @@ const DATASET = {
     "Source (short)": "GIPF 2023 Annual Report – investment manager table",
     "Notes": "Pan-African PE FoF (primaries, secondaries, co-investments in Sub-Saharan African PE). Sub-funds: South Suez Africa Fund I, II and Managed Account I & II. N$2,747,787k at FY2023 = ~USD 151m at 18.2 NAD/USD. Reported current market value, not original commitment.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-Sector (Pan-African PE)",
     "Investment approach": "Fund LP",
     "Source IDs": "S218;S007",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "South Suez Africa Fund (I, II + Managed Accounts)"
   },
   {
@@ -5214,9 +5315,10 @@ const DATASET = {
     "Source (short)": "GIPF 2023 Annual Report – Unlisted Fund Manager descriptions",
     "Notes": "LP in Guernsey-domiciled fund investing in established African businesses (buyouts/growth). Invests across African Union countries and Morocco. Investec Asset Management rebranded as Ninety-One in 2020; fund predates rebrand. Commitment amount not separately disclosed in AR.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Generalist (Pan-African PE)",
     "Investment approach": "Fund LP",
     "Source IDs": "S218;S007",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Investec Africa Private Equity Fund 2 L.P."
   },
   {
@@ -5235,9 +5337,10 @@ const DATASET = {
     "Source (short)": "GIPF 2023 Annual Report – Unlisted Fund Manager descriptions",
     "Notes": "Cayman Islands LP providing growth capital to Sub-Saharan Africa portfolio companies. Originally managed by Abraaj Group; renamed/transitioned to Neoma Capital Partners after Abraaj bankruptcy in 2018. Classified by GIPF within its unlisted investment programme.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Generalist (Sub-Saharan Africa PE)",
     "Investment approach": "Fund LP",
     "Source IDs": "S218;S007",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Neoma Africa Fund III (B) L.P. (previously Abraaj Africa Fund III)"
   },
   {
@@ -5256,9 +5359,10 @@ const DATASET = {
     "Source (short)": "GIPF 2023 Annual Report – investment manager table",
     "Notes": "Africa Private Equity mandate listed in GIPF FY2023 fund manager table. Current value N$101,534k (~USD 5.6m at 18.2 NAD/USD). Specific fund name not stated; Actis manages multiple Africa-focused vehicles (Africa 3, Energy 4, etc.).",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-Sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S218;S007",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Actis Africa fund (specific fund not named in AR)"
   },
   {
@@ -5277,9 +5381,10 @@ const DATASET = {
     "Source (short)": "GIPF 2023 Annual Report – Unlisted Fund Manager descriptions",
     "Notes": "Pan-African real estate fund acquiring income-generating commercial real estate across Africa excluding South Africa. Primary targets: Ghana, Kenya, Morocco, Mozambique, Tanzania, Zambia. Secondary: Angola, Botswana, Côte d'Ivoire, Cameroon, Ethiopia, Gabon, Mauritius, Namibia, Nigeria, Rwanda, Uganda. Disclosed in GIPF unlisted investment programme.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Commercial Real Estate (Pan-African)",
     "Investment approach": "Fund LP",
     "Source IDs": "S218;S007",
+    "Sector": "Real estate",
+    "Investment theme": "Commercial property",
     "Fund / Vehicle / Deal name": "Growthpoint Investec Africa Properties Limited"
   },
   {
@@ -5298,9 +5403,10 @@ const DATASET = {
     "Source (short)": "Teranga Capital website; IETP fund launch announcement",
     "Notes": "FONSIS is a founding LP/shareholder alongside I&P (via IPDEV2), Sonatel, SG Senegal, and ASKIA Insurance. Fund targets Senegalese SMEs via impact investing. Total initial raise CFA 3.2bn (~USD 5.5m). FONSIS's individual ticket undisclosed. Additional rounds raised since (CFA 2bn in 2025). Fund created 2016.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "SME Finance / Impact",
     "Investment approach": "Fund LP",
     "Source IDs": "S233",
+    "Sector": "Sector unspecified",
+    "Investment theme": "Impact investing; SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Teranga Capital"
   },
   {
@@ -5319,9 +5425,10 @@ const DATASET = {
     "Source (short)": "Amethis West Africa creation announcement",
     "Notes": "Named LP alongside BOAD (DFI) and Colina Group (Saham) in Amethis West Africa fund creation press release. First PE fund registered in Francophone Africa; structured under CIMA Code for insurance/pension technical reserves.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S234",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Amethis West Africa"
   },
   {
@@ -5340,9 +5447,10 @@ const DATASET = {
     "Source (short)": "Pension Policy International / Agence Ecofin",
     "Notes": "CNPS-CI reported to have placed assets in \"investment funds such as one launched by Amethis and the Africa50 fund\" (Agence Ecofin / Pension Policy International). Specific fund name not confirmed; Amethis West Africa most likely given geographic focus on CIMA zone.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S235;S234",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Amethis fund (unspecified; likely Amethis West Africa)"
   },
   {
@@ -5361,9 +5469,10 @@ const DATASET = {
     "Source (short)": "APSA / Prosper Africa MiDA campaign release",
     "Notes": "USD 9m commitment via KEPFIC pioneer membership; part of USD 94m+ U.S.-Kenyan-South African pension campaign facilitated by MiDA Advisors / USAID INVEST. EKIF targets energy, transport, ICT, water, social infrastructure equity in Kenya & East Africa.",
     "Asset class normalized": "Infrastructure",
-    "Sector / thematic focus": "Multi-sector Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S236;S162",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Everstrong Kenya Infrastructure Fund (EKIF)"
   },
   {
@@ -5382,9 +5491,10 @@ const DATASET = {
     "Source (short)": "APSA / Prosper Africa MiDA campaign release",
     "Notes": "USD 20m commitment to DPI ADP III (USD 900m pan-African PE fund). Disclosed in MiDA Advisors / USAID-facilitated institutional investor campaign alongside U.S. public pension funds.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S236;S162",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "African Development Partners III (ADP III)"
   },
   {
@@ -5403,9 +5513,10 @@ const DATASET = {
     "Source (short)": "APSA / Prosper Africa MiDA campaign release",
     "Notes": "Named investor in DPI ADP III (USD 900m pan-African PE fund) per APSA/Prosper Africa disclosure; amount unspecified. KEPFIC member.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S236;S162",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "African Development Partners III (ADP III)"
   },
   {
@@ -5424,9 +5535,10 @@ const DATASET = {
     "Source (short)": "APSA / Prosper Africa MiDA campaign release",
     "Notes": "Disclosed as \"Banki Kuu Pension Scheme 2021\" (Central Bank of Kenya staff scheme) in APSA/Prosper Africa release; named investor in DPI ADP III; amount unspecified. Same institution as AfricInvest FIVE commitment (row 68).",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S236;S162",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "African Development Partners III (ADP III)"
   },
   {
@@ -5445,9 +5557,10 @@ const DATASET = {
     "Source (short)": "APSA / Prosper Africa MiDA campaign release",
     "Notes": "Named investor in DPI ADP III per APSA/Prosper Africa disclosure; amount unspecified.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S236;S162",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "African Development Partners III (ADP III)"
   },
   {
@@ -5466,9 +5579,10 @@ const DATASET = {
     "Source (short)": "Chapel Hill Denham NIDF Series 6 release",
     "Notes": "22 Nigerian PFAs invested across NIDF Series 1-6 capital raises (2 new PFAs in Series 6). NIDF is the first Naira-denominated listed infrastructure debt fund (NGX/FMDQ); pension funds form the large majority of the investor base. Power, digital infra, transport, gas, renewables, social infra.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "Infrastructure Debt",
     "Investment approach": "Fund LP",
     "Source IDs": "S237",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Nigeria Infrastructure Debt Fund (NIDF)"
   },
   {
@@ -5487,9 +5601,10 @@ const DATASET = {
     "Source (short)": "IFC \"Pooling Pensions in Kenya\" story",
     "Notes": "KEPFIC member funds invested USD 11m in Acorn ASA D-REIT (university student housing development REIT); blended return 18.3% reported by IFC. First KEPFIC-named vehicle-level commitment in DB.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Student Housing",
     "Investment approach": "Fund LP",
     "Source IDs": "S238;S105",
+    "Sector": "Real estate",
+    "Investment theme": "Student housing",
     "Fund / Vehicle / Deal name": "Acorn Student Accommodation D-REIT (ASA D-REIT)"
   },
   {
@@ -5508,9 +5623,10 @@ const DATASET = {
     "Source (short)": "SAVCA/FSD Africa Southern Africa pension study (2022)",
     "Notes": "PODCPF (largest Lesotho PF, USD 616m AUM) allocates ~3% to private equity via Mergence Investment Managers Lesotho — the only PE manager in the country. Investments span healthcare, property, agriculture, infrastructure, SMEs incl. medical agriculture project and Maseru office building. Specific fund vehicle name not publicly disclosed. Recorded as a mandate, not a fund vehicle: Mergence manages the allocation via direct unlisted deals; no discrete fund vehicle publicly named.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector / SME",
     "Investment approach": "Fund LP",
     "Source IDs": "S239;S240",
+    "Sector": "Multi-sector",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Mergence Lesotho unlisted investment mandate (PE & infrastructure)"
   },
   {
@@ -5529,9 +5645,10 @@ const DATASET = {
     "Source (short)": "BII / PIC partnership announcement; Ecofin Enko first-close coverage",
     "Notes": "PIC committed USD 30m to Enko Impact Credit Fund as the first investment under the BII-PIC partnership. BII committed USD 25m; Ecofin reports a USD 130m first close and names PIC among key investors. Fund provides private credit to mid-sized businesses in Sub-Saharan Africa.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "SME / Mid-market finance",
     "Investment approach": "Fund LP",
     "Source IDs": "S241;S242",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Enko Impact Credit Fund"
   },
   {
@@ -5550,9 +5667,10 @@ const DATASET = {
     "Source (short)": "Hlayisani Venture Fund II first-close announcement",
     "Notes": "Hlayisani states that Hlayisani Venture Fund II achieved a ZAR 500m first close anchored by PIC and SA SME Fund. Fund backs high-growth South African businesses, including technology-enabled SMEs and platforms.",
     "Asset class normalized": "Venture Capital",
-    "Sector / thematic focus": "Technology-enabled SMEs",
     "Investment approach": "Fund LP",
     "Source IDs": "S243",
+    "Sector": "Technology & telecoms",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Hlayisani Venture Fund II"
   },
   {
@@ -5571,9 +5689,10 @@ const DATASET = {
     "Source (short)": "UNECA AWIF launch; MiDA AWIF case study",
     "Notes": "UNECA reports MIRF and Copartes Pension Fund brought USD 45m of assets under the African Women Impact Fund initiative, alongside a USD 15m BADEA commitment for a USD 60m first commitment. AWIF is a fund-of-funds/gender-lens platform investing in women fund managers and gender-diverse teams.",
     "Asset class normalized": "Fund of Funds",
-    "Sector / thematic focus": "Gender-lens / women fund managers",
     "Investment approach": "Fund of Funds LP",
     "Source IDs": "S244;S245",
+    "Sector": "Sector unspecified",
+    "Investment theme": "Gender lens",
     "Fund / Vehicle / Deal name": "African Women Impact Fund (AWIF)"
   },
   {
@@ -5592,9 +5711,10 @@ const DATASET = {
     "Source (short)": "UNECA AWIF launch; MiDA AWIF case study",
     "Notes": "UNECA reports MIRF and Copartes Pension Fund brought USD 45m of assets under the African Women Impact Fund initiative, alongside a USD 15m BADEA commitment for a USD 60m first commitment. Individual split between MIRF and Copartes was not disclosed publicly.",
     "Asset class normalized": "Fund of Funds",
-    "Sector / thematic focus": "Gender-lens / women fund managers",
     "Investment approach": "Fund of Funds LP",
     "Source IDs": "S244;S245",
+    "Sector": "Sector unspecified",
+    "Investment theme": "Gender lens",
     "Fund / Vehicle / Deal name": "African Women Impact Fund (AWIF)"
   },
   {
@@ -5613,9 +5733,10 @@ const DATASET = {
     "Source (short)": "Kholo Capital Mezzanine Debt Fund I first-close coverage",
     "Notes": "Kholo Capital Mezzanine Debt Fund I reached a ZAR 870m first close with institutional investors including Mineworkers Provident Fund and National Fund for Municipal Workers. The fund provides mezzanine/private debt to mid-market businesses in Southern Africa.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "Mid-market finance",
     "Investment approach": "Fund LP",
     "Source IDs": "S246;S247",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Kholo Capital Mezzanine Debt Fund I"
   },
   {
@@ -5634,9 +5755,10 @@ const DATASET = {
     "Source (short)": "Kholo Capital Mezzanine Debt Fund I first-close coverage",
     "Notes": "Kholo Capital Mezzanine Debt Fund I reached a ZAR 870m first close with institutional investors including Mineworkers Provident Fund and National Fund for Municipal Workers. Later coverage reported final close at about ZAR 1.4bn, but allocator-level final-close amounts were not publicly split.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "Mid-market finance",
     "Investment approach": "Fund LP",
     "Source IDs": "S246;S247",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Kholo Capital Mezzanine Debt Fund I"
   },
   {
@@ -5655,9 +5777,10 @@ const DATASET = {
     "Source (short)": "Africa50 MCM inaugural investment announcement May 2025",
     "Notes": "Africa50 stated that IAF's inaugural MCM transaction followed recent commitments from DBSA, Axian Group, Public Service Superannuation Fund (Kenya), and CNPS Cameroon, adding to first-close capital. Name reconciled to existing dashboard institution Public Service Superannuation Scheme (PSSS).",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S248",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Africa50 Infrastructure Acceleration Fund (IAF)"
   },
   {
@@ -5676,9 +5799,10 @@ const DATASET = {
     "Source (short)": "Africa50 MCM inaugural investment announcement May 2025",
     "Notes": "Africa50 stated that IAF's inaugural MCM transaction followed recent commitments from DBSA, Axian Group, Public Service Superannuation Fund (Kenya), and CNPS Cameroon, adding to first-close capital. Distinct from CNPS Cameroon's existing AFC equity-shareholder row.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S248",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Africa50 Infrastructure Acceleration Fund (IAF)"
   },
   {
@@ -5697,9 +5821,10 @@ const DATASET = {
     "Source (short)": "GEPF annual report; Ninety One ACO Fund 3 first close",
     "Notes": "GEPF 2024/25 annual report discloses USD 90m committed to the Ninety One Credit Fund / Africa Credit Opportunities Fund III inside its Pan-African private markets portfolio. Ninety One reported ACO Fund 3 first close at USD 260m with IFC, BII and SIFEM as anchor LPs plus a Standard Bank debt facility; FinDev Canada later committed USD 20m.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "SME / Mid-market finance; Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S219;S249;S250",
+    "Sector": "Infrastructure",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Africa Credit Opportunities Fund III (ACO Fund 3)"
   },
   {
@@ -5718,9 +5843,10 @@ const DATASET = {
     "Source (short)": "BFA Annual Report 2024; AVCA Kimbo Fund announcement",
     "Notes": "FSDEA formally joined Angola's debut private debt / venture-capital investment fund managed by BFA Asset Management with a USD 5m investment. Fund is in first capitalization phase targeting USD 20m, 10-year maturity, and focuses on Angolan SMEs, especially downstream agribusiness and logistics.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "SME Finance; Agriculture / Food Security; Logistics",
     "Investment approach": "Fund LP",
     "Source IDs": "S265;S266",
+    "Sector": "Agriculture & food; Transport & logistics",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Kimbo Fund (Fundo Kimbo)"
   },
   {
@@ -5739,9 +5865,10 @@ const DATASET = {
     "Source (short)": "NSIA Carbon Vista portfolio page",
     "Notes": "NSIA and Vitol established Carbon Vista to invest in carbon avoidance and removals projects, starting in Nigeria. NSIA reports initial USD 50m committed to the vehicle, project cost/size USD 50m, NSIA interest USD 20m, and equity split Vitol 60% / NSIA 40%.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Climate / Energy Transition; Agriculture / Food Security; Infrastructure",
     "Investment approach": "Direct Investment",
     "Source IDs": "S267",
+    "Sector": "Agriculture & food; Infrastructure",
+    "Investment theme": "Climate & environment",
     "Fund / Vehicle / Deal name": "Carbon Vista"
   },
   {
@@ -5760,9 +5887,10 @@ const DATASET = {
     "Source (short)": "EIB ICRF announcement; AFC-DBSA ICRF announcement",
     "Notes": "EIB says NSIA and two private African pension funds committed to the USD 750m ICRF alongside EIB and GCF. AFC later names NSIA and a host of African pension funds among ICRF investors when announcing DBSA participation. Pension fund names remain undisclosed, so only the named NSIA commitment is added as a confirmed row.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure; Climate / Energy Transition; Digital / Technology",
     "Investment approach": "Fund LP",
     "Source IDs": "S270;S271",
+    "Sector": "Infrastructure; Technology & telecoms",
+    "Investment theme": "Climate & environment",
     "Fund / Vehicle / Deal name": "Infrastructure Climate Resilient Fund (ICRF)"
   },
   {
@@ -5781,9 +5909,10 @@ const DATASET = {
     "Source (short)": "MOBILIST / GOV.UK SAIF listing announcements",
     "Notes": "SAIF listed on the Nairobi Securities Exchange as Kenya's first listed infrastructure fund and raised KES 3.4bn. MOBILIST and UK/GOV sources state the listing was anchored by CPF Group and FCDO/MOBILIST, with proceeds for senior debt in renewable energy, digital infrastructure, logistics and electrification.",
     "Asset class normalized": "Real Assets / Infrastructure Debt",
-    "Sector / thematic focus": "Infrastructure; Climate / Energy Transition; Digital / Technology",
     "Investment approach": "Fund LP",
     "Source IDs": "S272;S273;S274",
+    "Sector": "Infrastructure; Technology & telecoms",
+    "Investment theme": "Climate & environment",
     "Fund / Vehicle / Deal name": "Spearhead Africa Infrastructure Fund (SAIF)"
   },
   {
@@ -5802,9 +5931,10 @@ const DATASET = {
     "Source (short)": "InfraCredit 2025 Annual Report; MOBILIST secondary sale",
     "Notes": "InfraCredit 2025 annual report shareholder table names Access ARM Pensions with 5.37bn ordinary shares after the 2025 equity raise/listing and MOBILIST secondary sale. MOBILIST separately states five Nigerian pension funds acquired its shares, bringing total domestic pension funds invested in InfraCredit to seven.",
     "Asset class normalized": "Guarantee / Credit Enhancement",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Direct Investment",
     "Source IDs": "S275;S276",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "InfraCredit"
   },
   {
@@ -5823,9 +5953,10 @@ const DATASET = {
     "Source (short)": "InfraCredit 2025 Annual Report; MOBILIST secondary sale",
     "Notes": "InfraCredit 2025 annual report shareholder table names CardinalStone with 3.503bn ordinary shares after the 2025 equity raise/listing and MOBILIST secondary sale. Public sources still do not name all five pension fund buyers in the MOBILIST secondary transaction.",
     "Asset class normalized": "Guarantee / Credit Enhancement",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Direct Investment",
     "Source IDs": "S275;S276",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "InfraCredit"
   },
   {
@@ -5844,9 +5975,10 @@ const DATASET = {
     "Source (short)": "GEPF Annual Report 2024/25",
     "Notes": "GEPF 2024/25 annual report discloses USD 350m committed to PAIDF II in the Pan-African private markets portfolio.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S219",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Pan African Infrastructure Development Fund II (PAIDF II)"
   },
   {
@@ -5865,9 +5997,10 @@ const DATASET = {
     "Source (short)": "GEPF Annual Report 2024/25",
     "Notes": "GEPF 2024/25 annual report discloses USD 250m committed to PAIDF I in the Pan-African private markets portfolio.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S219",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Pan African Infrastructure Development Fund I (PAIDF I)"
   },
   {
@@ -5886,9 +6019,10 @@ const DATASET = {
     "Source (short)": "GEPF Annual Report 2024/25",
     "Notes": "GEPF 2024/25 annual report discloses USD 60m committed to AIIF4 in the Pan-African private markets portfolio.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S219",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "African Infrastructure Investment Fund 4 (AIIF4)"
   },
   {
@@ -5907,9 +6041,10 @@ const DATASET = {
     "Source (short)": "GEPF Annual Report 2024/25",
     "Notes": "GEPF 2024/25 annual report discloses USD 40m committed to DPI African Development Partners III in the Pan-African private markets portfolio.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S219",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "African Development Partners III (ADP III)"
   },
   {
@@ -5928,9 +6063,10 @@ const DATASET = {
     "Source (short)": "GEPF Annual Report 2024/25",
     "Notes": "GEPF 2024/25 annual report discloses USD 30m committed to DPI African Development Partners II in the Pan-African private markets portfolio.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S219",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "African Development Partners II (ADP II)"
   },
   {
@@ -5949,9 +6085,10 @@ const DATASET = {
     "Source (short)": "GEPF Annual Report 2024/25",
     "Notes": "GEPF 2024/25 annual report discloses USD 25m committed to South Suez Africa Fund II in the Pan-African private markets portfolio.",
     "Asset class normalized": "Fund of Funds",
-    "Sector / thematic focus": "Multi-sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S219",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "South Suez Africa Fund II"
   },
   {
@@ -5970,9 +6107,10 @@ const DATASET = {
     "Source (short)": "GEPF Annual Report 2024/25",
     "Notes": "GEPF 2024/25 annual report discloses USD 20m committed to CAPE IV in the Pan-African private markets portfolio. Existing dashboard evidence separately records aggregate Nigerian pension/CPFA participation in CAPE IV.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S219",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Capital Alliance Private Equity IV (CAPE IV)"
   },
   {
@@ -5991,9 +6129,10 @@ const DATASET = {
     "Source (short)": "GEPF Annual Report 2024/25",
     "Notes": "GEPF 2024/25 annual report discloses USD 10m committed to Verod Capital Growth Fund II in the Pan-African private markets portfolio.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S219",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Verod Capital Growth Fund II"
   },
   {
@@ -6012,9 +6151,10 @@ const DATASET = {
     "Source (short)": "AVCA / Kuramo Fund IV first-close announcement",
     "Notes": "AVCA/Kuramo announcement says Kuramo Africa Opportunity Fund IV achieved a NGN48bn first close with commitments from five Nigerian Pension Fund Administrators. Individual PFAs were not publicly named.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S277",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Kuramo Africa Opportunity Fund IV"
   },
   {
@@ -6033,9 +6173,10 @@ const DATASET = {
     "Source (short)": "The Namibian - GIPF pumps N$800m into Oryx Property",
     "Notes": "The Namibian reports GIPF committed N$800m to a new unlisted commercial property vehicle managed through Oryx/Core Plus, focused on Namibian commercial real estate.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Commercial real estate",
     "Investment approach": "Fund LP / anchor",
     "Source IDs": "S278",
+    "Sector": "Real estate",
+    "Investment theme": "Commercial property",
     "Fund / Vehicle / Deal name": "Oryx/Core Plus Commercial Property unlisted vehicle"
   },
   {
@@ -6054,9 +6195,10 @@ const DATASET = {
     "Source (short)": "The Namibian - Property fund distributes N$22m to GIPF",
     "Notes": "The Namibian reports Tunga Real Estate Fund had N$650m committed capital and GIPF as 99% anchor investor; fund distributed N$22m to GIPF. GIPF 2025 Integrated Annual Report lists Old Mutual Tunga Real Estate Fund at N$615,805,740 fair value at 31 March 2025.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Commercial real estate",
     "Investment approach": "Fund LP / anchor",
     "Source IDs": "S279;S284",
+    "Sector": "Real estate",
+    "Investment theme": "Commercial property",
     "Fund / Vehicle / Deal name": "Tunga Real Estate Fund"
   },
   {
@@ -6075,9 +6217,10 @@ const DATASET = {
     "Source (short)": "TLG fund page; AVCA Series II close; FCMB/Proshare Series II sources",
     "Notes": "Public evidence supports aggregate Nigerian PFA participation but does not identify individual PFAs. FCMB Asset Management reported Series II closed at NGN 20.69bn with 22 investors including 12 PFAs and PFAs providing 78% of capital; TLG states the fund is backed by 19 Nigerian pension funds. Series I had earlier closed at NGN 10.43bn. AVCA member-news release directly confirms Series II closed at NGN20.69bn on 15 July 2026 with 22 investors including 12 PFAs and 78% PFA capital.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "SME Finance",
     "Investment approach": "Fund LP",
     "Source IDs": "S280;S281;S282;S286",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "FCMB-TLG Private Debt Fund"
   },
   {
@@ -6096,9 +6239,10 @@ const DATASET = {
     "Source (short)": "NSIA 2025 audited-results release; NSIA-JICA Impact Innovation Fund announcement",
     "Notes": "NSIA 2025 audited-results release states the USD 50m Impact Innovation Fund was launched with USD 20m from NSIA, USD 14m in Japanese grant funding and expected USD 16m in additional DFI capital. Prior NSIA-JICA release said agreements were finalised and preparations were underway to operationalise the fund.",
     "Asset class normalized": "Venture Capital",
-    "Sector / thematic focus": "SME Finance; Digital / Technology; Agriculture / Food Security; Healthcare; Climate / Energy Transition",
     "Investment approach": "Fund LP / Strategic Fund Sponsor",
     "Source IDs": "S268;S269;S283",
+    "Sector": "Agriculture & food; Healthcare; Technology & telecoms",
+    "Investment theme": "Climate & environment; SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Impact Innovation Fund"
   },
   {
@@ -6117,9 +6261,10 @@ const DATASET = {
     "Source (short)": "GIPF Integrated Annual Report 2025",
     "Notes": "GIPF 2025 Integrated Annual Report lists Nampro Fund II in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S284",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Nampro Fund II"
   },
   {
@@ -6138,9 +6283,10 @@ const DATASET = {
     "Source (short)": "GIPF Integrated Annual Report 2025",
     "Notes": "GIPF 2025 Integrated Annual Report lists The Namibia Procurement Fund in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "SME Finance",
     "Investment approach": "Fund LP",
     "Source IDs": "S284",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "The Namibia Procurement Fund"
   },
   {
@@ -6159,9 +6305,10 @@ const DATASET = {
     "Source (short)": "GIPF Integrated Annual Report 2025",
     "Notes": "GIPF 2025 Integrated Annual Report lists Namibia Infrastructure and Development Investment Fund (Pty) Ltd in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Infrastructure",
-    "Sector / thematic focus": "Infrastructure / Development Finance",
     "Investment approach": "Fund LP",
     "Source IDs": "S284",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Namibia Infrastructure and Development Investment Fund (Pty) Ltd"
   },
   {
@@ -6180,9 +6327,10 @@ const DATASET = {
     "Source (short)": "GIPF Integrated Annual Report 2025",
     "Notes": "GIPF 2025 Integrated Annual Report lists Allegrow Fund (Pty) Ltd in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "SME Finance",
     "Investment approach": "Fund LP",
     "Source IDs": "S284",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Allegrow Fund (Pty) Ltd"
   },
   {
@@ -6201,9 +6349,10 @@ const DATASET = {
     "Source (short)": "GIPF Integrated Annual Report 2025",
     "Notes": "GIPF 2025 Integrated Annual Report lists First Capital Housing Fund in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Affordable Housing",
     "Investment approach": "Fund LP",
     "Source IDs": "S284",
+    "Sector": "Real estate",
+    "Investment theme": "Affordable housing",
     "Fund / Vehicle / Deal name": "First Capital Housing Fund"
   },
   {
@@ -6222,9 +6371,10 @@ const DATASET = {
     "Source (short)": "GIPF Integrated Annual Report 2025",
     "Notes": "GIPF 2025 Integrated Annual Report lists International Housing Fund II SSA Collector in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Affordable Housing",
     "Investment approach": "Fund LP",
     "Source IDs": "S284",
+    "Sector": "Real estate",
+    "Investment theme": "Affordable housing",
     "Fund / Vehicle / Deal name": "International Housing Fund II SSA Collector"
   },
   {
@@ -6243,9 +6393,10 @@ const DATASET = {
     "Source (short)": "GIPF Integrated Annual Report 2025",
     "Notes": "GIPF 2025 Integrated Annual Report lists The Desert Stone Fund in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Affordable Housing",
     "Investment approach": "Fund LP",
     "Source IDs": "S284",
+    "Sector": "Real estate",
+    "Investment theme": "Affordable housing",
     "Fund / Vehicle / Deal name": "The Desert Stone Fund"
   },
   {
@@ -6264,9 +6415,10 @@ const DATASET = {
     "Source (short)": "GIPF Integrated Annual Report 2025",
     "Notes": "GIPF 2025 Integrated Annual Report lists Ino Harith Namibia Infrastructure Fund II in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Infrastructure",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S284",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Ino Harith Namibia Infrastructure Fund II"
   },
   {
@@ -6285,9 +6437,10 @@ const DATASET = {
     "Source (short)": "GIPF Integrated Annual Report 2025",
     "Notes": "GIPF 2025 Integrated Annual Report lists Ino Harith Namibia Infrastructure Fund I in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Infrastructure",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S284",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Ino Harith Namibia Infrastructure Fund I"
   },
   {
@@ -6306,9 +6459,10 @@ const DATASET = {
     "Source (short)": "GIPF Integrated Annual Report 2025",
     "Notes": "GIPF 2025 Integrated Annual Report lists Konigstein Affordable Housing Fund in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Affordable Housing",
     "Investment approach": "Fund LP",
     "Source IDs": "S284",
+    "Sector": "Real estate",
+    "Investment theme": "Affordable housing",
     "Fund / Vehicle / Deal name": "Konigstein Affordable Housing Fund"
   },
   {
@@ -6327,9 +6481,10 @@ const DATASET = {
     "Source (short)": "GIPF Integrated Annual Report 2025",
     "Notes": "GIPF 2025 Integrated Annual Report lists Konigstein Capital Property Investment Fund in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Property",
     "Investment approach": "Fund LP",
     "Source IDs": "S284",
+    "Sector": "Real estate",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Konigstein Capital Property Investment Fund"
   },
   {
@@ -6348,9 +6503,10 @@ const DATASET = {
     "Source (short)": "GIPF Integrated Annual Report 2025",
     "Notes": "GIPF 2025 Integrated Annual Report lists Mergence Namibia in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Infrastructure",
-    "Sector / thematic focus": "Infrastructure / Development Finance",
     "Investment approach": "Fund LP",
     "Source IDs": "S284",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Mergence Namibia"
   },
   {
@@ -6369,9 +6525,10 @@ const DATASET = {
     "Source (short)": "GIPF Integrated Annual Report 2025",
     "Notes": "GIPF 2025 Integrated Annual Report lists Namibia Mid Cap Fund in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "SME Finance",
     "Investment approach": "Fund LP",
     "Source IDs": "S284",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Namibia Mid Cap Fund"
   },
   {
@@ -6390,9 +6547,10 @@ const DATASET = {
     "Source (short)": "GIPF Integrated Annual Report 2025",
     "Notes": "GIPF 2025 Integrated Annual Report lists Old Mutual Infrastructure Equity Investment Fund Trust in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Infrastructure",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S284",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Old Mutual Infrastructure Equity Investment Fund Trust"
   },
   {
@@ -6411,9 +6569,10 @@ const DATASET = {
     "Source (short)": "GIPF Integrated Annual Report 2025",
     "Notes": "GIPF 2025 Integrated Annual Report lists Old Mutual Expanded Infrastructure Fund in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Infrastructure",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S284",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Old Mutual Expanded Infrastructure Fund"
   },
   {
@@ -6432,9 +6591,10 @@ const DATASET = {
     "Source (short)": "GIPF Integrated Annual Report 2025",
     "Notes": "GIPF 2025 Integrated Annual Report lists Preferred Investment Property Fund Trust in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Property",
     "Investment approach": "Fund LP",
     "Source IDs": "S284",
+    "Sector": "Real estate",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Preferred Investment Property Fund Trust"
   },
   {
@@ -6453,9 +6613,10 @@ const DATASET = {
     "Source (short)": "GIPF Integrated Annual Report 2025",
     "Notes": "GIPF 2025 Integrated Annual Report lists The Frontier Property Trust in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Property",
     "Investment approach": "Fund LP",
     "Source IDs": "S284",
+    "Sector": "Real estate",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "The Frontier Property Trust"
   },
   {
@@ -6474,9 +6635,10 @@ const DATASET = {
     "Source (short)": "GIPF Integrated Annual Report 2025",
     "Notes": "GIPF 2025 Integrated Annual Report lists Spitz Capital (Pty) Ltd in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S284",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Spitz Capital (Pty) Ltd"
   },
   {
@@ -6495,9 +6657,10 @@ const DATASET = {
     "Source (short)": "GIPF Integrated Annual Report 2025",
     "Notes": "GIPF 2025 Integrated Annual Report lists Tulive Private Equity in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S284",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Tulive Private Equity"
   },
   {
@@ -6516,9 +6679,10 @@ const DATASET = {
     "Source (short)": "GIPF Integrated Annual Report 2025",
     "Notes": "GIPF 2025 Integrated Annual Report lists The VPB Namibia Growth Fund in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Growth Equity",
     "Investment approach": "Fund LP",
     "Source IDs": "S284",
+    "Sector": "Sector unspecified",
+    "Investment theme": "Growth companies",
     "Fund / Vehicle / Deal name": "The VPB Namibia Growth Fund"
   },
   {
@@ -6537,9 +6701,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists Old Mutual Private Equity Fund IV under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Old Mutual Private Equity Fund IV"
   },
   {
@@ -6558,9 +6723,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists AP Ventures Fund II LP under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Venture Capital",
-    "Sector / thematic focus": "Climate / Energy Transition",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Sector unspecified",
+    "Investment theme": "Climate & environment",
     "Fund / Vehicle / Deal name": "AP Ventures Fund II LP"
   },
   {
@@ -6579,9 +6745,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists AP Ventures Fund I LP under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Venture Capital",
-    "Sector / thematic focus": "Climate / Energy Transition",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Sector unspecified",
+    "Investment theme": "Climate & environment",
     "Fund / Vehicle / Deal name": "AP Ventures Fund I LP"
   },
   {
@@ -6600,9 +6767,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists Arch Property Fund (Pty) Ltd under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Property",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Real estate",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Arch Property Fund (Pty) Ltd"
   },
   {
@@ -6621,9 +6789,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists Africa50 Project Finance under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Infrastructure",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Africa50 Project Finance"
   },
   {
@@ -6642,9 +6811,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists Sanlam Private Equity Mid-Market Fund under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Mid-market",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Sanlam Private Equity Mid-Market Fund"
   },
   {
@@ -6663,9 +6833,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists Housing Impact Fund of South Africa under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Affordable Housing",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Real estate",
+    "Investment theme": "Affordable housing",
     "Fund / Vehicle / Deal name": "Housing Impact Fund of South Africa"
   },
   {
@@ -6684,9 +6855,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists Virunga Africa Fund I under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable. Normalized from annexure numeral style \"Fund 1\" to dashboard style \"Fund I\".",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Virunga Africa Fund I"
   },
   {
@@ -6705,9 +6877,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists Trinitas Private Equity Continuity Fund under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Trinitas Private Equity Continuity Fund"
   },
   {
@@ -6726,9 +6899,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists Schools and Education Investment Impact Fund of SA under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Education",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Education",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Schools and Education Investment Impact Fund of SA"
   },
   {
@@ -6747,9 +6921,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists Convergence Partners Digital Infrastructure Fund under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Infrastructure",
-    "Sector / thematic focus": "Digital Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Technology & telecoms",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Convergence Partners Digital Infrastructure Fund"
   },
   {
@@ -6768,9 +6943,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists Mahlako Energy Fund I under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Infrastructure",
-    "Sector / thematic focus": "Energy",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Energy",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Mahlako Energy Fund I"
   },
   {
@@ -6789,9 +6965,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists Kleoss Fund (A & B) under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Mid-market",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Kleoss Fund (A & B)"
   },
   {
@@ -6810,9 +6987,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists Kuramo Africa Opportunity II (Mauritius) LLC under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Kuramo Africa Opportunity II (Mauritius) LLC"
   },
   {
@@ -6831,9 +7009,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists Reimagine Social Impact Retail Fund under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Impact / Retail",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Real estate",
+    "Investment theme": "Commercial property; Impact investing",
     "Fund / Vehicle / Deal name": "Reimagine Social Impact Retail Fund"
   },
   {
@@ -6852,9 +7031,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists Ethos Private Equity Fund VI under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Ethos Private Equity Fund VI"
   },
   {
@@ -6873,9 +7053,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists African Infrastructure Investment Fund under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Infrastructure",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "African Infrastructure Investment Fund"
   },
   {
@@ -6894,9 +7075,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists Sanari 3S Growth Fund under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Growth Equity",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Sector unspecified",
+    "Investment theme": "Growth companies",
     "Fund / Vehicle / Deal name": "Sanari 3S Growth Fund"
   },
   {
@@ -6915,9 +7097,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists Pan African Private Equity Fund III under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Pan African Private Equity Fund III"
   },
   {
@@ -6936,9 +7119,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists SA SME Fund under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Fund of Funds",
-    "Sector / thematic focus": "SME Finance",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "SA SME Fund"
   },
   {
@@ -6957,9 +7141,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists Alterra Africa Accelerator Fund under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Alterra Africa Accelerator Fund"
   },
   {
@@ -6978,9 +7163,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists Fireball Fund 1 under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Venture Capital",
-    "Sector / thematic focus": "Technology",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Technology & telecoms",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Fireball Fund 1"
   },
   {
@@ -6999,9 +7185,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists Africa50 Project Development Fund under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Infrastructure",
-    "Sector / thematic focus": "Infrastructure Project Development",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Africa50 Project Development Fund"
   },
   {
@@ -7020,9 +7207,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists Neoma African Fund III under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Neoma African Fund III"
   },
   {
@@ -7041,9 +7229,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists West Africa Emerging Markets Growth Fund under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Growth Equity",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Sector unspecified",
+    "Investment theme": "Growth companies",
     "Fund / Vehicle / Deal name": "West Africa Emerging Markets Growth Fund"
   },
   {
@@ -7062,9 +7251,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists Medu Capital Fund III under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Mid-market",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "Medu Capital Fund III"
   },
   {
@@ -7083,9 +7273,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists Vantage Mezzanine Fund II under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "Mezzanine",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Sector unspecified",
+    "Investment theme": "Mezzanine finance",
     "Fund / Vehicle / Deal name": "Vantage Mezzanine Fund II"
   },
   {
@@ -7104,9 +7295,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists South African Workforce Housing Fund I under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Affordable / Workforce Housing",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Real estate",
+    "Investment theme": "Affordable housing",
     "Fund / Vehicle / Deal name": "South African Workforce Housing Fund I"
   },
   {
@@ -7125,9 +7317,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists Temo Mezzanine Finance and Principal Investment Fund I under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "Mezzanine",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Sector unspecified",
+    "Investment theme": "Mezzanine finance",
     "Fund / Vehicle / Deal name": "Temo Mezzanine Finance and Principal Investment Fund I"
   },
   {
@@ -7146,9 +7339,10 @@ const DATASET = {
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
     "Notes": "GEPF 2025 AFS annexure lists IDF Capital under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "SME Finance",
     "Investment approach": "Fund LP",
     "Source IDs": "S285",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "IDF Capital"
   },
   {
@@ -7167,9 +7361,10 @@ const DATASET = {
     "Source (short)": "CRF FY2025 investment schedule",
     "Notes": "GP reports ZAR 2.8bn final close in October 2026 and domestic pension, insurance, bank and asset manager LPs.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-Sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S316; S318",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Infinite Partners Core Equity Fund II"
   },
   {
@@ -7188,9 +7383,10 @@ const DATASET = {
     "Source (short)": "CRF FY2025 investment schedule",
     "Notes": "Underlying asset unspecified.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-Sector",
     "Investment approach": "Co-investment",
     "Source IDs": "S316",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Infinite Partners Co-Investment Partnership"
   },
   {
@@ -7209,9 +7405,10 @@ const DATASET = {
     "Source (short)": "CRF FY2025 investment schedule",
     "Notes": "Separate e4 co-investment partnership in audited schedule.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Digital / Technology",
     "Investment approach": "Co-investment",
     "Source IDs": "S316",
+    "Sector": "Technology & telecoms",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Infinite Partners Co-Investment Partnership (e4)"
   },
   {
@@ -7230,9 +7427,10 @@ const DATASET = {
     "Source (short)": "CRF FY2025 investment schedule",
     "Notes": "Local infrastructure partnership.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Fund LP",
     "Source IDs": "S316",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Infra Impact Mid-Market Infrastructure Fund I"
   },
   {
@@ -7251,9 +7449,10 @@ const DATASET = {
     "Source (short)": "CRF FY2025 investment schedule",
     "Notes": "Venture capital fund of funds. DSTI identifies CRF ticket separately from vehicle total. PIC also participated.",
     "Asset class normalized": "Venture Capital",
-    "Sector / thematic focus": "SME Finance",
     "Investment approach": "Fund LP",
     "Source IDs": "S316; S317",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance",
     "Fund / Vehicle / Deal name": "SA SME Fund of VC Funds"
   },
   {
@@ -7272,9 +7471,10 @@ const DATASET = {
     "Source (short)": "CRF FY2025 investment schedule",
     "Notes": "Foreign instrument and Regulation 28 schedules identify III at ZAR 141,243,946 carrying value. Commitment schedule labels it II and reports ZAR 153,116,000. Ticket pending reconciliation.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "Multi-Sector",
     "Investment approach": "Fund LP",
     "Source IDs": "S316",
+    "Sector": "Multi-sector",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Vantage Mezzanine III Pan Africa Sub Fund"
   },
   {
@@ -7293,9 +7493,10 @@ const DATASET = {
     "Source (short)": "PIDG: Takoradi floating dock financing",
     "Notes": "Project closed 10 November. USD 137m is total project cost. Individual schemes and Petra tranche undisclosed.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Direct Investment",
     "Source IDs": "S319; S320",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Project Shiprite (Takoradi Floating Dock)"
   },
   {
@@ -7314,9 +7515,10 @@ const DATASET = {
     "Source (short)": "FSDEA 2024 accounts, investment review and equity holdings",
     "Notes": "Acquisition cost for 0.20% of share capital.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Financial Inclusion / Financial Services",
     "Investment approach": "Direct Investment",
     "Source IDs": "S321",
+    "Sector": "Financial services",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Eastern and Southern African Trade and Development Bank (TDB)"
   },
   {
@@ -7335,9 +7537,10 @@ const DATASET = {
     "Source (short)": "FSDEA 2024 accounts, investment review and equity holdings",
     "Notes": "Acquisition cost for 0.54% of share capital.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure",
     "Investment approach": "Direct Investment",
     "Source IDs": "S321",
+    "Sector": "Infrastructure",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Africa Finance Corporation (AFC)"
   },
   {
@@ -7356,9 +7559,10 @@ const DATASET = {
     "Source (short)": "FSDEA 2024 accounts, investment review and equity holdings",
     "Notes": "Acquisition cost for 0.19% of share capital.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Financial Inclusion / Financial Services",
     "Investment approach": "Direct Investment",
     "Source IDs": "S321",
+    "Sector": "Financial services",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "African Export-Import Bank (Afreximbank)"
   },
   {
@@ -7377,9 +7581,10 @@ const DATASET = {
     "Source (short)": "FSDEA 2024 accounts, investment review and equity holdings",
     "Notes": "Equity investment announced October 2024. Existing shareholders included Boxmoor Hills DMCC and Eagle Eye Asset Holdings Pte Ltd.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Mining / Natural Resources",
     "Investment approach": "Direct Investment",
     "Source IDs": "S321",
+    "Sector": "Mining & natural resources",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "FG Gold Limited (Baomahun gold project)"
   },
   {
@@ -7398,9 +7603,10 @@ const DATASET = {
     "Source (short)": "Tanzania CAG public authorities report 2016/17",
     "Notes": "JV launched January 2014 with Azimio. Original agreed NSSF interest 45%. USD 129m is cumulative deployment. Project stalled and sale efforts resumed in 2026.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Real Estate / Housing",
     "Investment approach": "Direct Investment",
     "Source IDs": "S322; S323",
+    "Sector": "Real estate",
+    "Investment theme": null,
     "Fund / Vehicle / Deal name": "Dege Eco Village (Hifadhi Builders Limited)"
   },
   {
@@ -7419,9 +7625,10 @@ const DATASET = {
     "Source (short)": "ALP H1 2026; Acorn I-REIT H1 2025",
     "Notes": "Kenyan pension participation confirmed to the project team. County Pension Fund attribution is inferred: ALP lists Equity Nominees Limited A/C 00132 with 1,000,000 units (2.5%) at 30 June 2026; Acorn separately identifies the same nominee account as County Pension Fund. ALP-specific beneficial ownership and subscription amount remain unverified.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Industrial / Logistics",
     "Investment approach": "Fund LP",
     "Source IDs": "S324; S325; S326",
+    "Sector": "Real estate",
+    "Investment theme": "Industrial & logistics property",
     "Fund / Vehicle / Deal name": "ALP Industrial REIT"
   },
   {
@@ -7440,9 +7647,10 @@ const DATASET = {
     "Source (short)": "IFC, 17 July 2025",
     "Notes": "IFC confirms pension funds participated among local and regional investors. Scheme names, domiciles, number and tickets are undisclosed. XOF 52bn (USD 90.4m) is the total issue. Keur Samba issued the bond for NSIA Banque Benin. IFC invested nearly XOF 14bn, and BOAD and BII invested nearly XOF 8bn each.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "SME Finance; Gender Lens; Climate / Energy Transition",
     "Investment approach": "Securitized Debt",
     "Source IDs": "S327",
+    "Sector": "Sector unspecified",
+    "Investment theme": "Climate & environment; Gender lens; SME & mid-market finance",
     "Fund / Vehicle / Deal name": "NSIA Banque Benin 2025–2030 securitization (Keur Samba)"
   },
   {
@@ -7461,9 +7669,10 @@ const DATASET = {
     "Source (short)": "CRF FY2025 investment schedule",
     "Notes": "CRF reports a ZAR 6,257,222 holding at 30 June 2025. Original subscription amount and date are undisclosed. The fund first closed in 2019.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "Financial inclusion; Infrastructure; Telecoms",
     "Investment approach": "Fund LP",
     "Source IDs": "S328; S329",
+    "Sector": "Financial services; Infrastructure; Technology & telecoms",
+    "Investment theme": "Financial inclusion",
     "Fund / Vehicle / Deal name": "Ninety One Africa Credit Opportunities Fund 2 (ACO II)"
   }
 ],
@@ -7485,8 +7694,9 @@ const DATASET = {
     "Next milestone": "Manager selection and disclosure of the NSSF anchor subscription or first close.",
     "Source URL": "https://aspiremarketguides.com/alternative-investments/impactalpha-africa-introducing-african-pension-funds-to-alternative-assets/",
     "Asset class normalized": "Fund of Funds",
-    "Sector / thematic focus": "Generalist",
-    "Investment approach": "Prospective investment"
+    "Investment approach": "Prospective investment",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Entity / prospective allocator": "Nigerian pension funds (19 interested)",
@@ -7505,8 +7715,9 @@ const DATASET = {
     "Next milestone": "First close and disclosure of subscribing pension funds.",
     "Source URL": "https://fsdafrica.org/uk-funded-fsd-africa-partners-with-nigerias-pension-industry-on-proposed-us750-million-infrastructure-fund/",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure",
-    "Investment approach": "Prospective investment"
+    "Investment approach": "Prospective investment",
+    "Sector": "Infrastructure",
+    "Investment theme": null
   },
   {
     "Entity / prospective allocator": "FONSIS",
@@ -7525,8 +7736,9 @@ const DATASET = {
     "Next milestone": "Announcement of the recipient funds and amounts allocated.",
     "Source URL": "https://www.fonsis.org/fonsis-kfw/",
     "Asset class normalized": "Fund of Funds / SME Finance",
-    "Sector / thematic focus": null,
-    "Investment approach": "Prospective investment"
+    "Investment approach": "Prospective investment",
+    "Sector": "Sector unspecified",
+    "Investment theme": null
   },
   {
     "Entity / prospective allocator": "National Social Security Fund (NSSF Kenya)",
@@ -7545,8 +7757,9 @@ const DATASET = {
     "Next milestone": "Contract award, pilot-phase financing terms and disclosure of the NSSF contribution.",
     "Source URL": "https://www.nssf.or.ke/tenders",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Urban development",
-    "Investment approach": "Prospective investment"
+    "Investment approach": "Prospective investment",
+    "Sector": "Real estate",
+    "Investment theme": null
   },
   {
     "Entity / prospective allocator": "Ghana Infrastructure Investment Fund (GIIF)",
@@ -7565,8 +7778,9 @@ const DATASET = {
     "Next milestone": "Financial close and disclosure of GIIF financing for the 10,000-bed project.",
     "Source URL": "https://mofep.gov.gh/sites/default/files/reports/economic/2025-Annual-Report-on-PPP-Projects.pdf#page=13",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Student housing",
-    "Investment approach": "Prospective investment"
+    "Investment approach": "Prospective investment",
+    "Sector": "Real estate",
+    "Investment theme": "Student housing"
   },
   {
     "Entity / prospective allocator": "FONSIS",
@@ -7585,8 +7799,9 @@ const DATASET = {
     "Next milestone": "Legal formation, manager appointment and first capital subscriptions.",
     "Source URL": "https://aps.sn/investissement-le-fonsis-prepare-deux-nouveaux-fonds-dun-montant-global-de-531-milliards-de-francs-cfa/",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Renewable energy",
-    "Investment approach": "Prospective investment"
+    "Investment approach": "Prospective investment",
+    "Sector": "Energy",
+    "Investment theme": "Renewable energy"
   },
   {
     "Entity / prospective allocator": "Fundo Soberano de Angola (FSDEA)",
@@ -7605,8 +7820,9 @@ const DATASET = {
     "Next milestone": "Identify the first new project and FSDEA financing under the partnership. Baomahun is an existing holding.",
     "Source URL": "https://sound.africa.com/business/fsdea-and-boxmoor-sign-strategic-partnership-to-advance-mining-investment-across-africa",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Mining",
-    "Investment approach": "Prospective investment"
+    "Investment approach": "Prospective investment",
+    "Sector": "Mining & natural resources",
+    "Investment theme": null
   },
   {
     "Entity / prospective allocator": "NSSF Uganda and regional pension schemes",
@@ -7625,8 +7841,9 @@ const DATASET = {
     "Next milestone": "Formal establishment and signed subscriptions by the participating pension schemes.",
     "Source URL": "https://www.theeastafrican.co.ke/tea/business-tech/nssf-uganda-targets-to-raise-300m-from-east-africa-diaspora-5600714",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure; Real estate",
-    "Investment approach": "Prospective investment"
+    "Investment approach": "Prospective investment",
+    "Sector": "Infrastructure; Real estate",
+    "Investment theme": null
   }
 ],
   "Source_Library": [
@@ -11934,8 +12151,9 @@ const DATASET = {
     "Other named LPs": "—",
     "Co-investor pattern note": "BII-anchored DFI + 1 Ghanaian pension trustee. First Ghanaian PF commitment under 5% alts rule.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "SME Finance",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance"
   },
   {
     "Fund / Vehicle": "Growth Investment Partners (GIP) Zambia",
@@ -11951,8 +12169,9 @@ const DATASET = {
     "Other named LPs": "—",
     "Co-investor pattern note": "Largest single disclosed Zambian-pension alts commitment. Trilateral DFI+pension anchor model.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "SME Finance",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance"
   },
   {
     "Fund / Vehicle": "Ci-Gaba Fund of Funds",
@@ -11968,8 +12187,9 @@ const DATASET = {
     "Other named LPs": "Small Foundation",
     "Co-investor pattern note": "West Africa's first domestically-domiciled private FoF. Ghanaian pensions >2/3 of first close.",
     "Asset class normalized": "Fund of Funds",
-    "Sector / thematic focus": "Generalist",
-    "Investment approach": "Fund of Funds LP"
+    "Investment approach": "Fund of Funds LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "ARM-Harith Infrastructure Fund I",
@@ -11985,8 +12205,9 @@ const DATASET = {
     "Other named LPs": "—",
     "Co-investor pattern note": "Landmark first-Nigerian-pension-funded infra fund.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Infrastructure",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Oyass Capital (SME fund)",
@@ -12002,8 +12223,9 @@ const DATASET = {
     "Other named LPs": "—",
     "Co-investor pattern note": "FONSIS source describes Oyass Capital as an SME-focused private-equity fund/financing vehicle set up with KfW/World Bank support; management mandate awarded to SEAF.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Infrastructure; SME Finance; Financial Inclusion / Financial Services",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Financial services; Infrastructure",
+    "Investment theme": "SME & mid-market finance"
   },
   {
     "Fund / Vehicle": "Yield Uganda Investment Fund",
@@ -12019,8 +12241,9 @@ const DATASET = {
     "Other named LPs": "—",
     "Co-investor pattern note": "NSSF Uganda founding LP alongside EU + IFAD. [Phase 6 correction: NSSF Uganda's founding contribution was EUR 2m (not EUR 12m); EUR 12m was the TOTAL first close including EU/IFAD EUR 10m. Later EUR 8m added by Soros Economic Development Fund + FCA Investments brought total to EUR 20m.]",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Agriculture / Food Security",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Agriculture & food",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Ascent Rift Valley Fund I (ARVF I)",
@@ -12036,8 +12259,9 @@ const DATASET = {
     "Other named LPs": "Family offices, other institutional investors",
     "Co-investor pattern note": "Historical pioneer fund for East African pension PE participation. DFI project-database cross-check adds BII and FMO to the existing Norfund/OeEB ARVF I record.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "SME Finance",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance"
   },
   {
     "Fund / Vehicle": "Ascent Rift Valley Fund II (ARVF II)",
@@ -12053,8 +12277,9 @@ const DATASET = {
     "Other named LPs": "SDG Frontier Fund; PTA Zep-Re",
     "Co-investor pattern note": "Strong DFI cluster alongside re-up of East African pension LPs. Source narrative: ARVF was 'the only local PE fund continually unlocking local pension investment' as of 2015.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "SME Finance",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance"
   },
   {
     "Fund / Vehicle": "Adenia Capital V",
@@ -12070,8 +12295,9 @@ const DATASET = {
     "Other named LPs": "Blue Earth Capital, Casey Family Programs, South Suez Capital, European family offices",
     "Co-investor pattern note": "~30 LPs total; >60% historical DFI re-ups; categorical 'Kenyan + Ghanaian pension funds' mentioned in press release but not individually named. [Phase 6 update: comprehensive LP list confirmed via EIB disclosure. 10 DFIs + PIC SA + categorical Kenyan/Ghanaian PFs + family offices = ~30 LP entities total.]",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Generalist",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Catalyst Fund II",
@@ -12087,8 +12313,9 @@ const DATASET = {
     "Other named LPs": "Family offices, regional investors",
     "Co-investor pattern note": "Single largest East African PE fund with disclosed local-pension cohort. DFI project-database cross-check adds SIFEM to the named Catalyst Fund II DFI LP set.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Generalist",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Vantage Mezzanine IV (Pan-African sub-fund)",
@@ -12104,8 +12331,9 @@ const DATASET = {
     "Other named LPs": "European endowments, private-sector insurers",
     "Co-investor pattern note": "Vantage's 'historical pattern' of substantial SA pension LP base; specific names not publicly itemised. DFI project-database cross-check adds Swedfund to the named Vantage Mezzanine IV DFI LP set.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "Generalist",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "AfricInvest FIVE (Financial Inclusion Vehicle)",
@@ -12121,8 +12349,9 @@ const DATASET = {
     "Other named LPs": "—",
     "Co-investor pattern note": "Evergreen platform; CBK Pension Fund Kenya was first African pension LP in 2018; multiple closes since. CBK Pension Fund LP since Oct 2018 second close.",
     "Asset class normalized": "Platform / Holding Company",
-    "Sector / thematic focus": "Financial Inclusion / Financial Services; Multi-Sector",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Financial services",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Aleyo Capital Fund I",
@@ -12138,8 +12367,9 @@ const DATASET = {
     "Other named LPs": "—",
     "Co-investor pattern note": "BPOPF domestic incubation programme — single-LP-anchor model.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Generalist",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Africa Lighthouse Capital Fund I",
@@ -12155,8 +12385,9 @@ const DATASET = {
     "Other named LPs": "—",
     "Co-investor pattern note": "Sister vehicle to Aleyo; BPOPF anchor.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Generalist",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Africa50 (general)",
@@ -12172,8 +12403,9 @@ const DATASET = {
     "Other named LPs": "—",
     "Co-investor pattern note": "Continental infrastructure platform. PIC's 2025 commitment is largest single PF equity shareholding.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Infrastructure",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Africa50 Infrastructure Acceleration Fund (IAF)",
@@ -12189,8 +12421,9 @@ const DATASET = {
     "Other named LPs": "Attijariwafa Bank (Morocco), Arab Bank for Economic Development in Africa, West African Development Bank (BOAD), Axian Group",
     "Co-investor pattern note": "First major pan-African infra fund majority-funded by African institutions. May 2025 Africa50 release adds Kenya PSSS/PSSF and CNPS Cameroon as recent African PF LPs.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Infrastructure",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Africa Finance Corporation (AFC) — equity shareholders",
@@ -12206,8 +12439,9 @@ const DATASET = {
     "Other named LPs": "Central Bank of Nigeria 38%; private investors 62%",
     "Co-investor pattern note": "Continental institutional-equity vehicle. By count of institutions, AFC participation is the MOST COMMON form of cross-border African pension/SWF alts deployment.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Infrastructure",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Pembani Remgro Infrastructure Fund",
@@ -12223,8 +12457,9 @@ const DATASET = {
     "Other named LPs": "—",
     "Co-investor pattern note": "PIC anchor; significant African-LP-funded infra fund.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Infrastructure",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Convergence Partners Communications Infrastructure Fund",
@@ -12240,8 +12475,9 @@ const DATASET = {
     "Other named LPs": "—",
     "Co-investor pattern note": "Digital infrastructure; PIC participant. DFI project-database cross-check replaces generic DFI label with named BII and IFC commitments.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure; Digital / Technology",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Infrastructure; Technology & telecoms",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Wessal Capital (SWF joint investment vehicle)",
@@ -12257,8 +12493,9 @@ const DATASET = {
     "Other named LPs": "Al Ajial Investment Fund Holding; Mubadala; Public Investment Fund; Qatar Holding",
     "Co-investor pattern note": "Ithmar describes Wessal as a joint investment vehicle, equally owned by five SWFs. Specific launched projects: Wessal Bouregreg and Wessal Casa-Port.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure; Real Estate / Housing",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Infrastructure; Real estate",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Mohammed VI Fund for Investment",
@@ -12274,8 +12511,9 @@ const DATASET = {
     "Other named LPs": "Anchors various Moroccan sectoral funds",
     "Co-investor pattern note": "Capitalised Moroccan strategic SWF — anchor for sub-funds.",
     "Asset class normalized": "Mixed / Multi-Asset",
-    "Sector / thematic focus": "Multi-Sector",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Nigeria Infrastructure Fund (NIF, NSIA sub-fund)",
@@ -12291,8 +12529,9 @@ const DATASET = {
     "Other named LPs": "—",
     "Co-investor pattern note": "NIF is NSIA's direct-deal sub-fund; received USD 550m additional govt funding FY24.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Infrastructure; Agriculture / Food Security; Healthcare",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Agriculture & food; Healthcare; Infrastructure",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "TSFE-ADQ Egyptian Health Platform",
@@ -12308,8 +12547,9 @@ const DATASET = {
     "Other named LPs": "ADQ (UAE SWF)",
     "Co-investor pattern note": "Bilateral SWF healthcare platform.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Healthcare",
-    "Investment approach": "Platform / Anchor Sponsor"
+    "Investment approach": "Platform / Anchor Sponsor",
+    "Sector": "Healthcare",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Sahel Capital Fund for Agricultural Finance in Nigeria (FAFIN)",
@@ -12325,8 +12565,9 @@ const DATASET = {
     "Other named LPs": "—",
     "Co-investor pattern note": "NSIA's earliest disclosed PE fund LP position; alongside three DFIs.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Agriculture / Food Security",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Agriculture & food",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Capital Alliance Private Equity III (CAPE III)",
@@ -12342,8 +12583,9 @@ const DATASET = {
     "Other named LPs": "Not publicly named",
     "Co-investor pattern note": "ACA reported about USD 45m from local pension funds into CAPE III. Individual PFAs not publicly named.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Generalist",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Capital Alliance Private Equity IV (CAPE IV)",
@@ -12359,8 +12601,9 @@ const DATASET = {
     "Other named LPs": "Public and private pension funds; sovereign wealth funds; funds of funds",
     "Co-investor pattern note": "GEPF 2024/25 annual report discloses USD 20m committed to CAPE IV; BII mobilisation study and PenCom reporting separately confirm Nigerian pension/CPFA participation via a local-currency-enabled vehicle/capital calls.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Generalist",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Rwanda SME Growth Fund",
@@ -12376,8 +12619,9 @@ const DATASET = {
     "Other named LPs": "—",
     "Co-investor pattern note": "First permanent capital vehicle anchored by an African pension fund (per RSSB CEO). Three regional firsts: pension-fund-led SME-only mandate, anchor permanent-capital vehicle, pension-fund TA facility.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "SME Finance",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance"
   },
   {
     "Fund / Vehicle": "Mirepa Capital SME Fund I",
@@ -12393,8 +12637,9 @@ const DATASET = {
     "Other named LPs": "-",
     "Co-investor pattern note": "Second Ghana fund anchored solely by local investors (after Injaro IGVCF). 100% local-LP-funded. Confirms Ghana's emerging mandated-minimum-alts policy is producing real deal flow.",
     "Asset class normalized": "Venture Capital",
-    "Sector / thematic focus": "SME Finance",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance"
   },
   {
     "Fund / Vehicle": "Injaro Ghana Venture Capital Fund (IGVCF)",
@@ -12410,8 +12655,9 @@ const DATASET = {
     "Other named LPs": "-",
     "Co-investor pattern note": "FIRST Ghana fund of its kind anchored by local pension funds. Historical precedent for Mirepa I, Ci-Gaba, GIP Ghana model. Ghana cedi-denominated.",
     "Asset class normalized": "Venture Capital",
-    "Sector / thematic focus": "SME Finance",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance"
   },
   {
     "Fund / Vehicle": "Africa Food Security Fund (AFSF)",
@@ -12427,8 +12673,9 @@ const DATASET = {
     "Other named LPs": "Kuramo Capital Management",
     "Co-investor pattern note": "DGGF news release names PIC/GEPF in first-round investor group alongside DFIs and DGGF; Kuramo subsequently joined to bring commitments to USD 84m.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Agriculture / Food Security",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Agriculture & food",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Alitheia IDF Fund",
@@ -12444,8 +12691,9 @@ const DATASET = {
     "Other named LPs": "Soros Economic Development Fund",
     "Co-investor pattern note": "NSIA names Alitheia IDF as an investment; SEDF describes Alitheia IDF as a USD 100m gender-lens fund. NSIA ticket size not disclosed.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Gender Lens",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "Gender lens"
   },
   {
     "Fund / Vehicle": "Ingressive Capital Fund / funds",
@@ -12461,8 +12709,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "NSIA names Ingressive Capital as an investment; specific NSIA vehicle/vintage and ticket size not publicly disclosed.",
     "Asset class normalized": "Venture Capital",
-    "Sector / thematic focus": "SME Finance; Digital / Technology",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Technology & telecoms",
+    "Investment theme": "SME & mid-market finance"
   },
   {
     "Fund / Vehicle": "Verod Growth Fund II",
@@ -12478,8 +12727,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "NSIA impact report identifies a USD 5m FGF commitment to Verod Growth Fund II. DFI project-database cross-check identifies FMO as a Verod Capital Growth II investor.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Infrastructure",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Infrastructure",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Verod Growth Fund III",
@@ -12495,8 +12745,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "NSIA impact report identifies a USD 7.5m FGF commitment to Verod Growth Fund III. DFI project-database cross-check identifies BII, BIO, FMO, IFC, Norfund and Proparco/FISEA as Verod Growth Fund III investors.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Infrastructure",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Infrastructure",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "MedServe oncology and diagnostics expansion",
@@ -12512,8 +12763,9 @@ const DATASET = {
     "Other named LPs": "International Development Association Private Sector Window Local Currency Facility",
     "Co-investor pattern note": "IFC provided roughly NGN 14.2bn / USD 24.5m local-currency financing for NSIA's wholly owned MedServe expansion program.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Healthcare",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Healthcare",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "InfraCredit",
@@ -12529,8 +12781,9 @@ const DATASET = {
     "Other named LPs": "Africa Finance Corporation; Leadway Assurance; AIICO Insurance; FCDO / MOBILIST",
     "Co-investor pattern note": "NSIA established InfraCredit with GuarantCo/PIDG. InfraCredit 2025 financials name Access ARM Pensions and CardinalStone as shareholder entries; MOBILIST then sold its shares to five Nigerian PFAs, bringing total domestic pension funds invested in InfraCredit to seven, though not all buyers are publicly named.",
     "Asset class normalized": "Guarantee / Credit Enhancement",
-    "Sector / thematic focus": "Infrastructure",
-    "Investment approach": "Guarantee-backed Instrument"
+    "Investment approach": "Guarantee-backed Instrument",
+    "Sector": "Infrastructure",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Construction Finance Warehouse Facility (CFWF)",
@@ -12546,8 +12799,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "NSIA provided NGN 10bn anchor funding; FSD Africa supported facility set-up costs through technical assistance rather than a disclosed LP/co-investment commitment.",
     "Asset class normalized": "Guarantee / Credit Enhancement",
-    "Sector / thematic focus": "Infrastructure; Digital / Technology",
-    "Investment approach": "Guarantee-backed Instrument"
+    "Investment approach": "Guarantee-backed Instrument",
+    "Sector": "Infrastructure; Technology & telecoms",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Oasis Africa VC Fund (OAF)",
@@ -12563,8 +12817,9 @@ const DATASET = {
     "Other named LPs": "Local investor base of five institutions and individuals at first close",
     "Co-investor pattern note": "VCTF government co-investment helped Oasis domicile the fund locally in Ghana. DGGF TA/legal work helped make the Ghana structure bankable for international DFIs; first close included DGGF, IFC and local investors, with EIB later disclosing an USD 8m commitment. DFI project-database cross-check adds Norfund and Proparco/FISEA as Oasis Africa Fund LPs.",
     "Asset class normalized": "Venture Capital",
-    "Sector / thematic focus": "SME Finance; Financial Inclusion / Financial Services",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Financial services",
+    "Investment theme": "SME & mid-market finance"
   },
   {
     "Fund / Vehicle": "Virunga Africa Fund I",
@@ -12580,8 +12835,9 @@ const DATASET = {
     "Other named LPs": "Not disclosed",
     "Co-investor pattern note": "KIFC/RSSB launch announcement names QIA and RSSB as the two anchor/cornerstone investors in the USD 250m pan-African fund. Managed by Admaius and domiciled in KIFC. GEPF 2025 AFS annexures separately disclose GEPF/PIC exposure to the same vehicle, recorded in the commitments table as a fair-value holding.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Healthcare; Education; Digital / Technology; Financial Inclusion / Financial Services; Multi-Sector",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Education; Financial services; Healthcare; Technology & telecoms",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "South Suez Africa Fund (I, II + Managed Accounts)",
@@ -12597,8 +12853,9 @@ const DATASET = {
     "Other named LPs": "—",
     "Co-investor pattern note": "GIPF is the only named African PF/SWF LP disclosed. Pan-African PE FoF investing in primaries, secondaries, and co-investments. GIPF FY2023 market value N$2.75bn (~USD 151m). Source: GIPF 2023 Annual Report p.84.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-Sector (Pan-African PE)",
-    "Investment approach": "Fund LP (Fund of Funds)"
+    "Investment approach": "Fund LP (Fund of Funds)",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Investec Africa Private Equity Fund 2 L.P.",
@@ -12614,8 +12871,9 @@ const DATASET = {
     "Other named LPs": "—",
     "Co-investor pattern note": "Guernsey-domiciled LP fund. Invests in established African businesses via buyout/growth transactions. Investec AM rebranded to Ninety-One in 2020. Commitment amount undisclosed; GIPF 2023 AR lists fund in unlisted investment programme (p.96).",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Generalist",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Neoma Africa Fund III (B) L.P. (previously Abraaj Africa Fund III)",
@@ -12631,8 +12889,9 @@ const DATASET = {
     "Other named LPs": "—",
     "Co-investor pattern note": "Cayman Islands LP. Provides growth capital to Sub-Saharan Africa portfolio companies. Originally managed by Abraaj Group; fund transitioned to Neoma Capital Partners after Abraaj bankruptcy 2018. Source: GIPF 2023 AR p.97. DFI project-database cross-check identifies BII, FMO, IFC and IFU as Neoma/Abraaj Africa Fund III investors.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Generalist",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Actis Africa fund (specific fund not named in AR)",
@@ -12648,8 +12907,9 @@ const DATASET = {
     "Other named LPs": "—",
     "Co-investor pattern note": "GIPF 2023 AR lists Actis IM Ltd with 'Africa Private Equity' mandate; specific fund name not stated. FY2023 market value N$101.5m (~USD 5.6m). Source: GIPF 2023 Annual Report p.84.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-Sector",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Growthpoint Investec Africa Properties Limited",
@@ -12665,8 +12925,9 @@ const DATASET = {
     "Other named LPs": "—",
     "Co-investor pattern note": "Pan-African commercial real estate fund. Primary targets: Ghana, Kenya, Morocco, Mozambique, Tanzania, Zambia. Secondary: Angola, Botswana, Côte d'Ivoire, Cameroon, Ethiopia, Gabon, Mauritius, Namibia, Nigeria, Rwanda, Uganda. Source: GIPF 2023 AR p.96.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Commercial Real Estate (Pan-African)",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Real estate",
+    "Investment theme": "Commercial property"
   },
   {
     "Fund / Vehicle": "Teranga Capital",
@@ -12682,8 +12943,9 @@ const DATASET = {
     "Other named LPs": "Sonatel; SG Senegal; ASKIA Insurance",
     "Co-investor pattern note": "FONSIS is a founding LP/shareholder alongside I&P (via IPDEV2), Sonatel, SG Senegal, and ASKIA Insurance. EU is a governmental partner providing co-financing. Fund targets Senegalese SMEs via impact investing. Initial raise CFA 3.2bn (~USD 5.5m). Source: Teranga Capital website.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "SME Finance / Impact",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "Impact investing; SME & mid-market finance"
   },
   {
     "Fund / Vehicle": "Amethis West Africa",
@@ -12699,8 +12961,9 @@ const DATASET = {
     "Other named LPs": "Colina Group (Saham)",
     "Co-investor pattern note": "First PE fund registered in Francophone Africa; CIMA Code–eligible structure; CNPS-CI (Côte d'Ivoire) also likely LP (per Pension Policy International).",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Everstrong Kenya Infrastructure Fund (EKIF)",
@@ -12716,8 +12979,9 @@ const DATASET = {
     "Other named LPs": "U.S. public pension funds (via MiDA Advisors campaign)",
     "Co-investor pattern note": "MiDA Advisors / USAID INVEST-facilitated U.S.-African pension campaign; KEPFIC pioneer-member entry point. Linked to Usahihi Nairobi-Mombasa Expressway pipeline.",
     "Asset class normalized": "Infrastructure",
-    "Sector / thematic focus": "Multi-sector Infrastructure",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Infrastructure",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "African Development Partners III (ADP III)",
@@ -12733,8 +12997,9 @@ const DATASET = {
     "Other named LPs": "Chicago Public School Teachers Pension (USD 10m); City of Philadelphia Board of Pensions (USD 50m); City of Hartford Pension Commission (USD 5m)",
     "Co-investor pattern note": "GEPF 2024/25 annual report discloses USD 40m committed to ADP III; MiDA/USAID disclosure separately names EPPF and three Kenyan pension LPs. DFI project-database cross-check identifies BII, FMO, Finnfund, IFC, IFU, Norfund, Proparco/FISEA, SIFEM and Swedfund as ADP III LPs/parallel fund investors.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Nigeria Infrastructure Debt Fund (NIDF)",
@@ -12750,8 +13015,9 @@ const DATASET = {
     "Other named LPs": "—",
     "Co-investor pattern note": "First Naira-denominated listed infrastructure debt fund (NGX/FMDQ). Pension funds are the dominant investor base; 6 capital raises since June 2017.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "Infrastructure Debt",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Infrastructure",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Acorn Student Accommodation D-REIT (ASA D-REIT)",
@@ -12767,8 +13033,9 @@ const DATASET = {
     "Other named LPs": "InfraCo Africa (development REIT co-investor)",
     "Co-investor pattern note": "Kenya first development REIT; KEPFIC pooled pension entry; blended return 18.3% per IFC.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Student Housing",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Real estate",
+    "Investment theme": "Student housing"
   },
   {
     "Fund / Vehicle": "Enko Impact Credit Fund",
@@ -12784,8 +13051,9 @@ const DATASET = {
     "Other named LPs": "SICOM Global Fund; other unnamed African pension funds and institutional investors",
     "Co-investor pattern note": "BII-PIC partnership first investment; Ecofin reports USD 130m first close, with PIC USD 30m and BII USD 25m commitments.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "SME / Mid-market finance",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance"
   },
   {
     "Fund / Vehicle": "Hlayisani Venture Fund II",
@@ -12801,8 +13069,9 @@ const DATASET = {
     "Other named LPs": "SA SME Fund",
     "Co-investor pattern note": "ZAR 500m first close anchored by PIC and SA SME Fund; South African venture/growth fund for technology-enabled SMEs and platforms.",
     "Asset class normalized": "Venture Capital",
-    "Sector / thematic focus": "Technology-enabled SMEs",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Technology & telecoms",
+    "Investment theme": "SME & mid-market finance"
   },
   {
     "Fund / Vehicle": "African Women Impact Fund (AWIF)",
@@ -12818,8 +13087,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "USD 60m first commitment combines USD 45m from MIRF/Copartes with USD 15m BADEA; AWIF backs women fund managers and gender-diverse investment teams.",
     "Asset class normalized": "Fund of Funds",
-    "Sector / thematic focus": "Gender-lens / women fund managers",
-    "Investment approach": "Fund of Funds LP"
+    "Investment approach": "Fund of Funds LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "Gender lens"
   },
   {
     "Fund / Vehicle": "Kholo Capital Mezzanine Debt Fund I",
@@ -12835,8 +13105,9 @@ const DATASET = {
     "Other named LPs": "Other institutional investors not individually split in public first-close coverage",
     "Co-investor pattern note": "First close named two South African pension funds; fund provides mezzanine/private debt to mid-market businesses in Southern Africa.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "Mid-market finance",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance"
   },
   {
     "Fund / Vehicle": "Africa Credit Opportunities Fund III (ACO Fund 3)",
@@ -12852,8 +13123,9 @@ const DATASET = {
     "Other named LPs": "Standard Bank USD 45m debt facility",
     "Co-investor pattern note": "GEPF 2024/25 annual report discloses USD 90m committed to ACO Fund III; GP first-close source names DFI anchors and Standard Bank facility.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "SME / Mid-market finance; Infrastructure",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Infrastructure",
+    "Investment theme": "SME & mid-market finance"
   },
   {
     "Fund / Vehicle": "Kimbo Fund (Fundo Kimbo)",
@@ -12869,8 +13141,9 @@ const DATASET = {
     "Other named LPs": "BFA Asset Management / BFA Group",
     "Co-investor pattern note": "FSDEA is anchor/strategic investor with USD 5m in Angola's debut private debt / venture-capital investment fund for SMEs.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "SME Finance; Agriculture / Food Security; Logistics",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Agriculture & food; Transport & logistics",
+    "Investment theme": "SME & mid-market finance"
   },
   {
     "Fund / Vehicle": "Carbon Vista",
@@ -12886,8 +13159,9 @@ const DATASET = {
     "Other named LPs": "Vitol",
     "Co-investor pattern note": "NSIA reports USD 20m interest and 40% equity in the USD 50m Carbon Vista vehicle with Vitol, targeting carbon avoidance/removal projects.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Climate / Energy Transition; Agriculture / Food Security; Infrastructure",
-    "Investment approach": "Direct Investment"
+    "Investment approach": "Direct Investment",
+    "Sector": "Agriculture & food; Infrastructure",
+    "Investment theme": "Climate & environment"
   },
   {
     "Fund / Vehicle": "Infrastructure Climate Resilient Fund (ICRF)",
@@ -12903,8 +13177,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "EIB confirms NSIA and two private African pension funds committed; AFC later references NSIA and a host of African pension funds. Add named NSIA row; keep pension funds as cohort evidence until names surface.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure; Climate / Energy Transition; Digital / Technology",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Infrastructure; Technology & telecoms",
+    "Investment theme": "Climate & environment"
   },
   {
     "Fund / Vehicle": "Spearhead Africa Infrastructure Fund (SAIF)",
@@ -12920,8 +13195,9 @@ const DATASET = {
     "Other named LPs": "Domestic and international institutional investors",
     "Co-investor pattern note": "Kenya's first listed infrastructure fund; IPO/listing anchored by CPF Group and MOBILIST, creating a local-currency listed infrastructure-debt route for Kenyan pension capital.",
     "Asset class normalized": "Real Assets / Infrastructure Debt",
-    "Sector / thematic focus": "Infrastructure; Climate / Energy Transition; Digital / Technology",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Infrastructure; Technology & telecoms",
+    "Investment theme": "Climate & environment"
   },
   {
     "Fund / Vehicle": "Pan African Infrastructure Development Fund II (PAIDF II)",
@@ -12937,8 +13213,9 @@ const DATASET = {
     "Other named LPs": "?",
     "Co-investor pattern note": "GEPF 2024/25 annual report discloses PAIDF II as the largest Africa-focused private markets commitment in its Pan-African portfolio.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Infrastructure",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Pan African Infrastructure Development Fund I (PAIDF I)",
@@ -12954,8 +13231,9 @@ const DATASET = {
     "Other named LPs": "?",
     "Co-investor pattern note": "GEPF 2024/25 annual report discloses PAIDF I in its Pan-African private markets portfolio.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Infrastructure",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "African Infrastructure Investment Fund 4 (AIIF4)",
@@ -12971,8 +13249,9 @@ const DATASET = {
     "Other named LPs": "?",
     "Co-investor pattern note": "GEPF 2024/25 annual report discloses AIIF4 in its Pan-African private markets portfolio.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Infrastructure",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "African Development Partners II (ADP II)",
@@ -12988,8 +13267,9 @@ const DATASET = {
     "Other named LPs": "?",
     "Co-investor pattern note": "GEPF 2024/25 annual report discloses ADP II in its Pan-African private markets portfolio.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "South Suez Africa Fund II",
@@ -13005,8 +13285,9 @@ const DATASET = {
     "Other named LPs": "?",
     "Co-investor pattern note": "GEPF 2024/25 annual report discloses South Suez Africa Fund II in its Pan-African private markets portfolio.",
     "Asset class normalized": "Fund of Funds",
-    "Sector / thematic focus": "Multi-sector",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Verod Capital Growth Fund II",
@@ -13022,8 +13303,9 @@ const DATASET = {
     "Other named LPs": "?",
     "Co-investor pattern note": "GEPF 2024/25 annual report discloses Verod Capital Growth Fund II in its Pan-African private markets portfolio.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Kuramo Africa Opportunity Fund IV",
@@ -13039,8 +13321,9 @@ const DATASET = {
     "Other named LPs": "?",
     "Co-investor pattern note": "AVCA/Kuramo announcement says Fund IV reached NGN48bn first close from five Nigerian PFAs.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Oryx/Core Plus Commercial Property unlisted vehicle",
@@ -13056,8 +13339,9 @@ const DATASET = {
     "Other named LPs": "?",
     "Co-investor pattern note": "GIPF-backed unlisted commercial property vehicle managed by Oryx/Core Plus.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Commercial real estate",
-    "Investment approach": "Fund LP / anchor"
+    "Investment approach": "Fund LP / anchor",
+    "Sector": "Real estate",
+    "Investment theme": "Commercial property"
   },
   {
     "Fund / Vehicle": "Tunga Real Estate Fund",
@@ -13073,8 +13357,9 @@ const DATASET = {
     "Other named LPs": "?",
     "Co-investor pattern note": "Tunga Real Estate Fund reported N$650m committed capital and GIPF as 99% anchor investor.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Commercial real estate",
-    "Investment approach": "Fund LP / anchor"
+    "Investment approach": "Fund LP / anchor",
+    "Sector": "Real estate",
+    "Investment theme": "Commercial property"
   },
   {
     "Fund / Vehicle": "FCMB-TLG Private Debt Fund",
@@ -13090,8 +13375,9 @@ const DATASET = {
     "Other named LPs": "Other Nigerian institutional investors",
     "Co-investor pattern note": "Local-currency private debt fund with broad Nigerian pension participation; individual PFAs not publicly named.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "SME Finance",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance"
   },
   {
     "Fund / Vehicle": "Impact Innovation Fund",
@@ -13107,8 +13393,9 @@ const DATASET = {
     "Other named LPs": "Japanese grant funding and expected DFI capital",
     "Co-investor pattern note": "NSIA-sponsored impact venture fund for Nigerian startups, with Japanese grant support and expected DFI participation.",
     "Asset class normalized": "Venture Capital",
-    "Sector / thematic focus": "SME Finance; Digital / Technology; Agriculture / Food Security; Healthcare; Climate / Energy Transition",
-    "Investment approach": "Fund LP / Strategic Fund Sponsor"
+    "Investment approach": "Fund LP / Strategic Fund Sponsor",
+    "Sector": "Agriculture & food; Healthcare; Technology & telecoms",
+    "Investment theme": "Climate & environment; SME & mid-market finance"
   },
   {
     "Fund / Vehicle": "Nampro Fund II",
@@ -13124,8 +13411,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GIPF 2025 Integrated Annual Report names GIPF exposure in the Namibian Alternative Investments table.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "The Namibia Procurement Fund",
@@ -13141,8 +13429,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GIPF 2025 Integrated Annual Report names GIPF exposure in the Namibian Alternative Investments table.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "SME Finance",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance"
   },
   {
     "Fund / Vehicle": "Namibia Infrastructure and Development Investment Fund (Pty) Ltd",
@@ -13158,8 +13447,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GIPF 2025 Integrated Annual Report names GIPF exposure in the Namibian Alternative Investments table.",
     "Asset class normalized": "Infrastructure",
-    "Sector / thematic focus": "Infrastructure / Development Finance",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Infrastructure",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Allegrow Fund (Pty) Ltd",
@@ -13175,8 +13465,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GIPF 2025 Integrated Annual Report names GIPF exposure in the Namibian Alternative Investments table.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "SME Finance",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance"
   },
   {
     "Fund / Vehicle": "First Capital Housing Fund",
@@ -13192,8 +13483,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GIPF 2025 Integrated Annual Report names GIPF exposure in the Namibian Alternative Investments table.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Affordable Housing",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Real estate",
+    "Investment theme": "Affordable housing"
   },
   {
     "Fund / Vehicle": "International Housing Fund II SSA Collector",
@@ -13209,8 +13501,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GIPF 2025 Integrated Annual Report names GIPF exposure in the Namibian Alternative Investments table.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Affordable Housing",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Real estate",
+    "Investment theme": "Affordable housing"
   },
   {
     "Fund / Vehicle": "The Desert Stone Fund",
@@ -13226,8 +13519,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GIPF 2025 Integrated Annual Report names GIPF exposure in the Namibian Alternative Investments table.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Affordable Housing",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Real estate",
+    "Investment theme": "Affordable housing"
   },
   {
     "Fund / Vehicle": "Ino Harith Namibia Infrastructure Fund II",
@@ -13243,8 +13537,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GIPF 2025 Integrated Annual Report names GIPF exposure in the Namibian Alternative Investments table.",
     "Asset class normalized": "Infrastructure",
-    "Sector / thematic focus": "Infrastructure",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Infrastructure",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Ino Harith Namibia Infrastructure Fund I",
@@ -13260,8 +13555,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GIPF 2025 Integrated Annual Report names GIPF exposure in the Namibian Alternative Investments table.",
     "Asset class normalized": "Infrastructure",
-    "Sector / thematic focus": "Infrastructure",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Infrastructure",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Konigstein Affordable Housing Fund",
@@ -13277,8 +13573,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GIPF 2025 Integrated Annual Report names GIPF exposure in the Namibian Alternative Investments table.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Affordable Housing",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Real estate",
+    "Investment theme": "Affordable housing"
   },
   {
     "Fund / Vehicle": "Konigstein Capital Property Investment Fund",
@@ -13294,8 +13591,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GIPF 2025 Integrated Annual Report names GIPF exposure in the Namibian Alternative Investments table.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Property",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Real estate",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Mergence Namibia",
@@ -13311,8 +13609,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GIPF 2025 Integrated Annual Report names GIPF exposure in the Namibian Alternative Investments table.",
     "Asset class normalized": "Infrastructure",
-    "Sector / thematic focus": "Infrastructure / Development Finance",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Infrastructure",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Namibia Mid Cap Fund",
@@ -13328,8 +13627,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GIPF 2025 Integrated Annual Report names GIPF exposure in the Namibian Alternative Investments table.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "SME Finance",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance"
   },
   {
     "Fund / Vehicle": "Old Mutual Infrastructure Equity Investment Fund Trust",
@@ -13345,8 +13645,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GIPF 2025 Integrated Annual Report names GIPF exposure in the Namibian Alternative Investments table.",
     "Asset class normalized": "Infrastructure",
-    "Sector / thematic focus": "Infrastructure",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Infrastructure",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Old Mutual Expanded Infrastructure Fund",
@@ -13362,8 +13663,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GIPF 2025 Integrated Annual Report names GIPF exposure in the Namibian Alternative Investments table.",
     "Asset class normalized": "Infrastructure",
-    "Sector / thematic focus": "Infrastructure",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Infrastructure",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Preferred Investment Property Fund Trust",
@@ -13379,8 +13681,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GIPF 2025 Integrated Annual Report names GIPF exposure in the Namibian Alternative Investments table.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Property",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Real estate",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "The Frontier Property Trust",
@@ -13396,8 +13699,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GIPF 2025 Integrated Annual Report names GIPF exposure in the Namibian Alternative Investments table.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Property",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Real estate",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Spitz Capital (Pty) Ltd",
@@ -13413,8 +13717,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GIPF 2025 Integrated Annual Report names GIPF exposure in the Namibian Alternative Investments table.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Tulive Private Equity",
@@ -13430,8 +13735,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GIPF 2025 Integrated Annual Report names GIPF exposure in the Namibian Alternative Investments table.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "The VPB Namibia Growth Fund",
@@ -13447,8 +13753,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GIPF 2025 Integrated Annual Report names GIPF exposure in the Namibian Alternative Investments table.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Growth Equity",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "Growth companies"
   },
   {
     "Fund / Vehicle": "Old Mutual Private Equity Fund IV",
@@ -13464,8 +13771,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "AP Ventures Fund II LP",
@@ -13481,8 +13789,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Venture Capital",
-    "Sector / thematic focus": "Climate / Energy Transition",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "Climate & environment"
   },
   {
     "Fund / Vehicle": "AP Ventures Fund I LP",
@@ -13498,8 +13807,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Venture Capital",
-    "Sector / thematic focus": "Climate / Energy Transition",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "Climate & environment"
   },
   {
     "Fund / Vehicle": "Arch Property Fund (Pty) Ltd",
@@ -13515,8 +13825,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Property",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Real estate",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Africa50 Project Finance",
@@ -13532,8 +13843,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Infrastructure",
-    "Sector / thematic focus": "Infrastructure",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Infrastructure",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Sanlam Private Equity Mid-Market Fund",
@@ -13549,8 +13861,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Mid-market",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance"
   },
   {
     "Fund / Vehicle": "Housing Impact Fund of South Africa",
@@ -13566,8 +13879,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Affordable Housing",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Real estate",
+    "Investment theme": "Affordable housing"
   },
   {
     "Fund / Vehicle": "Trinitas Private Equity Continuity Fund",
@@ -13583,8 +13897,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Schools and Education Investment Impact Fund of SA",
@@ -13600,8 +13915,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Education",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Education",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Convergence Partners Digital Infrastructure Fund",
@@ -13617,8 +13933,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Infrastructure",
-    "Sector / thematic focus": "Digital Infrastructure",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Technology & telecoms",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Mahlako Energy Fund I",
@@ -13634,8 +13951,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Infrastructure",
-    "Sector / thematic focus": "Energy",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Energy",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Kleoss Fund (A & B)",
@@ -13651,8 +13969,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Mid-market",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance"
   },
   {
     "Fund / Vehicle": "Kuramo Africa Opportunity II (Mauritius) LLC",
@@ -13668,8 +13987,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Reimagine Social Impact Retail Fund",
@@ -13685,8 +14005,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Impact / Retail",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Real estate",
+    "Investment theme": "Commercial property; Impact investing"
   },
   {
     "Fund / Vehicle": "Ethos Private Equity Fund VI",
@@ -13702,8 +14023,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "African Infrastructure Investment Fund",
@@ -13719,8 +14041,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Infrastructure",
-    "Sector / thematic focus": "Infrastructure",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Infrastructure",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Sanari 3S Growth Fund",
@@ -13736,8 +14059,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Growth Equity",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "Growth companies"
   },
   {
     "Fund / Vehicle": "Pan African Private Equity Fund III",
@@ -13753,8 +14077,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "SA SME Fund",
@@ -13770,8 +14095,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Fund of Funds",
-    "Sector / thematic focus": "SME Finance",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance"
   },
   {
     "Fund / Vehicle": "Alterra Africa Accelerator Fund",
@@ -13787,8 +14113,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Fireball Fund 1",
@@ -13804,8 +14131,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Venture Capital",
-    "Sector / thematic focus": "Technology",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Technology & telecoms",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Africa50 Project Development Fund",
@@ -13821,8 +14149,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Infrastructure",
-    "Sector / thematic focus": "Infrastructure Project Development",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Infrastructure",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Neoma African Fund III",
@@ -13838,8 +14167,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-sector",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "West Africa Emerging Markets Growth Fund",
@@ -13855,8 +14185,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Growth Equity",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "Growth companies"
   },
   {
     "Fund / Vehicle": "Medu Capital Fund III",
@@ -13872,8 +14203,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Mid-market",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance"
   },
   {
     "Fund / Vehicle": "Vantage Mezzanine Fund II",
@@ -13889,8 +14221,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "Mezzanine",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "Mezzanine finance"
   },
   {
     "Fund / Vehicle": "South African Workforce Housing Fund I",
@@ -13906,8 +14239,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Affordable / Workforce Housing",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Real estate",
+    "Investment theme": "Affordable housing"
   },
   {
     "Fund / Vehicle": "Temo Mezzanine Finance and Principal Investment Fund I",
@@ -13923,8 +14257,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "Mezzanine",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "Mezzanine finance"
   },
   {
     "Fund / Vehicle": "IDF Capital",
@@ -13940,8 +14275,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GEPF 2025 AFS annexures name GEPF/PIC exposure in the Unlisted equities (Other) schedule.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "SME Finance",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance"
   },
   {
     "Fund / Vehicle": "Infinite Partners Core Equity Fund II",
@@ -13957,8 +14293,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "GP reports ZAR 2.8bn final close in October 2026 and domestic pension, insurance, bank and asset manager LPs.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-Sector",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Infinite Partners Co-Investment Partnership",
@@ -13974,8 +14311,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "Underlying asset unspecified.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Multi-Sector",
-    "Investment approach": "Co-investment"
+    "Investment approach": "Co-investment",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Infinite Partners Co-Investment Partnership (e4)",
@@ -13991,8 +14329,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "Separate e4 co-investment partnership in audited schedule.",
     "Asset class normalized": "Private Equity",
-    "Sector / thematic focus": "Digital / Technology",
-    "Investment approach": "Co-investment"
+    "Investment approach": "Co-investment",
+    "Sector": "Technology & telecoms",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Infra Impact Mid-Market Infrastructure Fund I",
@@ -14008,8 +14347,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "Local infrastructure partnership.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
-    "Sector / thematic focus": "Infrastructure",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Infrastructure",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "SA SME Fund of VC Funds",
@@ -14025,8 +14365,9 @@ const DATASET = {
     "Other named LPs": "PIC",
     "Co-investor pattern note": "Venture capital fund of funds. DSTI identifies CRF ticket separately from vehicle total. PIC also participated.",
     "Asset class normalized": "Venture Capital",
-    "Sector / thematic focus": "SME Finance",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Sector unspecified",
+    "Investment theme": "SME & mid-market finance"
   },
   {
     "Fund / Vehicle": "Vantage Mezzanine III Pan Africa Sub Fund",
@@ -14042,8 +14383,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "Foreign instrument and Regulation 28 schedules identify III at ZAR 141,243,946 carrying value. Commitment schedule labels it II and reports ZAR 153,116,000. Ticket pending reconciliation.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "Multi-Sector",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Multi-sector",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Project Shiprite (Takoradi Floating Dock)",
@@ -14059,8 +14401,9 @@ const DATASET = {
     "Other named LPs": "Origen Private Debt Fund, ARM-Harith Infrastructure Fund, Prime Meridian Docks Ghana",
     "Co-investor pattern note": "Project closed 10 November. USD 137m is total project cost. Individual schemes and Petra tranche undisclosed.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "Infrastructure",
-    "Investment approach": "Direct Investment"
+    "Investment approach": "Direct Investment",
+    "Sector": "Infrastructure",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Eastern and Southern African Trade and Development Bank (TDB)",
@@ -14076,8 +14419,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "Acquisition cost for 0.20% of share capital.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Financial Inclusion / Financial Services",
-    "Investment approach": "Direct Investment"
+    "Investment approach": "Direct Investment",
+    "Sector": "Financial services",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "African Export-Import Bank (Afreximbank)",
@@ -14093,8 +14437,9 @@ const DATASET = {
     "Other named LPs": null,
     "Co-investor pattern note": "Acquisition cost for 0.19% of share capital.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Financial Inclusion / Financial Services",
-    "Investment approach": "Direct Investment"
+    "Investment approach": "Direct Investment",
+    "Sector": "Financial services",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "FG Gold Limited (Baomahun gold project)",
@@ -14110,8 +14455,9 @@ const DATASET = {
     "Other named LPs": "Boxmoor Hills DMCC, Eagle Eye Asset Holdings Pte Ltd",
     "Co-investor pattern note": "Equity investment announced October 2024. Existing shareholders included Boxmoor Hills DMCC and Eagle Eye Asset Holdings Pte Ltd.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
-    "Sector / thematic focus": "Mining / Natural Resources",
-    "Investment approach": "Direct Investment"
+    "Investment approach": "Direct Investment",
+    "Sector": "Mining & natural resources",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "Dege Eco Village (Hifadhi Builders Limited)",
@@ -14127,8 +14473,9 @@ const DATASET = {
     "Other named LPs": "Azimio Housing Estates Limited",
     "Co-investor pattern note": "JV launched January 2014 with Azimio. Original agreed NSSF interest 45%. USD 129m is cumulative deployment. Project stalled and sale efforts resumed in 2026.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Real Estate / Housing",
-    "Investment approach": "Direct Investment"
+    "Investment approach": "Direct Investment",
+    "Sector": "Real estate",
+    "Investment theme": null
   },
   {
     "Fund / Vehicle": "ALP Industrial REIT",
@@ -14144,8 +14491,9 @@ const DATASET = {
     "Other named LPs": "MOBILIST; Africa Logistics Properties Holdings Ltd; Jubilee Life Insurance; Geminia Insurance",
     "Co-investor pattern note": "Kenyan pension participation confirmed to the project team. County Pension Fund attribution is inferred: ALP lists Equity Nominees Limited A/C 00132 with 1,000,000 units (2.5%) at 30 June 2026; Acorn separately identifies the same nominee account as County Pension Fund. ALP-specific beneficial ownership and subscription amount remain unverified.",
     "Asset class normalized": "Real Estate",
-    "Sector / thematic focus": "Industrial / Logistics",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Real estate",
+    "Investment theme": "Industrial & logistics property"
   },
   {
     "Fund / Vehicle": "NSIA Banque Benin 2025–2030 securitization (Keur Samba)",
@@ -14161,8 +14509,9 @@ const DATASET = {
     "Other named LPs": "Unnamed local and regional pension funds, banks, insurers and individual investors",
     "Co-investor pattern note": "IFC confirms pension funds participated among local and regional investors. Scheme names, domiciles, number and tickets are undisclosed. XOF 52bn (USD 90.4m) is the total issue. Keur Samba issued the bond for NSIA Banque Benin. IFC invested nearly XOF 14bn, and BOAD and BII invested nearly XOF 8bn each.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "SME Finance; Gender Lens; Climate / Energy Transition",
-    "Investment approach": "Securitized Debt"
+    "Investment approach": "Securitized Debt",
+    "Sector": "Sector unspecified",
+    "Investment theme": "Climate & environment; Gender lens; SME & mid-market finance"
   },
   {
     "Fund / Vehicle": "Ninety One Africa Credit Opportunities Fund 2 (ACO II)",
@@ -14178,8 +14527,9 @@ const DATASET = {
     "Other named LPs": "Allianz; unnamed US endowment",
     "Co-investor pattern note": "Case study identifies South African pension funds as a group. CRF is individually verified.",
     "Asset class normalized": "Private Credit",
-    "Sector / thematic focus": "Financial inclusion; Infrastructure; Telecoms",
-    "Investment approach": "Fund LP"
+    "Investment approach": "Fund LP",
+    "Sector": "Financial services; Infrastructure; Technology & telecoms",
+    "Investment theme": "Financial inclusion"
   }
 ],
   "DFI_Co-Investor_Patterns": [

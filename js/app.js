@@ -920,6 +920,36 @@ function initInstitutions() {
 // ─── COMMITMENTS TAB ────────────────────────────────────────────────
 let commSort = { col: 'Vintage / Year', dir: -1 };
 
+function csvCell(value) {
+  let text = String(value ?? '');
+  if (/^\s*[=+@-]/.test(text) && typeof value !== 'number') text = "'" + text;
+  return '"' + text.replace(/"/g, '""') + '"';
+}
+
+function setCsvDownload(id, rows, kind, filename) {
+  const button = document.getElementById(id);
+  button.disabled = !rows.length;
+  button.onclick = () => {
+    if (!rows.length) return;
+    const records = rows.map(row => ({
+      ...row,
+      ...(kind === 'fund' ? { 'Vehicle / instrument type': vehicleInstrumentType(row) } : {}),
+      'Source URLs': sourceLinksFor(row, kind).map(link => link.url).join('; ')
+    }));
+    const columns = Object.keys(records[0]);
+    const lines = [columns, ...records.map(row => columns.map(col => row[col]))];
+    const csv = lines.map(line => line.map(csvCell).join(',')).join('\r\n');
+    const url = URL.createObjectURL(new Blob(['\uFEFF', csv], { type: 'text/csv;charset=utf-8' }));
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = filename + '.csv';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  };
+}
+
 function renderCommitments() {
   let rows = D.commitments();
 
@@ -964,6 +994,7 @@ function renderCommitments() {
 
   document.getElementById('comm-result-count').textContent = `${rows.length} commitments`;
   renderCommitmentMap(rows);
+  setCsvDownload('comm-csv', rows, 'commitment', 'commitments');
 
   const tbody = document.getElementById('comm-tbody');
   if (!rows.length) {
@@ -1030,6 +1061,7 @@ function renderFunds() {
   document.getElementById('fund-result-count').textContent = `${rows.length} vehicles / instruments`;
 
   const container = document.getElementById('funds-list');
+  setCsvDownload('fund-csv', rows, 'fund', 'vehicles-and-instruments');
   if (!rows.length) {
     container.innerHTML = `<div class="empty-state"><div class="icon">🔍</div>No vehicles or instruments match.</div>`;
     return;

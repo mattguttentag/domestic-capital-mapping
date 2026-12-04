@@ -3,7 +3,7 @@
 // ─── Data accessors ────────────────────────────────────────────────
 const D = {
   commitments: () => DATASET['Commitments_Database'] || [],
-  pipeline:    () => DATASET['Pipeline_and_Mandates'] || [],
+  pipeline:    () => DATASET['Active_Pipeline'] || [],
   funds:       () => DATASET['Funds_and_LP_Co-Investors'] || [],
   dfis:        () => DATASET['DFI_Co-Investor_Patterns'] || [],
   sources:     () => DATASET['Source_Library'] || [],
@@ -105,6 +105,7 @@ const APPROACH_TAXONOMY = [
   'Platform / Anchor Sponsor',
   'Co-investment',
   'Guarantee-backed Instrument',
+  'Securitized Debt',
   'Mandate / Pipeline Only'
 ];
 
@@ -116,7 +117,8 @@ const FUND_APPROACH_LABELS = {
 const VEHICLE_INSTRUMENT_TYPES = [
   'Fund',
   'Fund of Funds',
-  'Guarantee-Backed Instrument'
+  'Guarantee-Backed Instrument',
+  'Securitized Debt'
 ];
 
 const FOCUS_TAXONOMY = [
@@ -154,6 +156,7 @@ function approachLabel(value, context = 'commitment') {
 function vehicleInstrumentType(row) {
   const asset = normalizedAsset(row);
   const approach = investmentApproach(row);
+  if (approach === 'Securitized Debt') return approach;
   if (approach === 'Guarantee-backed Instrument' || asset === 'Guarantee / Credit Enhancement') return 'Guarantee-Backed Instrument';
   if (approach === 'Fund of Funds LP' || asset === 'Fund of Funds') return 'Fund of Funds';
   if (approach === 'Fund LP' && asset !== 'Direct Equity / Strategic Stake' && asset !== 'Platform / Holding Company') return 'Fund';
@@ -1153,17 +1156,13 @@ function statusTag(status) {
   return `<span class="tag ${cls}">${escHtml(status || 'Pipeline')}</span>`;
 }
 
+function pipelineCountries(row) {
+  return String(row['Allocator country'] || '').split('/').map(s => s.trim()).filter(Boolean);
+}
+
 function renderPipelineStats(rows) {
-  const all = D.pipeline();
-  const forward = all.filter(r => {
-    const s = String(r['Status category'] || '').toLowerCase();
-    return s.includes('target') || s.includes('expected') || s.includes('planned') || s.includes('mou');
-  }).length;
-  const member = all.filter(r => String(r['Status category'] || '').toLowerCase().includes('member')).length;
-  document.getElementById('pipe-total').textContent = all.length;
-  document.getElementById('pipe-forward').textContent = forward;
-  document.getElementById('pipe-member').textContent = member;
-  document.getElementById('pipe-countries').textContent = uniq(all.map(r => r['Allocator country'])).length;
+  document.getElementById('pipe-total').textContent = rows.length;
+  document.getElementById('pipe-countries').textContent = uniq(rows.flatMap(pipelineCountries)).length;
 }
 
 function renderPipeline() {
@@ -1179,11 +1178,11 @@ function renderPipeline() {
       'Entity / prospective allocator',
       'Fund / Vehicle / Deal name',
       'GP or counterparty',
-      'Reason not in Commitments Database',
+      'Next milestone',
       'Source (short)'
     ], q)) return false;
     if (status && r['Status category'] !== status) return false;
-    if (country && r['Allocator country'] !== country) return false;
+    if (country && !pipelineCountries(r).includes(country)) return false;
     if (asset && classifiedAsset(r) !== asset) return false;
     if (conf && String(r['Pipeline confidence'] || '').charAt(0).toUpperCase() !== conf) return false;
     return true;
@@ -1219,7 +1218,7 @@ function renderPipeline() {
       <td>${assetTag(classifiedAsset(r))}</td>
       <td class="truncate" style="max-width:160px" title="${escHtml(r['Potential size / target'])}">${escHtml(r['Potential size / target'] || '—')}</td>
       <td>${confBadge(r['Pipeline confidence'])}</td>
-      <td style="min-width:260px">${escHtml(r['Reason not in Commitments Database'] || '')}<div class="source-link">${source}</div></td>
+      <td style="min-width:260px">${escHtml(r['Next milestone'] || '')}<div class="source-link">${source}</div></td>
     </tr>`;
   }).join('');
 }
@@ -1235,7 +1234,7 @@ function initPipeline() {
   });
 
   const countryFilter = document.getElementById('pipe-country-filter');
-  uniq(rows.map(r => r['Allocator country'])).forEach(v => {
+  uniq(rows.flatMap(pipelineCountries)).forEach(v => {
     const o = document.createElement('option');
     o.value = v;
     o.textContent = v;

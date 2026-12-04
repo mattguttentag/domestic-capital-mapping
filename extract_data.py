@@ -45,7 +45,7 @@ HEADER_ROWS = {
     'Sovereign Wealth Funds': 0,
     'Pension Funds': 0,
     'Commitments Database': 0,
-    'Pipeline & Mandates': 0,
+    'Active Pipeline': 0,
     'Source Library': 0,
     'Tier 1 Candidates': 2,
     'Tier 1 Disclosure Sweep': 0,

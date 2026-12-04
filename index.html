@@ -34,7 +34,7 @@ window.goatcounter = {
   <button class="tab-btn" data-tab="institutions">Institutions</button>
   <button class="tab-btn" data-tab="commitments">Commitments</button>
   <button class="tab-btn" data-tab="funds">Vehicles &amp; Instruments</button>
-  <button class="tab-btn" data-tab="pipeline">Pipeline &amp; Mandates</button>
+  <button class="tab-btn" data-tab="pipeline">Active Pipeline</button>
   <button class="tab-btn" data-tab="network">Network Map</button>
   <button class="tab-btn" data-tab="timeline">Major Milestone Timeline</button>
   <button class="tab-btn" data-tab="research">Research</button>
@@ -236,22 +236,20 @@ window.goatcounter = {
 </div>
 </div>
 
-<!-- ═══════════════ PIPELINE & MANDATES ═══════════════ -->
+<!-- ═══════════════ ACTIVE PIPELINE ═══════════════ -->
 <div id="tab-pipeline" class="tab-panel">
 <div class="pg">
 
   <div class="stats-row">
-    <div class="stat-card"><div class="stat-num" id="pipe-total">—</div><div class="stat-label">Pipeline Rows</div></div>
-    <div class="stat-card"><div class="stat-num" id="pipe-forward">—</div><div class="stat-label">Targeted / Expected / Planned</div></div>
-    <div class="stat-card"><div class="stat-num" id="pipe-member">—</div><div class="stat-label">Member-Only Mandates</div></div>
+    <div class="stat-card"><div class="stat-num" id="pipe-total">—</div><div class="stat-label">Prospective investments</div></div>
     <div class="stat-card"><div class="stat-num" id="pipe-countries">—</div><div class="stat-label">Countries</div></div>
   </div>
 
   <div class="card">
-    <div class="section-title">Pipeline &amp; Mandates <span class="count" id="pipe-result-count"></span></div>
-    <p class="helper-text">Forward-looking, mandate, and membership-evidence rows are tracked here separately. They are excluded from the Commitments Database until there is public evidence of an actual allocator-to-vehicle commitment.</p>
+    <div class="section-title">Active Pipeline <span class="count" id="pipe-result-count"></span></div>
+    <p class="helper-text">Proposed investments with an identified pension or sovereign investor, or a pension group that has expressed interest. Each entry shows the next milestone to watch. Reviewed 4 December 2026.</p>
     <div class="filters-bar">
-      <input type="text" id="pipe-search" placeholder="Allocator, vehicle, GP, rationale…">
+      <input type="text" id="pipe-search" placeholder="Allocator, vehicle, GP, milestone…">
       <select id="pipe-status-filter"><option value="">All status categories</option></select>
       <select id="pipe-country-filter"><option value="">All countries</option></select>
       <select id="pipe-asset-filter"><option value="">All asset classes</option></select>
@@ -268,9 +266,9 @@ window.goatcounter = {
             <th data-col="Fund / Vehicle / Deal name">Fund / Vehicle <span class="sort-arrow"></span></th>
             <th>GP</th>
             <th>Asset</th>
-            <th>Potential Size</th>
+            <th>Prospective amount / vehicle target</th>
             <th>Conf.</th>
-            <th>Reason Separate</th>
+            <th>Next milestone</th>
           </tr>
         </thead>
         <tbody id="pipe-tbody"></tbody>
@@ -484,8 +482,8 @@ window.goatcounter = {
       <div class="timeline-year">2021</div>
       <div class="timeline-card">
         <h3>AOFSA and KEPFIC formalise pension-consortium models</h3>
-        <p>South African and Kenyan pension-sector collaborations helped institutionalise the idea of pooled pension engagement in infrastructure. The dashboard tracks these as pipeline and mandate evidence unless a specific commitment is publicly disclosed.</p>
-        <div class="timeline-tags"><span>Mandate pipeline</span><span>Infrastructure</span><span>Trustee collaboration</span></div>
+        <p>South African and Kenyan pension-sector collaborations helped institutionalise the idea of pooled pension engagement in infrastructure.</p>
+        <div class="timeline-tags"><span>Pension collaboration</span><span>Infrastructure</span><span>Trustee collaboration</span></div>
         <div class="timeline-links"><a href="https://www.africapsa.org/news/u-s-kenyan-and-south-african-pension-funds-commit-over-94-million-to-african-private-equity-infrastructure/" target="_blank" rel="noopener">Prosper Africa / Africa PSA</a><a href="https://www.ebnet.co.za/asset-owners-forum-south-africa-aofsa-launched/" target="_blank" rel="noopener">AOFSA launch</a></div>
       </div>
     </article>
@@ -788,7 +786,7 @@ window.goatcounter = {
       <p><strong>Public-disclosure bias:</strong> The dashboard only captures activity that can be traced to public evidence. The real market is likely larger than the named allocator-fund pairs shown here.</p>
       <p><strong>Incomplete commitment sizes:</strong> Many sources disclose participation, fund size, or platform size rather than the individual allocator's ticket size. For that reason, count-based views are usually more reliable than capital-weighted totals.</p>
       <p><strong>Name normalization is imperfect:</strong> Institutions and vehicles may appear under manager names, fund names, acronyms, subsidiaries, or historical names. The dashboard applies selected aliases, but some source-facing names are preserved where useful.</p>
-      <p><strong>Mandates are not commitments:</strong> Consortium membership, MoUs, policy targets, and planned allocations are tracked separately because they do not always translate into deployed capital.</p>
+      <p><strong>Active pipeline criteria</strong> The active pipeline tracks prospective investments with an identifiable vehicle or programme, evidence of investor interest, and a milestone to watch.</p>
       <p><strong>Dates and AUM are approximate:</strong> AUM values and vintage years come from available reporting and may reflect different reporting dates, currencies, or exchange-rate assumptions.</p>
       <p><strong>DFI / Other LP category is broad:</strong> The network distinguishes PF/SWF allocators from vehicles, instruments, and co-investors, but the co-investor category includes DFIs, catalytic funds, foundations, banks, insurers, TA-linked entities, and other named LPs where relevant.</p>
     </section>
@@ -803,11 +801,11 @@ window.goatcounter = {
 
 <!-- ═══════════════ CHARTS ═══════════════ -->
 <!-- ── Scripts ─────────────────────────────────────────────────── -->
-    <script src="data/data.js?v=20261204-shiprite"></script>
+    <script src="data/data.js?v=20261204-pipeline-aco"></script>
 <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js"></script>
-    <script src="js/app.js?v=20261204-filtered-csv"></script>
+    <script src="js/app.js?v=20261204-pipeline-aco"></script>
 <script src="js/network.js?v=20260623-focused-labels"></script>
 
 </body>

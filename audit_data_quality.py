@@ -445,7 +445,7 @@ def audit_commitments(
                 "high",
                 "MANDATE_LIKE_COMMITMENT",
                 "Commitment row contains mandate/planned/member-only language.",
-                "Move to Pipeline & Mandates unless there is public evidence of an actual allocation.",
+                "Review for removal from commitments. Include in Active Pipeline only with evidence of investor interest and a specific prospective investment.",
             )
         if looks_multi_vehicle(label):
             add_issue(
@@ -660,7 +660,7 @@ def main() -> None:
     xl = pd.ExcelFile(EXCEL_FILE)
     commitments = load_sheet(xl, "Commitments Database")
     funds = load_sheet(xl, "Funds & LP Co-Investors", header=2)
-    pipeline = load_sheet(xl, "Pipeline & Mandates")
+    pipeline = load_sheet(xl, "Active Pipeline")
     sources = load_sheet(xl, "Source Library")
     source_by_id = source_lookup(sources)
 
@@ -679,7 +679,7 @@ def main() -> None:
     issues: list[dict[str, str]] = []
     audit_sources(issues, "Commitments Database", commitments, source_by_id, 2)
     audit_sources(issues, "Funds & LP Co-Investors", funds, source_by_id, 4)
-    audit_sources(issues, "Pipeline & Mandates", pipeline, source_by_id, 2)
+    audit_sources(issues, "Active Pipeline", pipeline, source_by_id, 2)
     audit_commitments(issues, commitments, fund_vehicle_keys)
     audit_funds(issues, funds, commitment_vehicle_keys)
     audit_duplicates(issues, "Commitments Database", commitments, client_col, 2)

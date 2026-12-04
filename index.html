@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=20261204-expand-text">
+<link rel="stylesheet" href="css/style.css?v=20261204-display">
 <script>
 window.goatcounter = {
     path: function(path) {
@@ -172,7 +172,6 @@ window.goatcounter = {
           <option value="Pan-Africa">Pan-African</option>
           <option value="Regional">Regional</option>
         </select>
-        <select id="comm-conf-filter"><option value="">Any confidence</option><option value="H">High</option><option value="M">Medium</option><option value="L">Low</option></select>
         <input type="text" id="comm-year-filter" placeholder="Year e.g. 2022" style="width:110px">
         <div class="view-toggle" data-view-group="comm">
           <button class="view-toggle-btn active" data-view="list">List</button>
@@ -195,7 +194,6 @@ window.goatcounter = {
               <th>Approach</th>
               <th>Geography</th>
               <th data-col="Vintage / Year">Year <span class="sort-arrow">↓</span></th>
-              <th>Conf.</th>
               <th>Source</th>
             </tr>
           </thead>
@@ -253,7 +251,6 @@ window.goatcounter = {
       <select id="pipe-status-filter"><option value="">All status categories</option></select>
       <select id="pipe-country-filter"><option value="">All countries</option></select>
       <select id="pipe-asset-filter"><option value="">All asset classes</option></select>
-      <select id="pipe-conf-filter"><option value="">Any confidence</option><option value="H">High</option><option value="M">Medium</option><option value="L">Low</option></select>
       <button class="btn-clear" id="pipe-clear">Clear</button>
     </div>
     <div class="data-table-wrap" style="max-height:640px;overflow-y:auto">
@@ -267,7 +264,6 @@ window.goatcounter = {
             <th>GP</th>
             <th>Asset</th>
             <th>Prospective amount / vehicle target</th>
-            <th>Conf.</th>
             <th>Next milestone</th>
           </tr>
         </thead>
@@ -801,11 +797,11 @@ window.goatcounter = {
 
 <!-- ═══════════════ CHARTS ═══════════════ -->
 <!-- ── Scripts ─────────────────────────────────────────────────── -->
-    <script src="data/data.js?v=20261204-pipeline-aco"></script>
+    <script src="data/data.js?v=20261204-display"></script>
 <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js"></script>
-    <script src="js/app.js?v=20261204-expand-text"></script>
+    <script src="js/app.js?v=20261204-display"></script>
 <script src="js/network.js?v=20260623-focused-labels"></script>
 
 </body>

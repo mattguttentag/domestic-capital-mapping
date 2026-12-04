@@ -297,7 +297,7 @@ function activateTab(target) {
 
 function showAllocatorCommitments(name) {
   const filterName = canonicalAllocatorFilterName(name) || name;
-  clearControls(['comm-search','comm-asset-filter','comm-focus-filter','comm-approach-filter','comm-country-filter','comm-geo-filter','comm-conf-filter','comm-year-filter']);
+  clearControls(['comm-search','comm-asset-filter','comm-focus-filter','comm-approach-filter','comm-country-filter','comm-geo-filter','comm-year-filter']);
   const search = document.getElementById('comm-search');
   if (search) search.value = filterName;
   activateTab('commitments');
@@ -556,12 +556,6 @@ function populateCommitmentCountryFilter() {
   el.dataset.populated = '1';
 }
 
-function confBadge(c) {
-  const v = String(c || '').trim().charAt(0).toUpperCase();
-  if (!v || v === 'N') return '';
-  return `<span class="conf-${v}">${v}</span>`;
-}
-
 const COUNTRY_COORDS = {
   'Algeria': [2.6, 28.2], 'Angola': [17.9, -12.3], 'Benin': [2.3, 9.3],
   'Botswana': [24.7, -22.2], 'Burkina Faso': [-1.6, 12.3], 'Cameroon': [12.4, 5.7],
@@ -721,7 +715,7 @@ function initTabs() {
 
 // ─── OVERVIEW TAB ───────────────────────────────────────────────────
 function renderOverview() {
-  const comms = D.commitments().filter(r => String(r['Confidence'] || '').trim() !== 'L');
+  const comms = D.commitments();
   const allAllocators = uniq(comms.map(r => r['Allocator (institution)']));
 
   document.getElementById('stat-allocators').textContent = allAllocators.length;
@@ -962,7 +956,6 @@ function renderCommitments() {
   const approach = document.getElementById('comm-approach-filter')?.value || '';
   const country = document.getElementById('comm-country-filter')?.value || '';
   const geo  = document.getElementById('comm-geo-filter')?.value || '';
-  const conf = document.getElementById('comm-conf-filter')?.value || '';
   const yr   = document.getElementById('comm-year-filter')?.value || '';
 
   rows = rows.filter(r => {
@@ -972,7 +965,6 @@ function renderCommitments() {
     if (approach && investmentApproach(r) !== approach) return false;
     if (country && r['Allocator country'] !== country) return false;
     if (geo && !String(r['Geographic focus']||'').toLowerCase().includes(geo.toLowerCase())) return false;
-    if (conf && String(r['Confidence']||'').charAt(0).toUpperCase() !== conf) return false;
     if (yr) {
       const vy = String(r['Vintage / Year']||'');
       if (!vy.includes(yr)) return false;
@@ -1001,7 +993,7 @@ function renderCommitments() {
 
   const tbody = document.getElementById('comm-tbody');
   if (!rows.length) {
-    tbody.innerHTML = `<tr><td colspan="11"><div class="empty-state"><div class="icon">🔍</div>No commitments match.</div></td></tr>`;
+    tbody.innerHTML = `<tr><td colspan="10"><div class="empty-state"><div class="icon">🔍</div>No commitments match.</div></td></tr>`;
     return;
   }
   tbody.innerHTML = rows.map(r => `<tr>
@@ -1014,7 +1006,6 @@ function renderCommitments() {
     <td>${escHtml(r['Investment approach']||'—')}</td>
     <td>${escHtml(r['Geographic focus']||'—')}</td>
     <td class="num">${escHtml(r['Vintage / Year']||'—')}</td>
-    <td>${confBadge(r['Confidence'])}</td>
     <td><div class="source-link">${sourceLinksHtml(r, 'commitment')}</div></td>
   </tr>`).join('');
 }
@@ -1092,7 +1083,7 @@ function renderFunds() {
 }
 
 function initCommitments() {
-  populateAssetFilter('comm-asset-filter', D.commitments().filter(r => String(r['Confidence'] || '').trim() !== 'L'));
+  populateAssetFilter('comm-asset-filter', D.commitments());
   populateAssetFilter('fund-asset-filter', vehicleInstrumentRows());
   ['comm-focus-filter','fund-focus-filter'].forEach(id => populateTaxonomyFilter(id, FOCUS_TAXONOMY));
   populateTaxonomyFilter('comm-approach-filter', APPROACH_TAXONOMY);
@@ -1100,14 +1091,14 @@ function initCommitments() {
   populateFundGeoFilter();
   populateCommitmentCountryFilter();
 
-  ['comm-search','comm-asset-filter','comm-focus-filter','comm-approach-filter','comm-country-filter','comm-geo-filter','comm-conf-filter','comm-year-filter'].forEach(id => {
+  ['comm-search','comm-asset-filter','comm-focus-filter','comm-approach-filter','comm-country-filter','comm-geo-filter','comm-year-filter'].forEach(id => {
     document.getElementById(id)?.addEventListener('input', renderCommitments);
     document.getElementById(id)?.addEventListener('change', renderCommitments);
   });
   document.getElementById('comm-tbody')?.addEventListener('click', handleEntityFilterClick);
   document.getElementById('comm-map')?.addEventListener('click', handleEntityFilterClick);
   document.getElementById('comm-clear')?.addEventListener('click', () => {
-    ['comm-search','comm-asset-filter','comm-focus-filter','comm-approach-filter','comm-country-filter','comm-geo-filter','comm-conf-filter','comm-year-filter'].forEach(id => {
+    ['comm-search','comm-asset-filter','comm-focus-filter','comm-approach-filter','comm-country-filter','comm-geo-filter','comm-year-filter'].forEach(id => {
       const el = document.getElementById(id);
       if (el) el.value = '';
     });
@@ -1171,7 +1162,6 @@ function renderPipeline() {
   const status = document.getElementById('pipe-status-filter')?.value || '';
   const country = document.getElementById('pipe-country-filter')?.value || '';
   const asset = document.getElementById('pipe-asset-filter')?.value || '';
-  const conf = document.getElementById('pipe-conf-filter')?.value || '';
 
   rows = rows.filter(r => {
     if (!rowMatchesSearch(r, [
@@ -1184,7 +1174,6 @@ function renderPipeline() {
     if (status && r['Status category'] !== status) return false;
     if (country && !pipelineCountries(r).includes(country)) return false;
     if (asset && classifiedAsset(r) !== asset) return false;
-    if (conf && String(r['Pipeline confidence'] || '').charAt(0).toUpperCase() !== conf) return false;
     return true;
   });
 
@@ -1202,7 +1191,7 @@ function renderPipeline() {
 
   const tbody = document.getElementById('pipe-tbody');
   if (!rows.length) {
-    tbody.innerHTML = `<tr><td colspan="9"><div class="empty-state"><div class="icon">🔍</div>No pipeline rows match.</div></td></tr>`;
+    tbody.innerHTML = `<tr><td colspan="8"><div class="empty-state"><div class="icon">🔍</div>No pipeline rows match.</div></td></tr>`;
     return;
   }
 
@@ -1217,7 +1206,6 @@ function renderPipeline() {
       <td class="truncate" style="max-width:150px" title="${escHtml(r['GP or counterparty'])}">${escHtml(r['GP or counterparty'] || '—')}</td>
       <td>${assetTag(classifiedAsset(r))}</td>
       <td class="truncate" style="max-width:160px" title="${escHtml(r['Potential size / target'])}">${escHtml(r['Potential size / target'] || '—')}</td>
-      <td>${confBadge(r['Pipeline confidence'])}</td>
       <td style="min-width:260px">${escHtml(r['Next milestone'] || '')}<div class="source-link">${source}</div></td>
     </tr>`;
   }).join('');
@@ -1249,12 +1237,12 @@ function initPipeline() {
     assetFilter.appendChild(o);
   });
 
-  ['pipe-search','pipe-status-filter','pipe-country-filter','pipe-asset-filter','pipe-conf-filter'].forEach(id => {
+  ['pipe-search','pipe-status-filter','pipe-country-filter','pipe-asset-filter'].forEach(id => {
     document.getElementById(id)?.addEventListener('input', renderPipeline);
     document.getElementById(id)?.addEventListener('change', renderPipeline);
   });
   document.getElementById('pipe-clear')?.addEventListener('click', () => {
-    ['pipe-search','pipe-status-filter','pipe-country-filter','pipe-asset-filter','pipe-conf-filter'].forEach(id => {
+    ['pipe-search','pipe-status-filter','pipe-country-filter','pipe-asset-filter'].forEach(id => {
       const el = document.getElementById(id);
       if (el) el.value = '';
     });

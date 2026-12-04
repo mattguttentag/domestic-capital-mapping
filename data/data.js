@@ -11,7 +11,6 @@ const DATASET = {
     "Currency basis (local)": "DZD",
     "Owner / Regulator": "Ministry of Finance",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "Oil revenue stabilisation fund; depleted during 2014–17 oil price crash; balance not regularly disclosed."
   },
   {
@@ -24,7 +23,6 @@ const DATASET = {
     "Currency basis (local)": "USD",
     "Owner / Regulator": "Ministry of Finance",
     "Public reporting": "Yes (annual report)",
-    "Confidence": "H",
     "Notes": "Has disclosed PE/infra allocations including African private equity exposure."
   },
   {
@@ -37,7 +35,6 @@ const DATASET = {
     "Currency basis (local)": "USD/BWP",
     "Owner / Regulator": "Bank of Botswana",
     "Public reporting": "Yes (BoB annual report)",
-    "Confidence": "H",
     "Notes": "Managed within Bank of Botswana FX reserves; primarily global fixed income & equities, limited alts."
   },
   {
@@ -50,7 +47,6 @@ const DATASET = {
     "Currency basis (local)": "USD",
     "Owner / Regulator": "Government of Djibouti",
     "Public reporting": "Limited",
-    "Confidence": "M",
     "Notes": "Newer SWF; mandate includes domestic strategic investments."
   },
   {
@@ -63,7 +59,6 @@ const DATASET = {
     "Currency basis (local)": "USD",
     "Owner / Regulator": "Government of Egypt",
     "Public reporting": "Yes (annual report)",
-    "Confidence": "H",
     "Notes": "Active in SOE divestiture and co-investments; signed partnerships with ADQ, PIF, BlackRock."
   },
   {
@@ -76,7 +71,6 @@ const DATASET = {
     "Currency basis (local)": "USD/XAF",
     "Owner / Regulator": "Ministry of Finance",
     "Public reporting": "Very limited",
-    "Confidence": "L",
     "Notes": "Small, opaque oil-revenue savings vehicle."
   },
   {
@@ -89,7 +83,6 @@ const DATASET = {
     "Currency basis (local)": "ETB",
     "Owner / Regulator": "Office of the Prime Minister",
     "Public reporting": "Limited",
-    "Confidence": "M",
     "Notes": "Holds equity in major SOEs (Ethio Telecom, EthAir, CBE); AUM is book value of SOE stakes, not liquid investable capital."
   },
   {
@@ -102,7 +95,6 @@ const DATASET = {
     "Currency basis (local)": "USD/XAF",
     "Owner / Regulator": "Government of Gabon",
     "Public reporting": "Limited",
-    "Confidence": "M",
     "Notes": "Has stakes in Gabonese financial sector and Africa-focused infrastructure platforms."
   },
   {
@@ -115,7 +107,6 @@ const DATASET = {
     "Currency basis (local)": "USD",
     "Owner / Regulator": "Ministry of Finance / BoG",
     "Public reporting": "Yes (Petroleum Funds Report)",
-    "Confidence": "H",
     "Notes": "By law invested in high-grade fixed income; not in scope for alts."
   },
   {
@@ -128,7 +119,6 @@ const DATASET = {
     "Currency basis (local)": "USD",
     "Owner / Regulator": "Ministry of Finance / BoG",
     "Public reporting": "Yes (Petroleum Funds Report)",
-    "Confidence": "H",
     "Notes": "By law invested in qualifying instruments; alts effectively prohibited."
   },
   {
@@ -141,7 +131,6 @@ const DATASET = {
     "Currency basis (local)": "USD",
     "Owner / Regulator": "Government of Ghana",
     "Public reporting": "Limited",
-    "Confidence": "M",
     "Notes": "Mandate is infrastructure investment in Ghana; in scope for direct deals."
   },
   {
@@ -154,7 +143,6 @@ const DATASET = {
     "Currency basis (local)": "USD",
     "Owner / Regulator": "Government of Libya",
     "Public reporting": "Limited (assets largely frozen)",
-    "Confidence": "M",
     "Notes": "Bulk of assets frozen under UN sanctions since 2011; governance contested."
   },
   {
@@ -167,7 +155,6 @@ const DATASET = {
     "Currency basis (local)": "USD/MRU",
     "Owner / Regulator": "BCM / Ministry of Finance",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "Small hydrocarbons revenue fund."
   },
   {
@@ -180,7 +167,6 @@ const DATASET = {
     "Currency basis (local)": "USD",
     "Owner / Regulator": "Government of Morocco",
     "Public reporting": "Yes",
-    "Confidence": "H",
     "Notes": "Tourism, hospitality, renewable infra mandate; co-investor with Green Africa Investment, AfDB."
   },
   {
@@ -193,7 +179,6 @@ const DATASET = {
     "Currency basis (local)": "USD/MAD",
     "Owner / Regulator": "Government of Morocco",
     "Public reporting": "Limited",
-    "Confidence": "M",
     "Notes": "Capitalised at MAD 45bn (≈USD 4.5bn); mandates include backing of sectoral funds."
   },
   {
@@ -206,7 +191,6 @@ const DATASET = {
     "Currency basis (local)": "USD",
     "Owner / Regulator": "Bank of Namibia",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "Newly established; very small."
   },
   {
@@ -219,7 +203,6 @@ const DATASET = {
     "Currency basis (local)": "USD",
     "Owner / Regulator": "Federal Ministry of Finance",
     "Public reporting": "Yes (annual report)",
-    "Confidence": "H",
     "Notes": "Most operationally relevant of the three sub-funds is the Nigeria Infrastructure Fund (NIF) — active co-investor."
   },
   {
@@ -232,7 +215,6 @@ const DATASET = {
     "Currency basis (local)": "USD/RWF",
     "Owner / Regulator": "Government of Rwanda",
     "Public reporting": "Limited",
-    "Confidence": "M",
     "Notes": "Smaller fund but has made domestic strategic investments."
   },
   {
@@ -245,7 +227,6 @@ const DATASET = {
     "Currency basis (local)": "USD",
     "Owner / Regulator": "Central Bank of STP",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "Small; oil revenues."
   },
   {
@@ -258,7 +239,6 @@ const DATASET = {
     "Currency basis (local)": "USD/XOF",
     "Owner / Regulator": "Government of Senegal",
     "Public reporting": "Yes (annual report)",
-    "Confidence": "H",
     "Notes": "Active strategic investor; portfolio includes hotels, agribusiness, infra; co-invests with DFIs."
   },
   {
@@ -271,7 +251,6 @@ const DATASET = {
     "Currency basis (local)": "USD",
     "Owner / Regulator": "Government of Zimbabwe",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "Established by law but minimally capitalised; effectively dormant."
   },
   {
@@ -284,7 +263,6 @@ const DATASET = {
     "Currency basis (local)": null,
     "Owner / Regulator": "Treasury / CBK",
     "Public reporting": null,
-    "Confidence": "L",
     "Notes": "Discussed for over a decade; no operating fund. Exclude from active universe."
   },
   {
@@ -297,7 +275,6 @@ const DATASET = {
     "Currency basis (local)": null,
     "Owner / Regulator": "Ministry of Finance",
     "Public reporting": null,
-    "Confidence": "L",
     "Notes": "Not yet operational."
   },
   {
@@ -310,7 +287,6 @@ const DATASET = {
     "Currency basis (local)": "USD/UGX",
     "Owner / Regulator": "Bank of Uganda",
     "Public reporting": "Yes (BoU)",
-    "Confidence": "M",
     "Notes": "Petroleum Fund under PFMA 2015; small balance pending major oil production."
   },
   {
@@ -323,7 +299,6 @@ const DATASET = {
     "Currency basis (local)": null,
     "Owner / Regulator": null,
     "Public reporting": null,
-    "Confidence": null,
     "Notes": "No SWF."
   },
   {
@@ -336,7 +311,6 @@ const DATASET = {
     "Currency basis (local)": null,
     "Owner / Regulator": "Ministry of Finance",
     "Public reporting": null,
-    "Confidence": "L",
     "Notes": "Effectively wound down."
   }
 ],
@@ -351,7 +325,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA + PIC (manager)",
     "Public reporting": "Yes (annual report)",
-    "Confidence": "H",
     "Notes": "Largest pension fund in Africa; managed by PIC. Reg 28 allows up to 15% in private markets including ~10% in Africa-ex-SA assets."
   },
   {
@@ -364,7 +337,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA",
     "Public reporting": "Yes",
-    "Confidence": "H",
     "Notes": "Active in SA and Africa alternatives via mandate managers."
   },
   {
@@ -377,7 +349,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA",
     "Public reporting": "Yes",
-    "Confidence": "H",
     "Notes": "Also: Transnet Second Defined Benefit Fund."
   },
   {
@@ -390,7 +361,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA",
     "Public reporting": "Yes",
-    "Confidence": "H",
     "Notes": "Mining industry; uses external alts mandates."
   },
   {
@@ -403,7 +373,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Corporate scheme."
   },
   {
@@ -416,7 +385,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Parastatal scheme."
   },
   {
@@ -429,7 +397,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Long-running industrial pension."
   },
   {
@@ -442,7 +409,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Local government employees."
   },
   {
@@ -455,7 +421,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Local government employees."
   },
   {
@@ -468,7 +433,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Industry scheme."
   },
   {
@@ -481,7 +445,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Umbrella fund — large indirect asset owner."
   },
   {
@@ -494,7 +457,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Umbrella fund."
   },
   {
@@ -507,7 +469,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Umbrella fund."
   },
   {
@@ -520,7 +481,6 @@ const DATASET = {
     "Currency basis (local)": "NGN",
     "Regulator": "PenCom",
     "Public reporting": "Yes (PenCom returns)",
-    "Confidence": "H",
     "Notes": "Largest PFA by AUM."
   },
   {
@@ -533,7 +493,6 @@ const DATASET = {
     "Currency basis (local)": "NGN",
     "Regulator": "PenCom",
     "Public reporting": "Yes",
-    "Confidence": "H",
     "Notes": null
   },
   {
@@ -546,7 +505,6 @@ const DATASET = {
     "Currency basis (local)": "NGN",
     "Regulator": "PenCom",
     "Public reporting": "Yes",
-    "Confidence": "H",
     "Notes": null
   },
   {
@@ -559,7 +517,6 @@ const DATASET = {
     "Currency basis (local)": "NGN",
     "Regulator": "PenCom",
     "Public reporting": "Yes",
-    "Confidence": "H",
     "Notes": "Formed from Tangerine + APT merger."
   },
   {
@@ -572,7 +529,6 @@ const DATASET = {
     "Currency basis (local)": "NGN",
     "Regulator": "PenCom",
     "Public reporting": "Yes",
-    "Confidence": "H",
     "Notes": null
   },
   {
@@ -585,7 +541,6 @@ const DATASET = {
     "Currency basis (local)": "NGN",
     "Regulator": "PenCom",
     "Public reporting": "Yes",
-    "Confidence": "H",
     "Notes": "Acquired by Access Holdings."
   },
   {
@@ -598,7 +553,6 @@ const DATASET = {
     "Currency basis (local)": "NGN",
     "Regulator": "PenCom",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -611,7 +565,6 @@ const DATASET = {
     "Currency basis (local)": "NGN",
     "Regulator": "PenCom",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Police pension; closed scheme model."
   },
   {
@@ -624,7 +577,6 @@ const DATASET = {
     "Currency basis (local)": "NGN",
     "Regulator": "PenCom",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -637,7 +589,6 @@ const DATASET = {
     "Currency basis (local)": "NGN",
     "Regulator": "PenCom",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -650,7 +601,6 @@ const DATASET = {
     "Currency basis (local)": "NGN",
     "Regulator": "PenCom",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -663,7 +613,6 @@ const DATASET = {
     "Currency basis (local)": "NGN",
     "Regulator": "PenCom",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -676,7 +625,6 @@ const DATASET = {
     "Currency basis (local)": "NGN",
     "Regulator": "PenCom",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -689,7 +637,6 @@ const DATASET = {
     "Currency basis (local)": "NGN",
     "Regulator": "PenCom",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -702,7 +649,6 @@ const DATASET = {
     "Currency basis (local)": "NGN",
     "Regulator": "PenCom",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -715,7 +661,6 @@ const DATASET = {
     "Currency basis (local)": "NGN",
     "Regulator": "PenCom",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -728,7 +673,6 @@ const DATASET = {
     "Currency basis (local)": "NGN",
     "Regulator": "PenCom",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": null
   },
   {
@@ -741,7 +685,6 @@ const DATASET = {
     "Currency basis (local)": "NGN",
     "Regulator": "PenCom",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": null
   },
   {
@@ -754,7 +697,6 @@ const DATASET = {
     "Currency basis (local)": "NGN",
     "Regulator": "Federal MoL",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "Separate from CPS PFA universe."
   },
   {
@@ -767,7 +709,6 @@ const DATASET = {
     "Currency basis (local)": "KES",
     "Regulator": "RBA",
     "Public reporting": "Yes",
-    "Confidence": "H",
     "Notes": "Largest single Kenyan pension fund."
   },
   {
@@ -780,7 +721,6 @@ const DATASET = {
     "Currency basis (local)": "KES",
     "Regulator": "RBA",
     "Public reporting": "Yes",
-    "Confidence": "H",
     "Notes": null
   },
   {
@@ -793,7 +733,6 @@ const DATASET = {
     "Currency basis (local)": "KES",
     "Regulator": "RBA",
     "Public reporting": "Yes",
-    "Confidence": "H",
     "Notes": null
   },
   {
@@ -806,7 +745,6 @@ const DATASET = {
     "Currency basis (local)": "KES",
     "Regulator": "RBA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -819,7 +757,6 @@ const DATASET = {
     "Currency basis (local)": "KES",
     "Regulator": "RBA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -832,7 +769,6 @@ const DATASET = {
     "Currency basis (local)": "KES",
     "Regulator": "RBA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -845,7 +781,6 @@ const DATASET = {
     "Currency basis (local)": "KES",
     "Regulator": "RBA",
     "Public reporting": "Limited",
-    "Confidence": "M",
     "Notes": "Newer DC scheme for new civil servants."
   },
   {
@@ -858,7 +793,6 @@ const DATASET = {
     "Currency basis (local)": "GHS",
     "Regulator": "NPRA",
     "Public reporting": "Yes (annual report)",
-    "Confidence": "H",
     "Notes": "Largest pension fund in West Africa ex-Nigeria."
   },
   {
@@ -871,7 +805,6 @@ const DATASET = {
     "Currency basis (local)": "GHS",
     "Regulator": "NPRA",
     "Public reporting": "Aggregate via NPRA",
-    "Confidence": "M",
     "Notes": "Universe of Tier 2 trustees; aggregate not allocator-level."
   },
   {
@@ -884,7 +817,6 @@ const DATASET = {
     "Currency basis (local)": "UGX",
     "Regulator": "URBRA",
     "Public reporting": "Yes (annual report)",
-    "Confidence": "H",
     "Notes": "Highly active allocator; has made disclosed Africa alts commitments."
   },
   {
@@ -897,7 +829,6 @@ const DATASET = {
     "Currency basis (local)": "TZS",
     "Regulator": "SSRA",
     "Public reporting": "Yes",
-    "Confidence": "H",
     "Notes": "Merger of PSPF, GEPF, LAPF, PPF."
   },
   {
@@ -910,7 +841,6 @@ const DATASET = {
     "Currency basis (local)": "TZS",
     "Regulator": "SSRA",
     "Public reporting": "Yes",
-    "Confidence": "H",
     "Notes": null
   },
   {
@@ -923,7 +853,6 @@ const DATASET = {
     "Currency basis (local)": "TZS",
     "Regulator": "SSRA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -936,7 +865,6 @@ const DATASET = {
     "Currency basis (local)": "RWF",
     "Regulator": "MINECOFIN",
     "Public reporting": "Yes",
-    "Confidence": "H",
     "Notes": "Manages pension + medical + occupational hazards branches."
   },
   {
@@ -949,7 +877,6 @@ const DATASET = {
     "Currency basis (local)": "ZMW",
     "Regulator": "PIA",
     "Public reporting": "Yes",
-    "Confidence": "H",
     "Notes": null
   },
   {
@@ -962,7 +889,6 @@ const DATASET = {
     "Currency basis (local)": "ZMW",
     "Regulator": "PIA",
     "Public reporting": "Limited",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -975,7 +901,6 @@ const DATASET = {
     "Currency basis (local)": "ZMW",
     "Regulator": "PIA",
     "Public reporting": "Limited",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -988,7 +913,6 @@ const DATASET = {
     "Currency basis (local)": "USD/ZWL",
     "Regulator": "IPEC",
     "Public reporting": "Yes (limited)",
-    "Confidence": "M",
     "Notes": "Hyperinflation has distorted historical AUM."
   },
   {
@@ -1001,7 +925,6 @@ const DATASET = {
     "Currency basis (local)": "USD",
     "Regulator": "IPEC",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -1014,7 +937,6 @@ const DATASET = {
     "Currency basis (local)": "USD",
     "Regulator": "IPEC",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -1027,7 +949,6 @@ const DATASET = {
     "Currency basis (local)": "MZN",
     "Regulator": "Ministry of Labour",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": null
   },
   {
@@ -1040,7 +961,6 @@ const DATASET = {
     "Currency basis (local)": "AOA",
     "Regulator": "Ministry of Public Admin",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": null
   },
   {
@@ -1053,7 +973,6 @@ const DATASET = {
     "Currency basis (local)": "BWP",
     "Regulator": "NBFIRA",
     "Public reporting": "Yes (annual report)",
-    "Confidence": "H",
     "Notes": "Largest pension fund in Botswana; active in alts."
   },
   {
@@ -1066,7 +985,6 @@ const DATASET = {
     "Currency basis (local)": "BWP",
     "Regulator": "NBFIRA",
     "Public reporting": "Yes",
-    "Confidence": "H",
     "Notes": "De Beers / Government JV mining co. fund; alts-active."
   },
   {
@@ -1079,7 +997,6 @@ const DATASET = {
     "Currency basis (local)": "BWP",
     "Regulator": "NBFIRA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -1092,7 +1009,6 @@ const DATASET = {
     "Currency basis (local)": "NAD",
     "Regulator": "NAMFISA",
     "Public reporting": "Yes (annual report)",
-    "Confidence": "H",
     "Notes": "One of the most alts-active African pension funds; mandates an explicit unlisted-investment programme via SME/PE managers."
   },
   {
@@ -1105,7 +1021,6 @@ const DATASET = {
     "Currency basis (local)": "NAD",
     "Regulator": "NAMFISA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -1118,7 +1033,6 @@ const DATASET = {
     "Currency basis (local)": "NAD",
     "Regulator": "NAMFISA",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": null
   },
   {
@@ -1131,7 +1045,6 @@ const DATASET = {
     "Currency basis (local)": "MUR",
     "Regulator": "FSC / Min. Social Security",
     "Public reporting": "Yes",
-    "Confidence": "H",
     "Notes": "Replaced by Contribution Sociale Généralisée (CSG) for new flows from 2020; NPF runs off legacy."
   },
   {
@@ -1144,7 +1057,6 @@ const DATASET = {
     "Currency basis (local)": "MUR",
     "Regulator": "FSC",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -1157,7 +1069,6 @@ const DATASET = {
     "Currency basis (local)": "MUR",
     "Regulator": "FSC",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -1170,7 +1081,6 @@ const DATASET = {
     "Currency basis (local)": "SZL",
     "Regulator": "FSRA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Defined benefit civil-service scheme."
   },
   {
@@ -1183,7 +1093,6 @@ const DATASET = {
     "Currency basis (local)": "SZL",
     "Regulator": "FSRA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -1196,7 +1105,6 @@ const DATASET = {
     "Currency basis (local)": "LSL",
     "Regulator": "CBL",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -1209,7 +1117,6 @@ const DATASET = {
     "Currency basis (local)": "MGA",
     "Regulator": "Min. Social Affairs",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": null
   },
   {
@@ -1222,7 +1129,6 @@ const DATASET = {
     "Currency basis (local)": "MGA",
     "Regulator": "Min. Finance",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": null
   },
   {
@@ -1235,7 +1141,6 @@ const DATASET = {
     "Currency basis (local)": "MWK",
     "Regulator": "RBM",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Pension reform 2011 created funded system."
   },
   {
@@ -1248,7 +1153,6 @@ const DATASET = {
     "Currency basis (local)": "MWK",
     "Regulator": "RBM",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -1261,7 +1165,6 @@ const DATASET = {
     "Currency basis (local)": "XOF",
     "Regulator": "CIPRES",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -1274,7 +1177,6 @@ const DATASET = {
     "Currency basis (local)": "XOF",
     "Regulator": "Min. Finance",
     "Public reporting": "Limited",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -1287,7 +1189,6 @@ const DATASET = {
     "Currency basis (local)": "XOF",
     "Regulator": "CIPRES",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": null
   },
   {
@@ -1300,7 +1201,6 @@ const DATASET = {
     "Currency basis (local)": "XOF",
     "Regulator": "Min. Finance / CIPRES",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -1313,7 +1213,6 @@ const DATASET = {
     "Currency basis (local)": "XOF",
     "Regulator": "CIPRES",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -1326,7 +1225,6 @@ const DATASET = {
     "Currency basis (local)": "XAF",
     "Regulator": "CIPRES",
     "Public reporting": "Limited",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -1339,7 +1237,6 @@ const DATASET = {
     "Currency basis (local)": "XAF",
     "Regulator": "CIPRES",
     "Public reporting": "Limited",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -1352,7 +1249,6 @@ const DATASET = {
     "Currency basis (local)": "XAF",
     "Regulator": "Min. Finance",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": null
   },
   {
@@ -1365,7 +1261,6 @@ const DATASET = {
     "Currency basis (local)": "USD",
     "Regulator": "Min. Social Affairs",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": null
   },
   {
@@ -1378,7 +1273,6 @@ const DATASET = {
     "Currency basis (local)": "USD",
     "Regulator": "Min. Finance",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": null
   },
   {
@@ -1391,7 +1285,6 @@ const DATASET = {
     "Currency basis (local)": "ETB",
     "Regulator": "MoF",
     "Public reporting": "Yes (limited)",
-    "Confidence": "M",
     "Notes": "Largest public-pension AUM in Horn of Africa; primarily invested in government securities."
   },
   {
@@ -1404,7 +1297,6 @@ const DATASET = {
     "Currency basis (local)": "ETB",
     "Regulator": "MoF",
     "Public reporting": "Yes (limited)",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -1417,7 +1309,6 @@ const DATASET = {
     "Currency basis (local)": "EGP",
     "Regulator": "FRA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Successor to merged civil-service + general pension authorities; vast AUM mostly in EGP gov't paper. Africa-alts exposure historically minimal."
   },
   {
@@ -1430,7 +1321,6 @@ const DATASET = {
     "Currency basis (local)": "EGP",
     "Regulator": "MoF / CBE",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "Has historically held pension surpluses; structure under reform."
   },
   {
@@ -1443,7 +1333,6 @@ const DATASET = {
     "Currency basis (local)": "MAD",
     "Regulator": "Min. Finance",
     "Public reporting": "Yes (annual report)",
-    "Confidence": "H",
     "Notes": "Holds and manages pension reserves; major LP in Moroccan and pan-African PE/infrastructure."
   },
   {
@@ -1456,7 +1345,6 @@ const DATASET = {
     "Currency basis (local)": "MAD",
     "Regulator": "ACAPS",
     "Public reporting": "Yes",
-    "Confidence": "H",
     "Notes": null
   },
   {
@@ -1469,7 +1357,6 @@ const DATASET = {
     "Currency basis (local)": "MAD",
     "Regulator": "ACAPS",
     "Public reporting": "Yes",
-    "Confidence": "H",
     "Notes": null
   },
   {
@@ -1482,7 +1369,6 @@ const DATASET = {
     "Currency basis (local)": "MAD",
     "Regulator": "ACAPS",
     "Public reporting": "Yes",
-    "Confidence": "H",
     "Notes": "Managed by CDG."
   },
   {
@@ -1495,7 +1381,6 @@ const DATASET = {
     "Currency basis (local)": "MAD",
     "Regulator": "ACAPS",
     "Public reporting": "Yes",
-    "Confidence": "H",
     "Notes": "Voluntary supplementary scheme."
   },
   {
@@ -1508,7 +1393,6 @@ const DATASET = {
     "Currency basis (local)": "TND",
     "Regulator": "Min. Social Affairs",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -1521,7 +1405,6 @@ const DATASET = {
     "Currency basis (local)": "TND",
     "Regulator": "Min. Social Affairs",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -1534,7 +1417,6 @@ const DATASET = {
     "Currency basis (local)": "TND",
     "Regulator": "Min. Social Affairs",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": null
   },
   {
@@ -1547,7 +1429,6 @@ const DATASET = {
     "Currency basis (local)": "DZD",
     "Regulator": "Min. Labour / Social Security",
     "Public reporting": "Limited",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -1560,7 +1441,6 @@ const DATASET = {
     "Currency basis (local)": "DZD",
     "Regulator": "Min. Labour",
     "Public reporting": "Limited",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -1573,7 +1453,6 @@ const DATASET = {
     "Currency basis (local)": "DZD",
     "Regulator": "Min. Labour",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": null
   },
   {
@@ -1586,7 +1465,6 @@ const DATASET = {
     "Currency basis (local)": "LYD",
     "Regulator": "Min. Social Affairs",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "Largely invested in domestic deposits; political instability constrains AM."
   },
   {
@@ -1599,7 +1477,6 @@ const DATASET = {
     "Currency basis (local)": "XOF",
     "Regulator": "CIPRES",
     "Public reporting": "Limited",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -1612,7 +1489,6 @@ const DATASET = {
     "Currency basis (local)": "XOF",
     "Regulator": "Min. Finance",
     "Public reporting": "Limited",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -1625,7 +1501,6 @@ const DATASET = {
     "Currency basis (local)": "XOF",
     "Regulator": "CIPRES",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": null
   },
   {
@@ -1638,7 +1513,6 @@ const DATASET = {
     "Currency basis (local)": "XOF",
     "Regulator": "Min. Finance",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": null
   },
   {
@@ -1651,7 +1525,6 @@ const DATASET = {
     "Currency basis (local)": "XOF",
     "Regulator": "CIPRES",
     "Public reporting": "Limited",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -1664,7 +1537,6 @@ const DATASET = {
     "Currency basis (local)": "XOF",
     "Regulator": "Min. Finance",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": null
   },
   {
@@ -1677,7 +1549,6 @@ const DATASET = {
     "Currency basis (local)": "XOF",
     "Regulator": "CIPRES",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": null
   },
   {
@@ -1690,7 +1561,6 @@ const DATASET = {
     "Currency basis (local)": "XOF",
     "Regulator": "CIPRES",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": null
   },
   {
@@ -1703,7 +1573,6 @@ const DATASET = {
     "Currency basis (local)": "XOF",
     "Regulator": "Min. Finance",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": null
   },
   {
@@ -1716,7 +1585,6 @@ const DATASET = {
     "Currency basis (local)": "GNF",
     "Regulator": "Min. Social Affairs",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": null
   },
   {
@@ -1729,7 +1597,6 @@ const DATASET = {
     "Currency basis (local)": "XOF",
     "Regulator": "Min. Finance",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "Very small."
   },
   {
@@ -1742,7 +1609,6 @@ const DATASET = {
     "Currency basis (local)": "XAF",
     "Regulator": "CIPRES",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": null
   },
   {
@@ -1755,7 +1621,6 @@ const DATASET = {
     "Currency basis (local)": "XAF",
     "Regulator": "CIPRES",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "Very small; conflict-affected."
   },
   {
@@ -1768,7 +1633,6 @@ const DATASET = {
     "Currency basis (local)": "USD/LRD",
     "Regulator": "Min. Labour",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": null
   },
   {
@@ -1781,7 +1645,6 @@ const DATASET = {
     "Currency basis (local)": "SLE",
     "Regulator": "Min. Labour",
     "Public reporting": "Limited",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -1794,7 +1657,6 @@ const DATASET = {
     "Currency basis (local)": "GMD",
     "Regulator": "Min. Finance",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -1807,7 +1669,6 @@ const DATASET = {
     "Currency basis (local)": "CVE",
     "Regulator": "Min. Finance",
     "Public reporting": "Limited",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -1820,7 +1681,6 @@ const DATASET = {
     "Currency basis (local)": "KMF",
     "Regulator": "Min. Finance",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "Very small."
   },
   {
@@ -1833,7 +1693,6 @@ const DATASET = {
     "Currency basis (local)": "DJF",
     "Regulator": "Min. Labour",
     "Public reporting": "Limited",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -1846,7 +1705,6 @@ const DATASET = {
     "Currency basis (local)": "ERN",
     "Regulator": "Min. Finance",
     "Public reporting": "Very limited",
-    "Confidence": "L",
     "Notes": "Minimal disclosure."
   },
   {
@@ -1859,7 +1717,6 @@ const DATASET = {
     "Currency basis (local)": "SCR",
     "Regulator": "FSA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -1872,7 +1729,6 @@ const DATASET = {
     "Currency basis (local)": null,
     "Regulator": "Min. Labour",
     "Public reporting": null,
-    "Confidence": "L",
     "Notes": "Not operational."
   },
   {
@@ -1885,7 +1741,6 @@ const DATASET = {
     "Currency basis (local)": "SDG",
     "Regulator": "Min. Social Welfare",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "Hyperinflation/conflict distort figures."
   },
   {
@@ -1898,7 +1753,6 @@ const DATASET = {
     "Currency basis (local)": null,
     "Regulator": null,
     "Public reporting": null,
-    "Confidence": "L",
     "Notes": "No functioning national pension."
   },
   {
@@ -1911,7 +1765,6 @@ const DATASET = {
     "Currency basis (local)": "BIF",
     "Regulator": "Min. Civil Service",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": null
   },
   {
@@ -1924,7 +1777,6 @@ const DATASET = {
     "Currency basis (local)": "MRU",
     "Regulator": "Min. Civil Service",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": null
   },
   {
@@ -1937,7 +1789,6 @@ const DATASET = {
     "Currency basis (local)": "XAF",
     "Regulator": "CIPRES",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": null
   },
   {
@@ -1950,7 +1801,6 @@ const DATASET = {
     "Currency basis (local)": "STN",
     "Regulator": "Min. Finance",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "Very small."
   },
   {
@@ -1963,7 +1813,6 @@ const DATASET = {
     "Currency basis (local)": "XAF",
     "Regulator": "Min. Labour",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "Limited disclosure."
   },
   {
@@ -1976,7 +1825,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Large industry fund; uses alts mandate managers."
   },
   {
@@ -1989,7 +1837,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Industry scheme under MEIBC."
   },
   {
@@ -2002,7 +1849,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Industry scheme."
   },
   {
@@ -2015,7 +1861,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC; multiple related funds under SACTWU."
   },
   {
@@ -2028,7 +1873,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "Industry scheme; AUM TBC."
   },
   {
@@ -2041,7 +1885,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Local government scheme."
   },
   {
@@ -2054,7 +1897,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Western Cape municipal scheme."
   },
   {
@@ -2067,7 +1909,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "Provincial municipal scheme; AUM TBC."
   },
   {
@@ -2080,7 +1921,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2093,7 +1933,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Third-largest umbrella in SA after Sanlam and Old Mutual."
   },
   {
@@ -2106,7 +1945,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Standard Bank-affiliated umbrella."
   },
   {
@@ -2119,7 +1957,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "Newer umbrella; AUM approximate."
   },
   {
@@ -2132,7 +1969,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "Legacy DB scheme separate from Telkom Retirement Fund."
   },
   {
@@ -2145,7 +1981,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "SA Post Office scheme; AUM TBC and complicated by Post Office distress."
   },
   {
@@ -2158,7 +1993,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "Subject to ongoing business rescue."
   },
   {
@@ -2171,7 +2005,6 @@ const DATASET = {
     "Currency basis (local)": "KES",
     "Regulator": "RBA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Power-generation parastatal scheme."
   },
   {
@@ -2184,7 +2017,6 @@ const DATASET = {
     "Currency basis (local)": "KES",
     "Regulator": "RBA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Parastatal."
   },
   {
@@ -2197,7 +2029,6 @@ const DATASET = {
     "Currency basis (local)": "KES",
     "Regulator": "RBA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Port-authority scheme."
   },
   {
@@ -2210,7 +2041,6 @@ const DATASET = {
     "Currency basis (local)": "KES",
     "Regulator": "RBA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2223,7 +2053,6 @@ const DATASET = {
     "Currency basis (local)": "KES",
     "Regulator": "RBA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2236,7 +2065,6 @@ const DATASET = {
     "Currency basis (local)": "KES",
     "Regulator": "RBA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "Top corporate scheme; AUM TBC."
   },
   {
@@ -2249,7 +2077,6 @@ const DATASET = {
     "Currency basis (local)": "KES",
     "Regulator": "RBA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "Top corporate scheme; AUM TBC."
   },
   {
@@ -2262,7 +2089,6 @@ const DATASET = {
     "Currency basis (local)": "KES",
     "Regulator": "RBA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2275,7 +2101,6 @@ const DATASET = {
     "Currency basis (local)": "KES",
     "Regulator": "RBA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC; large staff base."
   },
   {
@@ -2288,7 +2113,6 @@ const DATASET = {
     "Currency basis (local)": "KES",
     "Regulator": "RBA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "Umbrella sponsor; AUM TBC."
   },
   {
@@ -2301,7 +2125,6 @@ const DATASET = {
     "Currency basis (local)": "KES",
     "Regulator": "RBA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "Umbrella; AUM TBC."
   },
   {
@@ -2314,7 +2137,6 @@ const DATASET = {
     "Currency basis (local)": "KES",
     "Regulator": "RBA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "Umbrella; AUM TBC."
   },
   {
@@ -2327,7 +2149,6 @@ const DATASET = {
     "Currency basis (local)": "GHS",
     "Regulator": "NPRA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Largest private trustee in Ghana."
   },
   {
@@ -2340,7 +2161,6 @@ const DATASET = {
     "Currency basis (local)": "GHS",
     "Regulator": "NPRA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Top-tier private trustee."
   },
   {
@@ -2353,7 +2173,6 @@ const DATASET = {
     "Currency basis (local)": "GHS",
     "Regulator": "NPRA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -2366,7 +2185,6 @@ const DATASET = {
     "Currency basis (local)": "GHS",
     "Regulator": "NPRA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -2379,7 +2197,6 @@ const DATASET = {
     "Currency basis (local)": "GHS",
     "Regulator": "NPRA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -2392,7 +2209,6 @@ const DATASET = {
     "Currency basis (local)": "GHS",
     "Regulator": "NPRA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -2405,7 +2221,6 @@ const DATASET = {
     "Currency basis (local)": "GHS",
     "Regulator": "NPRA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2418,7 +2233,6 @@ const DATASET = {
     "Currency basis (local)": "GHS",
     "Regulator": "NPRA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2431,7 +2245,6 @@ const DATASET = {
     "Currency basis (local)": "GHS",
     "Regulator": "NPRA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2444,7 +2257,6 @@ const DATASET = {
     "Currency basis (local)": "GHS",
     "Regulator": "NPRA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2457,7 +2269,6 @@ const DATASET = {
     "Currency basis (local)": "GHS",
     "Regulator": "NPRA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2470,7 +2281,6 @@ const DATASET = {
     "Currency basis (local)": "GHS",
     "Regulator": "NPRA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2483,7 +2293,6 @@ const DATASET = {
     "Currency basis (local)": "UGX",
     "Regulator": "URBRA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Established under Parliamentary Pensions Act."
   },
   {
@@ -2496,7 +2305,6 @@ const DATASET = {
     "Currency basis (local)": "UGX",
     "Regulator": "URBRA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2509,7 +2317,6 @@ const DATASET = {
     "Currency basis (local)": "UGX",
     "Regulator": "URBRA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2522,7 +2329,6 @@ const DATASET = {
     "Currency basis (local)": "UGX",
     "Regulator": "URBRA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2535,7 +2341,6 @@ const DATASET = {
     "Currency basis (local)": "UGX",
     "Regulator": "URBRA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2548,7 +2353,6 @@ const DATASET = {
     "Currency basis (local)": "UGX",
     "Regulator": "URBRA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2561,7 +2365,6 @@ const DATASET = {
     "Currency basis (local)": "UGX",
     "Regulator": "URBRA",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "Pending Public Service Pensions Fund operationalisation."
   },
   {
@@ -2574,7 +2377,6 @@ const DATASET = {
     "Currency basis (local)": "USD",
     "Regulator": "IPEC",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -2587,7 +2389,6 @@ const DATASET = {
     "Currency basis (local)": "USD",
     "Regulator": "IPEC",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2600,7 +2401,6 @@ const DATASET = {
     "Currency basis (local)": "USD",
     "Regulator": "IPEC",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2613,7 +2413,6 @@ const DATASET = {
     "Currency basis (local)": "USD",
     "Regulator": "IPEC",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2626,7 +2425,6 @@ const DATASET = {
     "Currency basis (local)": "USD",
     "Regulator": "IPEC",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2639,7 +2437,6 @@ const DATASET = {
     "Currency basis (local)": "USD",
     "Regulator": "IPEC",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2652,7 +2449,6 @@ const DATASET = {
     "Currency basis (local)": "USD",
     "Regulator": "IPEC",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2665,7 +2461,6 @@ const DATASET = {
     "Currency basis (local)": "BWP",
     "Regulator": "NBFIRA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -2678,7 +2473,6 @@ const DATASET = {
     "Currency basis (local)": "BWP",
     "Regulator": "NBFIRA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -2691,7 +2485,6 @@ const DATASET = {
     "Currency basis (local)": "BWP",
     "Regulator": "NBFIRA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2704,7 +2497,6 @@ const DATASET = {
     "Currency basis (local)": "BWP",
     "Regulator": "NBFIRA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2717,7 +2509,6 @@ const DATASET = {
     "Currency basis (local)": "BWP",
     "Regulator": "NBFIRA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2730,7 +2521,6 @@ const DATASET = {
     "Currency basis (local)": "NAD",
     "Regulator": "NAMFISA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Largest umbrella fund in Namibia; sponsored by RFS Fund Administrators."
   },
   {
@@ -2743,7 +2533,6 @@ const DATASET = {
     "Currency basis (local)": "NAD",
     "Regulator": "NAMFISA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -2756,7 +2545,6 @@ const DATASET = {
     "Currency basis (local)": "NAD",
     "Regulator": "NAMFISA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -2769,7 +2557,6 @@ const DATASET = {
     "Currency basis (local)": "NAD",
     "Regulator": "NAMFISA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -2782,7 +2569,6 @@ const DATASET = {
     "Currency basis (local)": "NAD",
     "Regulator": "NAMFISA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2795,7 +2581,6 @@ const DATASET = {
     "Currency basis (local)": "NAD",
     "Regulator": "NAMFISA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -2808,7 +2593,6 @@ const DATASET = {
     "Currency basis (local)": "MUR",
     "Regulator": "FSC",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Largest private corporate pension in Mauritius."
   },
   {
@@ -2821,7 +2605,6 @@ const DATASET = {
     "Currency basis (local)": "MUR",
     "Regulator": "FSC",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -2834,7 +2617,6 @@ const DATASET = {
     "Currency basis (local)": "MUR",
     "Regulator": "FSC",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2847,7 +2629,6 @@ const DATASET = {
     "Currency basis (local)": "MUR",
     "Regulator": "FSC",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2860,7 +2641,6 @@ const DATASET = {
     "Currency basis (local)": "MUR",
     "Regulator": "FSC",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2873,7 +2653,6 @@ const DATASET = {
     "Currency basis (local)": "ZMW",
     "Regulator": "PIA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Mining-parastatal scheme."
   },
   {
@@ -2886,7 +2665,6 @@ const DATASET = {
     "Currency basis (local)": "ZMW",
     "Regulator": "PIA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -2899,7 +2677,6 @@ const DATASET = {
     "Currency basis (local)": "ZMW",
     "Regulator": "PIA",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": null
   },
   {
@@ -2912,7 +2689,6 @@ const DATASET = {
     "Currency basis (local)": "ZMW",
     "Regulator": "PIA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2925,7 +2701,6 @@ const DATASET = {
     "Currency basis (local)": "ZMW",
     "Regulator": "PIA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2938,7 +2713,6 @@ const DATASET = {
     "Currency basis (local)": "TZS",
     "Regulator": "SSRA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2951,7 +2725,6 @@ const DATASET = {
     "Currency basis (local)": "TZS",
     "Regulator": "SSRA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2964,7 +2737,6 @@ const DATASET = {
     "Currency basis (local)": "TZS",
     "Regulator": "SSRA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -2977,7 +2749,6 @@ const DATASET = {
     "Currency basis (local)": "AOA/USD",
     "Regulator": "ARSEG",
     "Public reporting": "Limited",
-    "Confidence": "M",
     "Notes": "Material SOE scheme; AUM approximate, disclosure limited."
   },
   {
@@ -2990,7 +2761,6 @@ const DATASET = {
     "Currency basis (local)": "AOA",
     "Regulator": "ARSEG",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -3003,7 +2773,6 @@ const DATASET = {
     "Currency basis (local)": "AOA",
     "Regulator": "ARSEG",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -3016,7 +2785,6 @@ const DATASET = {
     "Currency basis (local)": "MZN",
     "Regulator": "Min. Finance",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "Civil-service pension separate from INSS."
   },
   {
@@ -3029,7 +2797,6 @@ const DATASET = {
     "Currency basis (local)": "MZN",
     "Regulator": "Min. Finance",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -3042,7 +2809,6 @@ const DATASET = {
     "Currency basis (local)": "MZN",
     "Regulator": "BM internal",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -3055,7 +2821,6 @@ const DATASET = {
     "Currency basis (local)": "SZL",
     "Regulator": "FSRA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -3068,7 +2833,6 @@ const DATASET = {
     "Currency basis (local)": "SZL",
     "Regulator": "FSRA",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -3081,7 +2845,6 @@ const DATASET = {
     "Currency basis (local)": "LSL",
     "Regulator": "CBL",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -3094,7 +2857,6 @@ const DATASET = {
     "Currency basis (local)": "LSL",
     "Regulator": "CBL",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -3107,7 +2869,6 @@ const DATASET = {
     "Currency basis (local)": "MWK",
     "Regulator": "RBM",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -3120,7 +2881,6 @@ const DATASET = {
     "Currency basis (local)": "MWK",
     "Regulator": "RBM",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -3133,7 +2893,6 @@ const DATASET = {
     "Currency basis (local)": "MWK",
     "Regulator": "RBM",
     "Public reporting": "Yes",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -3146,7 +2905,6 @@ const DATASET = {
     "Currency basis (local)": "RWF",
     "Regulator": "MINECOFIN / NBR",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -3159,7 +2917,6 @@ const DATASET = {
     "Currency basis (local)": "RWF",
     "Regulator": "MINECOFIN / NBR",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -3172,7 +2929,6 @@ const DATASET = {
     "Currency basis (local)": "SDG",
     "Regulator": "Min. Public Service",
     "Public reporting": "Very limited",
-    "Confidence": "L",
     "Notes": "AUM TBC; conflict affects disclosure."
   },
   {
@@ -3185,7 +2941,6 @@ const DATASET = {
     "Currency basis (local)": "USD",
     "Regulator": "Min. Civil Service",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "Civil-service equivalent of CNSS; AUM TBC."
   },
   {
@@ -3198,7 +2953,6 @@ const DATASET = {
     "Currency basis (local)": "XAF",
     "Regulator": "CIPRES",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "Primarily health insurance; included for completeness."
   },
   {
@@ -3211,7 +2965,6 @@ const DATASET = {
     "Currency basis (local)": "XOF",
     "Regulator": "ACAPS / CIPRES",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "Voluntary supplementary regime."
   },
   {
@@ -3224,7 +2977,6 @@ const DATASET = {
     "Currency basis (local)": "XOF",
     "Regulator": "ACAPS / CIPRES",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -3237,7 +2989,6 @@ const DATASET = {
     "Currency basis (local)": "TND",
     "Regulator": "CGA / Min. Social Affairs",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "AUM TBC; voluntary supplementary regime."
   },
   {
@@ -3250,7 +3001,6 @@ const DATASET = {
     "Currency basis (local)": "MAD",
     "Regulator": "ACAPS",
     "Public reporting": "Yes",
-    "Confidence": "M",
     "Notes": "Manages individual retirement contracts and SOE retirement payments; subsidiary of CDG."
   },
   {
@@ -3263,7 +3013,6 @@ const DATASET = {
     "Currency basis (local)": "MAD",
     "Regulator": "ACAPS",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "AUM TBC; aggregation of smaller corporate retirement plans."
   },
   {
@@ -3276,7 +3025,6 @@ const DATASET = {
     "Currency basis (local)": "ETB",
     "Regulator": "MoF",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "AUM TBC; largest bank in Ethiopia."
   },
   {
@@ -3289,7 +3037,6 @@ const DATASET = {
     "Currency basis (local)": "ETB",
     "Regulator": "MoF",
     "Public reporting": "Limited",
-    "Confidence": "L",
     "Notes": "AUM TBC."
   },
   {
@@ -3302,7 +3049,6 @@ const DATASET = {
     "Currency basis (local)": "XAF/USD",
     "Regulator": "Min. Finance Gabon",
     "Public reporting": "Limited",
-    "Confidence": "M",
     "Notes": "Newly identified via AFC shareholder roster. Distinct from CNSS Gabon and FGIS; manages state deposit and pension functions per Caisse des Dépôts model. AUM estimated."
   },
   {
@@ -3315,7 +3061,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA / Batseta Council",
     "Public reporting": "Yes",
-    "Confidence": "H",
     "Notes": "First-of-its-kind SA pension consortium. 12-15 founding members from top 20 SA pension funds. R3tn (~USD 200bn) aggregate AUM. Target R3.75bn (USD 250m) infra deployment over 5 years — EXCEEDED in first year. Modelled on KEPFIC (Kenya). Batseta secretariat; USAID + MiDA + World Bank technical support."
   },
   {
@@ -3328,7 +3073,6 @@ const DATASET = {
     "Currency basis (local)": "ZAR",
     "Regulator": "FSCA",
     "Public reporting": "Yes",
-    "Confidence": "H",
     "Notes": "Audited private-market holdings at 30 June 2025."
   }
 ],
@@ -3347,7 +3091,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "Africa50 announcement Apr 2025",
-    "Confidence": "H",
     "Notes": "PIC became 36th shareholder of Africa50 with USD 40m investment, signalling continental infrastructure commitment.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Infrastructure",
@@ -3369,7 +3112,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Trade press",
     "Source (short)": "Africa Capital Digest reporting",
-    "Confidence": "M",
     "Notes": "PIC was an anchor LP at fund formation. Source confirms Pembani Remgro Infrastructure Fund first close and private-pension participation but does not name PIC/GEPF; retain for review unless named PIC evidence is found.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
     "Sector / thematic focus": "Infrastructure",
@@ -3391,7 +3133,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Trade press",
     "Source (short)": "AVCA fund close reporting",
-    "Confidence": "M",
     "Notes": "PIC participated in Convergence Partners' digital infrastructure platform.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
     "Sector / thematic focus": "Infrastructure; Digital / Technology",
@@ -3413,7 +3154,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Annual report",
     "Source (short)": "PIC Corporate Plan 2025/26",
-    "Confidence": "H",
     "Notes": "Isibaya programme deploys to unlisted equity and infrastructure across SA and rest of Africa; PIC reports ~20% to alternatives overall.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Infrastructure; Multi-Sector",
@@ -3435,7 +3175,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Top1000funds.com profile / EPPF disclosure",
     "Source (short)": "EPPF investment strategy",
-    "Confidence": "H",
     "Notes": "EPPF has been investing in PE for 10+ years; ~10% to alts total, ~4% to PE; selectively includes pan-Africa funds.",
     "Asset class normalized": "Mixed / Multi-Asset",
     "Sector / thematic focus": "Multi-Sector",
@@ -3457,7 +3196,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "Africa50 announcement",
-    "Confidence": "H",
     "Notes": "GEPF is ultimate asset owner; PIC executes.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Infrastructure; Financial Inclusion / Financial Services",
@@ -3479,7 +3217,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "NSIA announcement Feb 2026",
-    "Confidence": "H",
     "Notes": "Latest committed fund LP investment; aligns with NIF sub-fund mandate.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
     "Sector / thematic focus": "Infrastructure",
@@ -3501,7 +3238,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release / annual report",
     "Source (short)": "NSIA disclosure on additional govt funding",
-    "Confidence": "H",
     "Notes": "Federal Government injected USD 550m to scale energy infra; NIF is the direct-deal vehicle.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Infrastructure; Multi-Sector",
@@ -3523,7 +3259,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Annual report / trade press",
     "Source (short)": "NSIA NIF portfolio disclosures",
-    "Confidence": "H",
     "Notes": "Notable NIF direct PPP equity stake.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Infrastructure",
@@ -3545,7 +3280,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Annual report",
     "Source (short)": "NSIA NIF portfolio",
-    "Confidence": "H",
     "Notes": "NIF agribusiness anchor investment.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Agriculture / Food Security",
@@ -3567,7 +3301,6 @@ const DATASET = {
     "Currency": "USD/NGN",
     "Disclosure type": "Press release / trade press",
     "Source (short)": "First fund local-pension participation",
-    "Confidence": "H",
     "Notes": "Landmark first Nigerian-pension-funded infra fund.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
     "Sector / thematic focus": "Infrastructure",
@@ -3589,7 +3322,6 @@ const DATASET = {
     "Currency": "NGN",
     "Disclosure type": "PenCom returns / trade press",
     "Source (short)": "PenCom Multi-Fund disclosures",
-    "Confidence": "M",
     "Notes": "Largest PFA; alts are growing portion of portfolio under Multi-Fund Structure but per-fund sizes are not publicly disclosed. Stanbic multi-fund/public material supports structure and aggregate alternatives context but not named fund-level commitments; consider moving to reference/aggregate exposure if no named fund evidence is found.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
     "Sector / thematic focus": "Infrastructure; Multi-Sector",
@@ -3611,7 +3343,6 @@ const DATASET = {
     "Currency": "NGN",
     "Disclosure type": "Industry reporting",
     "Source (short)": "ARM group disclosures",
-    "Confidence": "M",
     "Notes": "ARM Pension and ARM-Harith are part of the same group; intra-group LP commitments are an obvious starting point.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
     "Sector / thematic focus": "Infrastructure",
@@ -3633,7 +3364,6 @@ const DATASET = {
     "Currency": "EGP",
     "Disclosure type": "Press release",
     "Source (short)": "TSFE Healthcare & Pharma Subfund announcement",
-    "Confidence": "H",
     "Notes": "Co-invested via Healthcare & Pharma Subfund with B Investments and El-Ezaby Pharmacy.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Healthcare",
@@ -3655,7 +3385,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "ADQ-TSFE healthcare platform",
-    "Confidence": "H",
     "Notes": "Strategic healthcare platform co-developed with ADQ.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Healthcare",
@@ -3677,7 +3406,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "Repeated Gulf SWF co-investment announcements",
-    "Confidence": "H",
     "Notes": "TSFE has been the on-ground co-investment vehicle for Gulf SWF deployment into Egypt across financial services, healthcare, infra.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Infrastructure; Financial Inclusion / Financial Services; Healthcare; Multi-Sector",
@@ -3699,7 +3427,6 @@ const DATASET = {
     "Currency": "MAD",
     "Disclosure type": "Annual report",
     "Source (short)": "CDG Group annual report",
-    "Confidence": "H",
     "Notes": "CDG Invest's direct-equity portfolio of Moroccan corporate stakes.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Infrastructure; Multi-Sector",
@@ -3721,7 +3448,6 @@ const DATASET = {
     "Currency": "MAD",
     "Disclosure type": "Annual report",
     "Source (short)": "CDG Capital materials",
-    "Confidence": "H",
     "Notes": "CDG Invest manages CapMezzanine III, a mezzanine fund for Moroccan SMEs.",
     "Asset class normalized": "Private Credit",
     "Sector / thematic focus": "SME Finance",
@@ -3743,7 +3469,6 @@ const DATASET = {
     "Currency": "MAD",
     "Disclosure type": "Annual report",
     "Source (short)": "CDG Capital materials",
-    "Confidence": "H",
     "Notes": "CDG-managed infra investment vehicle.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
     "Sector / thematic focus": "Infrastructure",
@@ -3765,7 +3490,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "IFC announcement 2024",
-    "Confidence": "H",
     "Notes": "Joint investment with IFC and Fipar-Holding in retail/food platform.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Agriculture / Food Security",
@@ -3787,7 +3511,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "Ithmar portfolio: Wessal",
-    "Confidence": "H",
     "Notes": "Ithmar describes Wessal as an investment vehicle / joint venture equally owned by five SWFs, not a conventional GP-managed fund. Named projects include Wessal Bouregreg and Wessal Casa-Port.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Infrastructure; Real Estate / Housing",
@@ -3809,7 +3532,6 @@ const DATASET = {
     "Currency": "MAD",
     "Disclosure type": "Press release",
     "Source (short)": "Mohammed VI Fund framework",
-    "Confidence": "M",
     "Notes": "Newly-capitalised; intended as anchor for Moroccan sectoral funds. FM6I official material supports thematic/sectoral fund platform role; specific fund manager/vehicle rows should be split once selected funds close.",
     "Asset class normalized": "Mixed / Multi-Asset",
     "Sector / thematic focus": "Multi-Sector",
@@ -3831,7 +3553,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "Annual report / NAMFISA filing",
     "Source (short)": "GIPF unlisted-investments disclosures 2024/25",
-    "Confidence": "H",
     "Notes": "GIPF Unlisted Investment Policy mandates ~10% PE + 5% RE; 307 underlying companies.",
     "Asset class normalized": "Private Credit",
     "Sector / thematic focus": "Infrastructure; Multi-Sector",
@@ -3853,7 +3574,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "GP disclosures + industry knowledge",
     "Source (short)": "Stimulus Investments materials",
-    "Confidence": "H",
     "Notes": "Stimulus is a flagship Namibian unlisted manager; GIPF is an anchor LP.",
     "Asset class normalized": "Private Credit",
     "Sector / thematic focus": "Generalist",
@@ -3875,7 +3595,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "GP disclosures",
     "Source (short)": "Eos Capital materials",
-    "Confidence": "H",
     "Notes": "Eos manages multiple unlisted funds anchored by GIPF.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-Sector",
@@ -3897,7 +3616,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "GP disclosures",
     "Source (short)": "OMIGNAM materials",
-    "Confidence": "H",
     "Notes": null,
     "Asset class normalized": "Real Assets / Infrastructure Equity",
     "Sector / thematic focus": "Infrastructure",
@@ -3919,7 +3637,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "Annual report",
     "Source (short)": "GIPF disclosures",
-    "Confidence": "H",
     "Notes": "Domestic housing facility — a developmental-investment direct programme.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Infrastructure; Real Estate / Housing",
@@ -3941,7 +3658,6 @@ const DATASET = {
     "Currency": "BWP",
     "Disclosure type": "Press release",
     "Source (short)": "BPOPF private equity incubation programme",
-    "Confidence": "H",
     "Notes": "Part of BPOPF's domestic PE incubation programme.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Generalist",
@@ -3963,7 +3679,6 @@ const DATASET = {
     "Currency": "BWP",
     "Disclosure type": "Press release",
     "Source (short)": "BPOPF private equity incubation programme",
-    "Confidence": "H",
     "Notes": "Part of BPOPF's incubation programme; anchor LP.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Generalist",
@@ -3985,7 +3700,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Trade press",
     "Source (short)": "Industry reporting",
-    "Confidence": "M",
     "Notes": "Disclosed in industry sources; sizes not public.",
     "Asset class normalized": "Private Credit",
     "Sector / thematic focus": "Generalist",
@@ -4007,7 +3721,6 @@ const DATASET = {
     "Currency": "BWP",
     "Disclosure type": "BPOPF investments page",
     "Source (short)": "BPOPF disclosures",
-    "Confidence": "H",
     "Notes": "BPOPF targets ~10% in alternatives including PE, infra, RE.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
     "Sector / thematic focus": "Infrastructure; Multi-Sector",
@@ -4029,7 +3742,6 @@ const DATASET = {
     "Currency": "EUR",
     "Disclosure type": "Press release / annual report",
     "Source (short)": "Yield Uganda Investment Fund disclosures",
-    "Confidence": "H",
     "Notes": "NSSF Uganda was a founding LP alongside EU and IFAD; fund now at EUR 20m total commitments. [CORRECTED in Phase 6: NSSF Uganda's actual founding ticket was EUR 2m, alongside EUR 10m from EU/IFAD, for the EUR 12m total first close. Fund subsequently grew to EUR 20m via FCA Investments + Soros Economic Development Fund.]",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Agriculture / Food Security",
@@ -4051,7 +3763,6 @@ const DATASET = {
     "Currency": "UGX",
     "Disclosure type": "Annual report",
     "Source (short)": "NSSF Uganda Integrated Report",
-    "Confidence": "H",
     "Notes": "NSSF Uganda discloses ~20% alts; real estate dominant historically, infra/PE growing.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Infrastructure; Real Estate / Housing; Multi-Sector",
@@ -4073,7 +3784,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Trade press",
     "Source (short)": "AVCA fund close coverage",
-    "Confidence": "M",
     "Notes": "Reported among Catalyst II's LPs.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Infrastructure",
@@ -4095,7 +3805,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "AltAssets reporting",
-    "Confidence": "H",
     "Notes": "Joint pan-African infra fund announced 9 December 2025. FSDEA seeds with USD 50m (rising to USD 200m subject to conditions); Gemcorp commits up to USD 50m. Fund targets critical minerals, water, food security, energy transition across Africa. Domiciled in Abu Dhabi to tap Gulf institutional capital. Kassai asset management (Walter Pacheco, former Bodiva CEO) launched in late 2025 to mobilise complementary Angolan capital.",
     "Asset class normalized": "Platform / Holding Company",
     "Sector / thematic focus": "Infrastructure",
@@ -4117,7 +3826,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "Lobito Corridor announcement",
-    "Confidence": "H",
     "Notes": "Multi-party rail-and-port infrastructure development. FSDEA source supports strategic-plan/Lobito platform context, but not a discrete closed commitment; consider Pipeline/Reference unless transaction evidence is found.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Infrastructure",
@@ -4139,7 +3847,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Annual report",
     "Source (short)": "FSDEA / IFSWF disclosures",
-    "Confidence": "M",
     "Notes": "FSDEA portfolio includes PE funds among other asset classes; per-fund detail not publicly disclosed.",
     "Asset class normalized": "Mixed / Multi-Asset",
     "Sector / thematic focus": "Infrastructure; Multi-Sector",
@@ -4161,7 +3868,6 @@ const DATASET = {
     "Currency": "XOF",
     "Disclosure type": "Press release",
     "Source (short)": "FONSIS announcement Jan 2024",
-    "Confidence": "H",
     "Notes": "FONSIS and KfW/World Bank launched Oyass Capital as an SME-focused private-equity fund/financing vehicle; FONSIS says SEAF received the management mandate after an international tender.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "SME Finance; Financial Inclusion / Financial Services",
@@ -4183,7 +3889,6 @@ const DATASET = {
     "Currency": "XOF",
     "Disclosure type": "FONSIS annual report",
     "Source (short)": "FONSIS portfolio disclosures",
-    "Confidence": "H",
     "Notes": "FONSIS's primary mandate is direct strategic investment in Senegalese transformational projects.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Infrastructure; Agriculture / Food Security; Multi-Sector",
@@ -4205,7 +3910,6 @@ const DATASET = {
     "Currency": "RWF",
     "Disclosure type": "Annual report",
     "Source (short)": "AgDF disclosures",
-    "Confidence": "M",
     "Notes": "AgDF holds equity in selected Rwandan strategic companies. AgDF annual report supports aggregate equity allocation; no named direct strategic investments listed in this row.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Generalist",
@@ -4227,7 +3931,6 @@ const DATASET = {
     "Currency": "RWF",
     "Disclosure type": "Annual report",
     "Source (short)": "RSSB disclosures",
-    "Confidence": "H",
     "Notes": "RSSB holds significant direct equity in Rwandan strategic enterprises. Source supports RSSB/BK Group ownership; row remains aggregate because RwandAir/other strategic stakes need separate source support.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Generalist",
@@ -4249,7 +3952,6 @@ const DATASET = {
     "Currency": "GHS",
     "Disclosure type": "Annual report",
     "Source (short)": "SSNIT 2022/23 Annual Report",
-    "Confidence": "H",
     "Notes": "34% of portfolio in alts as of 2023; 2024 strategy shift to rebalance toward fixed income announced.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Infrastructure; Real Estate / Housing; Multi-Sector",
@@ -4271,7 +3973,6 @@ const DATASET = {
     "Currency": "GHS",
     "Disclosure type": "Annual report",
     "Source (short)": "SSNIT disclosures",
-    "Confidence": "H",
     "Notes": "Significant historic direct-equity holdings in listed and unlisted Ghanaian firms.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Agriculture / Food Security; Financial Inclusion / Financial Services; Real Estate / Housing",
@@ -4293,7 +3994,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Annual report",
     "Source (short)": "GIIF disclosures",
-    "Confidence": "M",
     "Notes": "Domestic infrastructure direct-deal mandate.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Infrastructure; Multi-Sector",
@@ -4315,7 +4015,6 @@ const DATASET = {
     "Currency": "XAF",
     "Disclosure type": "Annual report",
     "Source (short)": "FGIS disclosures",
-    "Confidence": "M",
     "Notes": "FGIS has built equity stakes in Gabonese banking and infrastructure. Source supports FGIS strategic investment/state-asset role, but not specific financial/infra stakes; keep as aggregate unless holdings are named.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Infrastructure; Financial Inclusion / Financial Services; Multi-Sector",
@@ -4337,7 +4036,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press releases",
     "Source (short)": "FSD disclosures",
-    "Confidence": "M",
     "Notes": "Mandate includes strategic co-investments. Source supports FSD co-investment mandate; no discrete closed platform transaction identified.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Infrastructure; Multi-Sector",
@@ -4359,7 +4057,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release / trade press",
     "Source (short)": "BII / Axis Pension Trust / Norfund joint announcement April 2026",
-    "Confidence": "H",
     "Notes": "First disclosed Ghanaian pension trustee commitment to SME debt under Ghana's new 5% alternative-assets rule. Co-committed alongside Norfund (USD 15m); GIP capital base raised to ~USD 70m.",
     "Asset class normalized": "Private Credit",
     "Sector / thematic focus": "SME Finance",
@@ -4381,7 +4078,6 @@ const DATASET = {
     "Currency": "GHS",
     "Disclosure type": "Press release / trade press",
     "Source (short)": "Ci Gaba FoF first close March 2026",
-    "Confidence": "H",
     "Notes": "Ghanaian pension capital is >2/3 of Ci Gaba's first-close commitments. West Africa's first domestically-domiciled private fund of funds; target size GHS 1bn / USD 91m.",
     "Asset class normalized": "Fund of Funds",
     "Sector / thematic focus": "SME Finance",
@@ -4403,7 +4099,6 @@ const DATASET = {
     "Currency": "GHS",
     "Disclosure type": "Press release / trade press",
     "Source (short)": "Ci Gaba FoF first close March 2026",
-    "Confidence": "H",
     "Notes": "One of Ghana's largest private trustees; LP alongside AXIS, Stanbic IMS, CAL Asset Management, FSDAi, Small Foundation, FMO.",
     "Asset class normalized": "Fund of Funds",
     "Sector / thematic focus": "SME Finance",
@@ -4425,7 +4120,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "AFC announcement of PIC $100m equity investment Dec 2022",
-    "Confidence": "H",
     "Notes": "Separate from the 2025 PIC-Africa50 commitment. PIC's largest disclosed pan-African institutional equity position.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Infrastructure",
@@ -4447,7 +4141,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "AFC press release on Indian Ocean shareholders",
-    "Confidence": "H",
     "Notes": "First Indian Ocean shareholder of AFC; joined with Sierra Leone and GIIF Ghana.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Infrastructure",
@@ -4469,7 +4162,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "AFC press release on Ghana/Sierra Leone/Seychelles shareholders",
-    "Confidence": "H",
     "Notes": "GIIF deploys its own balance sheet into AFC; aligns with GIIF's domestic-infra mandate.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Infrastructure",
@@ -4491,7 +4183,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "AFC press release on Côte d'Ivoire / Mauritius shareholders",
-    "Confidence": "H",
     "Notes": "Mauritius participates via NPF and NSF jointly.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Infrastructure",
@@ -4513,7 +4204,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "AFC press release on Mauritius shareholders",
-    "Confidence": "H",
     "Notes": "Joint Mauritian participation alongside NPF.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Infrastructure",
@@ -4535,7 +4225,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "Business in Cameroon — CNPS Cameroon joins AFC as shareholder",
-    "Confidence": "H",
     "Notes": "First Central African pension fund to take AFC equity. Important precedent for CIPRES-supervised funds.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Infrastructure",
@@ -4557,7 +4246,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "AFC equity-shareholder list",
-    "Confidence": "H",
     "Notes": "Distinct from CNSS Gabon and FGIS. NEW entity vs Phase 1 roster — should be added to Pension Funds tab.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Infrastructure",
@@ -4579,7 +4267,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "AFC press release on Côte d'Ivoire / Mauritius shareholders",
-    "Confidence": "H",
     "Notes": "Ivorian sovereign equity participation.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Infrastructure",
@@ -4601,7 +4288,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "AFC press release",
-    "Confidence": "H",
     "Notes": null,
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Infrastructure",
@@ -4623,7 +4309,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "AFC – Egypt becomes first North African shareholder (2024)",
-    "Confidence": "H",
     "Notes": "First North African shareholder of AFC; widens TSFE-NOSI Egypt's institutional alts footprint outside the country.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Infrastructure",
@@ -4645,7 +4330,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "Africa50 IAF first-close announcement",
-    "Confidence": "H",
     "Notes": "Distinct from FONSIS; Senegal's civil-service deposit institution. Africa50-IAF was named 'African first' as it was majority African-LP funded.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
     "Sector / thematic focus": "Infrastructure",
@@ -4667,7 +4351,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "Africa50 IAF first-close announcement",
-    "Confidence": "H",
     "Notes": "Beninese deposit-and-investment institution joining Africa50-IAF.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
     "Sector / thematic focus": "Infrastructure",
@@ -4689,7 +4372,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "Africa50 IAF first-close announcement",
-    "Confidence": "H",
     "Notes": "First disclosed CIPRES-zone pension fund LP commitment to a pan-African PE-style infrastructure fund.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
     "Sector / thematic focus": "Infrastructure",
@@ -4711,7 +4393,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "Africa50 IAF first-close announcement",
-    "Confidence": "H",
     "Notes": "CDG Invest is the asset-management subsidiary of CDG Morocco.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
     "Sector / thematic focus": "Infrastructure",
@@ -4733,7 +4414,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "AVCA – AfricInvest FIVE second close Oct 2018 announcement",
-    "Confidence": "H",
     "Notes": "CBK Pension Fund (Central Bank of Kenya staff pension) committed alongside Norfund and IFU. CBK PF remained LP through subsequent closes.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Financial Inclusion / Financial Services",
@@ -4755,7 +4435,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "BII launch of GIP Zambia Jan 2025",
-    "Confidence": "H",
     "Notes": "NAPSA is the third anchor alongside BII (USD 37.5m) and Swedfund (USD 15m); GIP Zambia plans to deploy USD 300m over 15 years to ~150 Zambian SMEs in local currency. Largest single disclosed Zambian-pension alts commitment.",
     "Asset class normalized": "Private Credit",
     "Sector / thematic focus": "SME Finance",
@@ -4777,7 +4456,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Trade press",
     "Source (short)": "Adenia April 2024 fund-close press release; Africa Global Funds; Bloomberg coverage",
-    "Confidence": "M",
     "Notes": "Adenia Capital V LP roster includes 'Kenyan pension funds' but no specific funds named at close-disclosure level. Likely candidates: schemes that participate via KEPFIC consortium.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Generalist",
@@ -4799,7 +4477,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Trade press",
     "Source (short)": "Adenia April 2024 fund-close press release",
-    "Confidence": "M",
     "Notes": "Adenia Capital V LP roster includes 'Ghanaian pension funds' but no specific trustees named at close-disclosure level.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Generalist",
@@ -4821,7 +4498,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Trade press",
     "Source (short)": "Adenia April 2024 fund-close press release",
-    "Confidence": "H",
     "Notes": "Specifically named as LP in Adenia V's hard-cap close; PIC commitment size not disclosed.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Generalist",
@@ -4843,7 +4519,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Trade press",
     "Source (short)": "Catalyst Fund II close coverage; EIB profile",
-    "Confidence": "M",
     "Notes": "Catalyst Fund II disclosed 'local pension funds and family offices' as LPs alongside CDC/BII USD 30m, EIB, IFC, Proparco, Swedfund. NSSF Uganda is known to have committed (per earlier industry reporting); other names not publicly disclosed.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Infrastructure",
@@ -4865,7 +4540,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Allocator disclosure",
     "Source (short)": "IFC 2023 Pooling Pensions in Kenya; MiDA Lot 3 update",
-    "Confidence": "H",
     "Notes": "Retained as an aggregate consortium archetype only. IFC reports KEPFIC mobilized $113m into two housing projects and facilitated two member-fund investments, with a road infrastructure bond near closing. Individual KEPFIC member-only rows removed because membership alone is not allocator-to-vehicle commitment evidence.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
     "Sector / thematic focus": "Infrastructure; Real Estate / Housing; Multi-Sector",
@@ -4887,7 +4561,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release / trade press",
     "Source (short)": "Africa Global Funds — ARVF first close July 2014 (KPLC PF named as 'first pension fund in East African PE')",
-    "Confidence": "H",
     "Notes": "Historical first: described as 'the first pension fund in East African private equity'. ARVF I total first close USD 50m.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "SME Finance",
@@ -4909,7 +4582,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "Africa Global Funds — 'NMG Pension Fund commits $1m to Ascent' (25 Feb 2015)",
-    "Confidence": "H",
     "Notes": "Commitment made via STANLIB Kenya as fund manager. Trustee Wallace Kantai: 'first of many investments of this kind by our fund'.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "SME Finance",
@@ -4931,7 +4603,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "DFI co-disclosure",
     "Source (short)": "BIO / IFC project disclosures; Africa Global Funds; AVCA Ascent interview",
-    "Confidence": "H",
     "Notes": "Source notes 'three pension funds (two from Kenya Power Pension Fund and one from Nation Media Group Staff Pension Fund)'. Two KPLC PF commitments likely reflect the KPLC main scheme + KPLC Staff Retirement Benefits Scheme separately.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "SME Finance",
@@ -4953,7 +4624,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "DFI co-disclosure",
     "Source (short)": "IFC ARVF II project disclosure; Africa Global Funds",
-    "Confidence": "H",
     "Notes": "Re-up after ARVF I; NMG remains an LP.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "SME Finance",
@@ -4975,7 +4645,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "NSIA Sahel Capital FAFIN final close announcement",
-    "Confidence": "H",
     "Notes": "NSIA was an LP alongside AfDB, CDC Group/BII, and Dutch Good Growth Fund (DGGF) in Sahel's FAFIN. NSIA's earliest disclosed PE fund LP position alongside DFIs.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Agriculture / Food Security",
@@ -4997,7 +4666,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "GP / industry interview",
     "Source (short)": "EMPEA / GPCA ACA interview",
-    "Confidence": "M",
     "Notes": "ACA founder Okechukwu Enelamah stated that ACA received about USD 45m from local pension funds into its third fund. Individual PFAs not publicly named.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Generalist",
@@ -5019,7 +4687,6 @@ const DATASET = {
     "Currency": "USD / NGN",
     "Disclosure type": "Regulator / DFI mobilisation study / GP close announcement",
     "Source (short)": "PenCom 2020; BII mobilisation study; ACA/GPCA final close",
-    "Confidence": "M",
     "Notes": "Public evidence confirms aggregate Nigerian pension participation in CAPE IV: PenCom reports CPFA capital calls on CAPE IV, and BII states the CAPE IV local-currency vehicle directly attracted local pension funds. Individual PFAs/CPFAs not publicly named.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Generalist",
@@ -5041,7 +4708,6 @@ const DATASET = {
     "Currency": "USD/RWF",
     "Disclosure type": "Press release",
     "Source (short)": "FSDA — RSSB Anchors First Close of USD 100m Rwanda SME Fund (28 April 2026)",
-    "Confidence": "H",
     "Notes": "Three regional firsts per RSSB CEO Regis Rugemanshuro: (i) FIRST public pension-fund-led initiative focused exclusively on SME financing; (ii) FIRST permanent capital vehicle anchored by a pension fund; (iii) FIRST pension fund dedicating a TA facility in a fund. Fund target USD 100m. Enko Capital parent has USD 1.6bn AUM. FSDA structured the deal + potential guarantee facility.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "SME Finance",
@@ -5063,7 +4729,6 @@ const DATASET = {
     "Currency": "USD/ZAR",
     "Disclosure type": "Allocator press release / Batseta / USAID + MiDA + World Bank",
     "Source (short)": "Engineering News 2022; MiDA/USAID AOFSA case materials",
-    "Confidence": "H",
     "Notes": "Retained as an aggregate consortium archetype only. Public sources report actual collective AOFSA member commitments; individual member-only rows removed because the public evidence does not allocate the commitments by named member fund.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
     "Sector / thematic focus": "Infrastructure; Multi-Sector",
@@ -5085,7 +4750,6 @@ const DATASET = {
     "Currency": "GHS",
     "Disclosure type": "Press release",
     "Source (short)": "Mirepa Investment Advisors press release / The Innovation Spark / B&FT",
-    "Confidence": "H",
     "Notes": "Second Ghana fund anchored solely by local investors (after Injaro IGVCF). Petra Trust named alongside Axis Pensions, VCTF, and CAMCOL schemes. Mirepa fund focuses on light manufacturing, technology, cleantech, agribusiness, healthcare, financial services.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "SME Finance; Agriculture / Food Security; Financial Inclusion / Financial Services; Healthcare; Climate / Energy Transition; Digital / Technology",
@@ -5107,7 +4771,6 @@ const DATASET = {
     "Currency": "GHS",
     "Disclosure type": "Press release",
     "Source (short)": "Mirepa Investment Advisors press release",
-    "Confidence": "H",
     "Notes": "Axis Pensions named LP alongside Petra Trust, VCTF, CAMCOL schemes. Predates Axis's later commitments to GIP Ghana (Apr 2026) and Ci-Gaba FoF (Mar 2026).",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "SME Finance",
@@ -5129,7 +4792,6 @@ const DATASET = {
     "Currency": "GHS",
     "Disclosure type": "Press release",
     "Source (short)": "Mirepa Investment Advisors press release",
-    "Confidence": "M",
     "Notes": "CAL Asset Management Company Limited (CAMCOL) is one of the major Ghanaian pension asset managers. Underlying pension scheme identities not individually disclosed.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "SME Finance",
@@ -5151,7 +4813,6 @@ const DATASET = {
     "Currency": "GHS",
     "Disclosure type": "Press release",
     "Source (short)": "AVCA — Injaro announces final close; Africa Global Funds; Africa PE News",
-    "Confidence": "H",
     "Notes": "FIRST Ghana fund of its kind anchored by local pension funds (per Injaro press release). Predates Mirepa I (2023) and Ci-Gaba (2026). Specific Ghanaian pension fund names not disclosed in public sources but precedent-setting.",
     "Asset class normalized": "Venture Capital",
     "Sector / thematic focus": "SME Finance",
@@ -5173,7 +4834,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "DFI / fund close announcement",
     "Source (short)": "DGGF news release, Jan 2019",
-    "Confidence": "H",
     "Notes": "DGGF names PIC on behalf of GEPF among first-round AFSF investors alongside AfDB, CDC Group/BII, DGGF, IFU, and EBID; Kuramo later joined, bringing fund commitments to USD 84m.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Agriculture / Food Security",
@@ -5195,7 +4855,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "NSIA sustainability disclosure",
     "Source (short)": "NSIA sustainability article Apr 2026",
-    "Confidence": "H",
     "Notes": "NSIA names Alitheia IDF among investments supporting women-led and women-impacting businesses. Specific NSIA ticket size not publicly disclosed.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Infrastructure; Gender Lens",
@@ -5217,7 +4876,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "NSIA sustainability disclosure",
     "Source (short)": "NSIA sustainability article Apr 2026",
-    "Confidence": "H",
     "Notes": "NSIA names Ingressive Capital among investments supporting women-led and women-impacting businesses. Public NSIA source does not identify a specific vintage, so retained as platform/fund exposure.",
     "Asset class normalized": "Venture Capital",
     "Sector / thematic focus": "Infrastructure; SME Finance; Digital / Technology",
@@ -5239,7 +4897,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "NSIA impact report",
     "Source (short)": "NSIA Development Impact Report 2021",
-    "Confidence": "H",
     "Notes": "NSIA impact report states the Authority invested USD 5m in Verod Growth Fund II in 2017.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Infrastructure",
@@ -5261,7 +4918,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "NSIA impact report",
     "Source (short)": "NSIA Development Impact Report 2021",
-    "Confidence": "H",
     "Notes": "NSIA impact report states the Authority subsequently invested in Verod Growth Fund III, with 8% of the USD 7.5m commitment disbursed at the time of reporting.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Infrastructure",
@@ -5283,7 +4939,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "IFC press release",
     "Source (short)": "IFC-NSIA MedServe financing Feb 2026",
-    "Confidence": "H",
     "Notes": "IFC and NSIA partnered to finance MedServe, NSIA's wholly owned healthcare subsidiary, to scale diagnostic centers, cancer care facilities and cath labs across Nigerian states.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Healthcare",
@@ -5305,7 +4960,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "NSIA portfolio / financial statements",
     "Source (short)": "NSIA InfraCredit portfolio; NSIA FY2025 financial statements",
-    "Confidence": "H",
     "Notes": "InfraCredit is a specialised infrastructure credit enhancement facility established by NSIA with GuarantCo/PIDG. NSIA FY2025 statements report a 43.88% retained ownership interest after shareholder changes.",
     "Asset class normalized": "Guarantee / Credit Enhancement",
     "Sector / thematic focus": "Infrastructure",
@@ -5327,7 +4981,6 @@ const DATASET = {
     "Currency": "NGN",
     "Disclosure type": "InfraCredit press release",
     "Source (short)": "InfraCredit CFWF announcement Oct 2023",
-    "Confidence": "H",
     "Notes": "NSIA invested NGN 10bn into a multi-funder revolving construction finance facility developed with InfraCredit to support greenfield infrastructure projects backed by InfraCredit guarantees.",
     "Asset class normalized": "Guarantee / Credit Enhancement",
     "Sector / thematic focus": "Infrastructure; Climate / Energy Transition",
@@ -5349,7 +5002,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Annual report / DFI report / fund announcement",
     "Source (short)": "VCTF 2015 Annual Report; DGGF Oasis first-close announcement; DGGF catalytic-capital paper",
-    "Confidence": "H",
     "Notes": "VCTF 2015 annual report states VCTF made a USD 2m commitment to Oasis Africa Fund Limited, Oasis Capital Partners second fund. DGGF later described OAF as Ghana-domiciled to access VCTF government co-investment and noted the structure helped crowd in international DFIs.",
     "Asset class normalized": "Venture Capital",
     "Sector / thematic focus": "Infrastructure; SME Finance",
@@ -5371,7 +5023,6 @@ const DATASET = {
     "Currency": "GHS / USD",
     "Disclosure type": "Press / trade press",
     "Source (short)": "Mirepa initial-close sources; Afrikan Heroes VCTF lead role",
-    "Confidence": "H",
     "Notes": "VCTF is named in the Mirepa LP group alongside Petra Trust, Axis Pensions and CAMCOL-managed pension schemes; public coverage describes VCTF as leading the investment.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "SME Finance",
@@ -5393,7 +5044,6 @@ const DATASET = {
     "Currency": "GHS",
     "Disclosure type": "Press / impact-report coverage",
     "Source (short)": "Injaro final-close sources; Graphic VCTF impact-report coverage",
-    "Confidence": "H",
     "Notes": "VCTF is disclosed as an LP/other named investor for IGVCF, and Graphic coverage of the VCTF impact report identifies Injaro Ghana Venture Fund as one of the impactful funds anchored by VCTF.",
     "Asset class normalized": "Venture Capital",
     "Sector / thematic focus": "Infrastructure; SME Finance",
@@ -5415,7 +5065,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "KIFC/RSSB press release / PDF",
     "Source (short)": "KIFC/RSSB - Virunga Africa Fund I launch (2 Nov 2021)",
-    "Confidence": "H",
     "Notes": "KIFC/RSSB PDF names QIA and RSSB as anchor/cornerstone investors. Fund managed by Admaius, headquartered in Kigali and domiciled in KIFC; targets healthcare, education, digital infrastructure, financial services, and wider economic transformation across Africa.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Healthcare; Education; Digital / Technology; Financial Inclusion / Financial Services; Multi-Sector",
@@ -5437,7 +5086,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Allocator disclosure",
     "Source (short)": "World Bank Ghana PE/VC Ecosystem Study (2016); SSNIT investment disclosures",
-    "Confidence": "H",
     "Notes": "CIFA was a USD 212m pan-African PE fund co-managed by Actis and Cordiant, anchored by the Government of Canada (USD 81m) and CDC (USD 40m). SSNIT committed USD 5.04m in June 2005 -- one of the earliest documented Ghanaian pension LP commitments to an international PE fund. Fund is now liquidated.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Generalist",
@@ -5459,7 +5107,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Allocator disclosure / World Bank study",
     "Source (short)": "World Bank Ghana PE/VC Ecosystem Study (2016); SSNIT investment disclosures",
-    "Confidence": "H",
     "Notes": "ECP Africa Fund III closed at USD 613m in 2008, one of the largest Africa-focused PE funds at the time. SSNIT named as LP in the World Bank 2016 Ghana PE/VC Ecosystem Study. Other DFI LPs include AfDB, IFC, OPIC, and CDC. ECP sought controlling or influential minority positions across financial services, media, insurance, and food processing.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Generalist",
@@ -5481,7 +5128,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Allocator disclosure / World Bank study",
     "Source (short)": "World Bank Ghana PE/VC Ecosystem Study (2016); SSNIT investment disclosures; AfDB project documentation",
-    "Confidence": "M",
     "Notes": "PAIDF commenced operations September 2007 with USD 625m from nine investors including GEPF (via PIC) and AfDB. Invested in energy, transport, and ICT infrastructure across Africa. SSNIT named as LP in World Bank 2016 Ghana PE/VC Ecosystem Study; SSNIT-specific commitment not separately confirmed by fund disclosures. Fund later sold assets to Harith InfraCo for USD 360m (2023).",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
     "Sector / thematic focus": "Infrastructure",
@@ -5503,7 +5149,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Allocator disclosure / World Bank study",
     "Source (short)": "World Bank Ghana PE/VC Ecosystem Study (2016); SIFEM portfolio listing",
-    "Confidence": "M",
     "Notes": "Fidelity Equity Fund II invests USD 500k-USD 3.5m in unlisted Ghanaian SMEs, managed by Fidelity Capital Partners Limited (FCPL), Accra. SSNIT named as LP in World Bank 2016 Ghana PE/VC Ecosystem Study. SIFEM (Switzerland) also confirmed as LP per their portfolio disclosure. Vintage estimated ~2012; exact close date not publicly confirmed.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "SME Finance",
@@ -5525,7 +5170,6 @@ const DATASET = {
     "Currency": "BWP",
     "Disclosure type": "Manager disclosure",
     "Source (short)": "Thusano Capital website; Business Weekly (BPOPF incubation programme reporting)",
-    "Confidence": "H",
     "Notes": "BPOPF incubation-programme vehicle. Thusano Capital website states explicitly: \"specializing in the management of a P1 billion infrastructure fund on behalf of BPOPF.\" Thusano is 100% citizen-owned and managed. Investment sectors: energy (grid-scale and off-grid), logistics, communications (cell towers, data centres, fibre), agriculture (grain storage, cold chain), and bulk infrastructure/real estate. Geographic focus: Botswana. Same incubation structure as Africa Lighthouse Capital Fund I and Aleyo Capital Fund I (both now graduated). Vintage estimated ~2020; exact close date not publicly disclosed. BPOPF is sole LP. 5th Quarter Investment Managers is a further BPOPF incubation beneficiary but has no named fund or disclosed AUM yet -- flag for future monitoring.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
     "Sector / thematic focus": "Infrastructure; Energy; Agriculture / Food Security; Digital / Technology",
@@ -5547,7 +5191,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "Annual report",
     "Source (short)": "GIPF 2023 Annual Report – investment manager table",
-    "Confidence": "H",
     "Notes": "Pan-African PE FoF (primaries, secondaries, co-investments in Sub-Saharan African PE). Sub-funds: South Suez Africa Fund I, II and Managed Account I & II. N$2,747,787k at FY2023 = ~USD 151m at 18.2 NAD/USD. Reported current market value, not original commitment.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-Sector (Pan-African PE)",
@@ -5569,7 +5212,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Annual report",
     "Source (short)": "GIPF 2023 Annual Report – Unlisted Fund Manager descriptions",
-    "Confidence": "H",
     "Notes": "LP in Guernsey-domiciled fund investing in established African businesses (buyouts/growth). Invests across African Union countries and Morocco. Investec Asset Management rebranded as Ninety-One in 2020; fund predates rebrand. Commitment amount not separately disclosed in AR.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Generalist (Pan-African PE)",
@@ -5591,7 +5233,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Annual report",
     "Source (short)": "GIPF 2023 Annual Report – Unlisted Fund Manager descriptions",
-    "Confidence": "H",
     "Notes": "Cayman Islands LP providing growth capital to Sub-Saharan Africa portfolio companies. Originally managed by Abraaj Group; renamed/transitioned to Neoma Capital Partners after Abraaj bankruptcy in 2018. Classified by GIPF within its unlisted investment programme.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Generalist (Sub-Saharan Africa PE)",
@@ -5613,7 +5254,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "Annual report",
     "Source (short)": "GIPF 2023 Annual Report – investment manager table",
-    "Confidence": "M",
     "Notes": "Africa Private Equity mandate listed in GIPF FY2023 fund manager table. Current value N$101,534k (~USD 5.6m at 18.2 NAD/USD). Specific fund name not stated; Actis manages multiple Africa-focused vehicles (Africa 3, Energy 4, etc.).",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-Sector",
@@ -5635,7 +5275,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Annual report",
     "Source (short)": "GIPF 2023 Annual Report – Unlisted Fund Manager descriptions",
-    "Confidence": "H",
     "Notes": "Pan-African real estate fund acquiring income-generating commercial real estate across Africa excluding South Africa. Primary targets: Ghana, Kenya, Morocco, Mozambique, Tanzania, Zambia. Secondary: Angola, Botswana, Côte d'Ivoire, Cameroon, Ethiopia, Gabon, Mauritius, Namibia, Nigeria, Rwanda, Uganda. Disclosed in GIPF unlisted investment programme.",
     "Asset class normalized": "Real Estate",
     "Sector / thematic focus": "Commercial Real Estate (Pan-African)",
@@ -5657,7 +5296,6 @@ const DATASET = {
     "Currency": "XOF",
     "Disclosure type": "Fund manager website / press",
     "Source (short)": "Teranga Capital website; IETP fund launch announcement",
-    "Confidence": "H",
     "Notes": "FONSIS is a founding LP/shareholder alongside I&P (via IPDEV2), Sonatel, SG Senegal, and ASKIA Insurance. Fund targets Senegalese SMEs via impact investing. Total initial raise CFA 3.2bn (~USD 5.5m). FONSIS's individual ticket undisclosed. Additional rounds raised since (CFA 2bn in 2025). Fund created 2016.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "SME Finance / Impact",
@@ -5679,7 +5317,6 @@ const DATASET = {
     "Currency": "EUR",
     "Disclosure type": "Press release",
     "Source (short)": "Amethis West Africa creation announcement",
-    "Confidence": "H",
     "Notes": "Named LP alongside BOAD (DFI) and Colina Group (Saham) in Amethis West Africa fund creation press release. First PE fund registered in Francophone Africa; structured under CIMA Code for insurance/pension technical reserves.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-sector",
@@ -5701,7 +5338,6 @@ const DATASET = {
     "Currency": "EUR",
     "Disclosure type": "Reported / Indirect",
     "Source (short)": "Pension Policy International / Agence Ecofin",
-    "Confidence": "M",
     "Notes": "CNPS-CI reported to have placed assets in \"investment funds such as one launched by Amethis and the Africa50 fund\" (Agence Ecofin / Pension Policy International). Specific fund name not confirmed; Amethis West Africa most likely given geographic focus on CIMA zone.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-sector",
@@ -5723,7 +5359,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "APSA / Prosper Africa MiDA campaign release",
-    "Confidence": "H",
     "Notes": "USD 9m commitment via KEPFIC pioneer membership; part of USD 94m+ U.S.-Kenyan-South African pension campaign facilitated by MiDA Advisors / USAID INVEST. EKIF targets energy, transport, ICT, water, social infrastructure equity in Kenya & East Africa.",
     "Asset class normalized": "Infrastructure",
     "Sector / thematic focus": "Multi-sector Infrastructure",
@@ -5745,7 +5380,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "APSA / Prosper Africa MiDA campaign release",
-    "Confidence": "H",
     "Notes": "USD 20m commitment to DPI ADP III (USD 900m pan-African PE fund). Disclosed in MiDA Advisors / USAID-facilitated institutional investor campaign alongside U.S. public pension funds.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-sector",
@@ -5767,7 +5401,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "APSA / Prosper Africa MiDA campaign release",
-    "Confidence": "H",
     "Notes": "Named investor in DPI ADP III (USD 900m pan-African PE fund) per APSA/Prosper Africa disclosure; amount unspecified. KEPFIC member.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-sector",
@@ -5789,7 +5422,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "APSA / Prosper Africa MiDA campaign release",
-    "Confidence": "H",
     "Notes": "Disclosed as \"Banki Kuu Pension Scheme 2021\" (Central Bank of Kenya staff scheme) in APSA/Prosper Africa release; named investor in DPI ADP III; amount unspecified. Same institution as AfricInvest FIVE commitment (row 68).",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-sector",
@@ -5811,7 +5443,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "APSA / Prosper Africa MiDA campaign release",
-    "Confidence": "H",
     "Notes": "Named investor in DPI ADP III per APSA/Prosper Africa disclosure; amount unspecified.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-sector",
@@ -5833,7 +5464,6 @@ const DATASET = {
     "Currency": "NGN",
     "Disclosure type": "Fund manager press release",
     "Source (short)": "Chapel Hill Denham NIDF Series 6 release",
-    "Confidence": "H",
     "Notes": "22 Nigerian PFAs invested across NIDF Series 1-6 capital raises (2 new PFAs in Series 6). NIDF is the first Naira-denominated listed infrastructure debt fund (NGX/FMDQ); pension funds form the large majority of the investor base. Power, digital infra, transport, gas, renewables, social infra.",
     "Asset class normalized": "Private Credit",
     "Sector / thematic focus": "Infrastructure Debt",
@@ -5855,7 +5485,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "IFC case study",
     "Source (short)": "IFC \"Pooling Pensions in Kenya\" story",
-    "Confidence": "H",
     "Notes": "KEPFIC member funds invested USD 11m in Acorn ASA D-REIT (university student housing development REIT); blended return 18.3% reported by IFC. First KEPFIC-named vehicle-level commitment in DB.",
     "Asset class normalized": "Real Estate",
     "Sector / thematic focus": "Student Housing",
@@ -5877,7 +5506,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Industry study",
     "Source (short)": "SAVCA/FSD Africa Southern Africa pension study (2022)",
-    "Confidence": "M",
     "Notes": "PODCPF (largest Lesotho PF, USD 616m AUM) allocates ~3% to private equity via Mergence Investment Managers Lesotho — the only PE manager in the country. Investments span healthcare, property, agriculture, infrastructure, SMEs incl. medical agriculture project and Maseru office building. Specific fund vehicle name not publicly disclosed. Recorded as a mandate, not a fund vehicle: Mergence manages the allocation via direct unlisted deals; no discrete fund vehicle publicly named.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-sector / SME",
@@ -5899,7 +5527,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release / trade press",
     "Source (short)": "BII / PIC partnership announcement; Ecofin Enko first-close coverage",
-    "Confidence": "H",
     "Notes": "PIC committed USD 30m to Enko Impact Credit Fund as the first investment under the BII-PIC partnership. BII committed USD 25m; Ecofin reports a USD 130m first close and names PIC among key investors. Fund provides private credit to mid-sized businesses in Sub-Saharan Africa.",
     "Asset class normalized": "Private Credit",
     "Sector / thematic focus": "SME / Mid-market finance",
@@ -5921,7 +5548,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Fund manager press release",
     "Source (short)": "Hlayisani Venture Fund II first-close announcement",
-    "Confidence": "H",
     "Notes": "Hlayisani states that Hlayisani Venture Fund II achieved a ZAR 500m first close anchored by PIC and SA SME Fund. Fund backs high-growth South African businesses, including technology-enabled SMEs and platforms.",
     "Asset class normalized": "Venture Capital",
     "Sector / thematic focus": "Technology-enabled SMEs",
@@ -5943,7 +5569,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "UN agency press release / advisor case study",
     "Source (short)": "UNECA AWIF launch; MiDA AWIF case study",
-    "Confidence": "H",
     "Notes": "UNECA reports MIRF and Copartes Pension Fund brought USD 45m of assets under the African Women Impact Fund initiative, alongside a USD 15m BADEA commitment for a USD 60m first commitment. AWIF is a fund-of-funds/gender-lens platform investing in women fund managers and gender-diverse teams.",
     "Asset class normalized": "Fund of Funds",
     "Sector / thematic focus": "Gender-lens / women fund managers",
@@ -5965,7 +5590,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "UN agency press release / advisor case study",
     "Source (short)": "UNECA AWIF launch; MiDA AWIF case study",
-    "Confidence": "H",
     "Notes": "UNECA reports MIRF and Copartes Pension Fund brought USD 45m of assets under the African Women Impact Fund initiative, alongside a USD 15m BADEA commitment for a USD 60m first commitment. Individual split between MIRF and Copartes was not disclosed publicly.",
     "Asset class normalized": "Fund of Funds",
     "Sector / thematic focus": "Gender-lens / women fund managers",
@@ -5987,7 +5611,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Trade press",
     "Source (short)": "Kholo Capital Mezzanine Debt Fund I first-close coverage",
-    "Confidence": "H",
     "Notes": "Kholo Capital Mezzanine Debt Fund I reached a ZAR 870m first close with institutional investors including Mineworkers Provident Fund and National Fund for Municipal Workers. The fund provides mezzanine/private debt to mid-market businesses in Southern Africa.",
     "Asset class normalized": "Private Credit",
     "Sector / thematic focus": "Mid-market finance",
@@ -6009,7 +5632,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Trade press",
     "Source (short)": "Kholo Capital Mezzanine Debt Fund I first-close coverage",
-    "Confidence": "H",
     "Notes": "Kholo Capital Mezzanine Debt Fund I reached a ZAR 870m first close with institutional investors including Mineworkers Provident Fund and National Fund for Municipal Workers. Later coverage reported final close at about ZAR 1.4bn, but allocator-level final-close amounts were not publicly split.",
     "Asset class normalized": "Private Credit",
     "Sector / thematic focus": "Mid-market finance",
@@ -6031,7 +5653,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "Africa50 MCM inaugural investment announcement May 2025",
-    "Confidence": "H",
     "Notes": "Africa50 stated that IAF's inaugural MCM transaction followed recent commitments from DBSA, Axian Group, Public Service Superannuation Fund (Kenya), and CNPS Cameroon, adding to first-close capital. Name reconciled to existing dashboard institution Public Service Superannuation Scheme (PSSS).",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
     "Sector / thematic focus": "Infrastructure",
@@ -6053,7 +5674,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Press release",
     "Source (short)": "Africa50 MCM inaugural investment announcement May 2025",
-    "Confidence": "H",
     "Notes": "Africa50 stated that IAF's inaugural MCM transaction followed recent commitments from DBSA, Axian Group, Public Service Superannuation Fund (Kenya), and CNPS Cameroon, adding to first-close capital. Distinct from CNPS Cameroon's existing AFC equity-shareholder row.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
     "Sector / thematic focus": "Infrastructure",
@@ -6075,7 +5695,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Annual report / GP press release",
     "Source (short)": "GEPF annual report; Ninety One ACO Fund 3 first close",
-    "Confidence": "H",
     "Notes": "GEPF 2024/25 annual report discloses USD 90m committed to the Ninety One Credit Fund / Africa Credit Opportunities Fund III inside its Pan-African private markets portfolio. Ninety One reported ACO Fund 3 first close at USD 260m with IFC, BII and SIFEM as anchor LPs plus a Standard Bank debt facility; FinDev Canada later committed USD 20m.",
     "Asset class normalized": "Private Credit",
     "Sector / thematic focus": "SME / Mid-market finance; Infrastructure",
@@ -6097,7 +5716,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Annual report / GP-AVCA disclosure",
     "Source (short)": "BFA Annual Report 2024; AVCA Kimbo Fund announcement",
-    "Confidence": "H",
     "Notes": "FSDEA formally joined Angola's debut private debt / venture-capital investment fund managed by BFA Asset Management with a USD 5m investment. Fund is in first capitalization phase targeting USD 20m, 10-year maturity, and focuses on Angolan SMEs, especially downstream agribusiness and logistics.",
     "Asset class normalized": "Private Credit",
     "Sector / thematic focus": "SME Finance; Agriculture / Food Security; Logistics",
@@ -6119,7 +5737,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Allocator portfolio disclosure",
     "Source (short)": "NSIA Carbon Vista portfolio page",
-    "Confidence": "H",
     "Notes": "NSIA and Vitol established Carbon Vista to invest in carbon avoidance and removals projects, starting in Nigeria. NSIA reports initial USD 50m committed to the vehicle, project cost/size USD 50m, NSIA interest USD 20m, and equity split Vitol 60% / NSIA 40%.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Climate / Energy Transition; Agriculture / Food Security; Infrastructure",
@@ -6141,7 +5758,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "DFI / fund press release",
     "Source (short)": "EIB ICRF announcement; AFC-DBSA ICRF announcement",
-    "Confidence": "H",
     "Notes": "EIB says NSIA and two private African pension funds committed to the USD 750m ICRF alongside EIB and GCF. AFC later names NSIA and a host of African pension funds among ICRF investors when announcing DBSA participation. Pension fund names remain undisclosed, so only the named NSIA commitment is added as a confirmed row.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
     "Sector / thematic focus": "Infrastructure; Climate / Energy Transition; Digital / Technology",
@@ -6163,7 +5779,6 @@ const DATASET = {
     "Currency": "KES",
     "Disclosure type": "Official / programme press release",
     "Source (short)": "MOBILIST / GOV.UK SAIF listing announcements",
-    "Confidence": "H",
     "Notes": "SAIF listed on the Nairobi Securities Exchange as Kenya's first listed infrastructure fund and raised KES 3.4bn. MOBILIST and UK/GOV sources state the listing was anchored by CPF Group and FCDO/MOBILIST, with proceeds for senior debt in renewable energy, digital infrastructure, logistics and electrification.",
     "Asset class normalized": "Real Assets / Infrastructure Debt",
     "Sector / thematic focus": "Infrastructure; Climate / Energy Transition; Digital / Technology",
@@ -6185,7 +5800,6 @@ const DATASET = {
     "Currency": "Shares / NGN",
     "Disclosure type": "Annual report / secondary-sale disclosure",
     "Source (short)": "InfraCredit 2025 Annual Report; MOBILIST secondary sale",
-    "Confidence": "H",
     "Notes": "InfraCredit 2025 annual report shareholder table names Access ARM Pensions with 5.37bn ordinary shares after the 2025 equity raise/listing and MOBILIST secondary sale. MOBILIST separately states five Nigerian pension funds acquired its shares, bringing total domestic pension funds invested in InfraCredit to seven.",
     "Asset class normalized": "Guarantee / Credit Enhancement",
     "Sector / thematic focus": "Infrastructure",
@@ -6207,7 +5821,6 @@ const DATASET = {
     "Currency": "Shares / NGN",
     "Disclosure type": "Annual report / secondary-sale disclosure",
     "Source (short)": "InfraCredit 2025 Annual Report; MOBILIST secondary sale",
-    "Confidence": "H",
     "Notes": "InfraCredit 2025 annual report shareholder table names CardinalStone with 3.503bn ordinary shares after the 2025 equity raise/listing and MOBILIST secondary sale. Public sources still do not name all five pension fund buyers in the MOBILIST secondary transaction.",
     "Asset class normalized": "Guarantee / Credit Enhancement",
     "Sector / thematic focus": "Infrastructure",
@@ -6229,7 +5842,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Annual report",
     "Source (short)": "GEPF Annual Report 2024/25",
-    "Confidence": "H",
     "Notes": "GEPF 2024/25 annual report discloses USD 350m committed to PAIDF II in the Pan-African private markets portfolio.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
     "Sector / thematic focus": "Infrastructure",
@@ -6251,7 +5863,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Annual report",
     "Source (short)": "GEPF Annual Report 2024/25",
-    "Confidence": "H",
     "Notes": "GEPF 2024/25 annual report discloses USD 250m committed to PAIDF I in the Pan-African private markets portfolio.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
     "Sector / thematic focus": "Infrastructure",
@@ -6273,7 +5884,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Annual report",
     "Source (short)": "GEPF Annual Report 2024/25",
-    "Confidence": "H",
     "Notes": "GEPF 2024/25 annual report discloses USD 60m committed to AIIF4 in the Pan-African private markets portfolio.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
     "Sector / thematic focus": "Infrastructure",
@@ -6295,7 +5905,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Annual report",
     "Source (short)": "GEPF Annual Report 2024/25",
-    "Confidence": "H",
     "Notes": "GEPF 2024/25 annual report discloses USD 40m committed to DPI African Development Partners III in the Pan-African private markets portfolio.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-sector",
@@ -6317,7 +5926,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Annual report",
     "Source (short)": "GEPF Annual Report 2024/25",
-    "Confidence": "H",
     "Notes": "GEPF 2024/25 annual report discloses USD 30m committed to DPI African Development Partners II in the Pan-African private markets portfolio.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-sector",
@@ -6339,7 +5947,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Annual report",
     "Source (short)": "GEPF Annual Report 2024/25",
-    "Confidence": "H",
     "Notes": "GEPF 2024/25 annual report discloses USD 25m committed to South Suez Africa Fund II in the Pan-African private markets portfolio.",
     "Asset class normalized": "Fund of Funds",
     "Sector / thematic focus": "Multi-sector",
@@ -6361,7 +5968,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Annual report",
     "Source (short)": "GEPF Annual Report 2024/25",
-    "Confidence": "H",
     "Notes": "GEPF 2024/25 annual report discloses USD 20m committed to CAPE IV in the Pan-African private markets portfolio. Existing dashboard evidence separately records aggregate Nigerian pension/CPFA participation in CAPE IV.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-sector",
@@ -6383,7 +5989,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Annual report",
     "Source (short)": "GEPF Annual Report 2024/25",
-    "Confidence": "H",
     "Notes": "GEPF 2024/25 annual report discloses USD 10m committed to Verod Capital Growth Fund II in the Pan-African private markets portfolio.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-sector",
@@ -6405,7 +6010,6 @@ const DATASET = {
     "Currency": "NGN",
     "Disclosure type": "GP / industry association press release",
     "Source (short)": "AVCA / Kuramo Fund IV first-close announcement",
-    "Confidence": "H",
     "Notes": "AVCA/Kuramo announcement says Kuramo Africa Opportunity Fund IV achieved a NGN48bn first close with commitments from five Nigerian Pension Fund Administrators. Individual PFAs were not publicly named.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-sector",
@@ -6427,7 +6031,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "News story / allocator-linked announcement",
     "Source (short)": "The Namibian - GIPF pumps N$800m into Oryx Property",
-    "Confidence": "H",
     "Notes": "The Namibian reports GIPF committed N$800m to a new unlisted commercial property vehicle managed through Oryx/Core Plus, focused on Namibian commercial real estate.",
     "Asset class normalized": "Real Estate",
     "Sector / thematic focus": "Commercial real estate",
@@ -6449,7 +6052,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "News story / fund announcement",
     "Source (short)": "The Namibian - Property fund distributes N$22m to GIPF",
-    "Confidence": "H",
     "Notes": "The Namibian reports Tunga Real Estate Fund had N$650m committed capital and GIPF as 99% anchor investor; fund distributed N$22m to GIPF. GIPF 2025 Integrated Annual Report lists Old Mutual Tunga Real Estate Fund at N$615,805,740 fair value at 31 March 2025.",
     "Asset class normalized": "Real Estate",
     "Sector / thematic focus": "Commercial real estate",
@@ -6471,7 +6073,6 @@ const DATASET = {
     "Currency": "NGN",
     "Disclosure type": "GP fund page / industry association press release / market coverage",
     "Source (short)": "TLG fund page; AVCA Series II close; FCMB/Proshare Series II sources",
-    "Confidence": "H",
     "Notes": "Public evidence supports aggregate Nigerian PFA participation but does not identify individual PFAs. FCMB Asset Management reported Series II closed at NGN 20.69bn with 22 investors including 12 PFAs and PFAs providing 78% of capital; TLG states the fund is backed by 19 Nigerian pension funds. Series I had earlier closed at NGN 10.43bn. AVCA member-news release directly confirms Series II closed at NGN20.69bn on 15 July 2026 with 22 investors including 12 PFAs and 78% PFA capital.",
     "Asset class normalized": "Private Credit",
     "Sector / thematic focus": "SME Finance",
@@ -6493,7 +6094,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Allocator results release / press release",
     "Source (short)": "NSIA 2025 audited-results release; NSIA-JICA Impact Innovation Fund announcement",
-    "Confidence": "H",
     "Notes": "NSIA 2025 audited-results release states the USD 50m Impact Innovation Fund was launched with USD 20m from NSIA, USD 14m in Japanese grant funding and expected USD 16m in additional DFI capital. Prior NSIA-JICA release said agreements were finalised and preparations were underway to operationalise the fund.",
     "Asset class normalized": "Venture Capital",
     "Sector / thematic focus": "SME Finance; Digital / Technology; Agriculture / Food Security; Healthcare; Climate / Energy Transition",
@@ -6515,7 +6115,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "Allocator annual report",
     "Source (short)": "GIPF Integrated Annual Report 2025",
-    "Confidence": "H",
     "Notes": "GIPF 2025 Integrated Annual Report lists Nampro Fund II in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-sector",
@@ -6537,7 +6136,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "Allocator annual report",
     "Source (short)": "GIPF Integrated Annual Report 2025",
-    "Confidence": "H",
     "Notes": "GIPF 2025 Integrated Annual Report lists The Namibia Procurement Fund in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Private Credit",
     "Sector / thematic focus": "SME Finance",
@@ -6559,7 +6157,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "Allocator annual report",
     "Source (short)": "GIPF Integrated Annual Report 2025",
-    "Confidence": "H",
     "Notes": "GIPF 2025 Integrated Annual Report lists Namibia Infrastructure and Development Investment Fund (Pty) Ltd in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Infrastructure",
     "Sector / thematic focus": "Infrastructure / Development Finance",
@@ -6581,7 +6178,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "Allocator annual report",
     "Source (short)": "GIPF Integrated Annual Report 2025",
-    "Confidence": "H",
     "Notes": "GIPF 2025 Integrated Annual Report lists Allegrow Fund (Pty) Ltd in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "SME Finance",
@@ -6603,7 +6199,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "Allocator annual report",
     "Source (short)": "GIPF Integrated Annual Report 2025",
-    "Confidence": "H",
     "Notes": "GIPF 2025 Integrated Annual Report lists First Capital Housing Fund in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Real Estate",
     "Sector / thematic focus": "Affordable Housing",
@@ -6625,7 +6220,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "Allocator annual report",
     "Source (short)": "GIPF Integrated Annual Report 2025",
-    "Confidence": "H",
     "Notes": "GIPF 2025 Integrated Annual Report lists International Housing Fund II SSA Collector in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Real Estate",
     "Sector / thematic focus": "Affordable Housing",
@@ -6647,7 +6241,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "Allocator annual report",
     "Source (short)": "GIPF Integrated Annual Report 2025",
-    "Confidence": "H",
     "Notes": "GIPF 2025 Integrated Annual Report lists The Desert Stone Fund in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Real Estate",
     "Sector / thematic focus": "Affordable Housing",
@@ -6669,7 +6262,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "Allocator annual report",
     "Source (short)": "GIPF Integrated Annual Report 2025",
-    "Confidence": "H",
     "Notes": "GIPF 2025 Integrated Annual Report lists Ino Harith Namibia Infrastructure Fund II in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Infrastructure",
     "Sector / thematic focus": "Infrastructure",
@@ -6691,7 +6283,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "Allocator annual report",
     "Source (short)": "GIPF Integrated Annual Report 2025",
-    "Confidence": "H",
     "Notes": "GIPF 2025 Integrated Annual Report lists Ino Harith Namibia Infrastructure Fund I in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Infrastructure",
     "Sector / thematic focus": "Infrastructure",
@@ -6713,7 +6304,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "Allocator annual report",
     "Source (short)": "GIPF Integrated Annual Report 2025",
-    "Confidence": "H",
     "Notes": "GIPF 2025 Integrated Annual Report lists Konigstein Affordable Housing Fund in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Real Estate",
     "Sector / thematic focus": "Affordable Housing",
@@ -6735,7 +6325,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "Allocator annual report",
     "Source (short)": "GIPF Integrated Annual Report 2025",
-    "Confidence": "H",
     "Notes": "GIPF 2025 Integrated Annual Report lists Konigstein Capital Property Investment Fund in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Real Estate",
     "Sector / thematic focus": "Property",
@@ -6757,7 +6346,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "Allocator annual report",
     "Source (short)": "GIPF Integrated Annual Report 2025",
-    "Confidence": "H",
     "Notes": "GIPF 2025 Integrated Annual Report lists Mergence Namibia in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Infrastructure",
     "Sector / thematic focus": "Infrastructure / Development Finance",
@@ -6779,7 +6367,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "Allocator annual report",
     "Source (short)": "GIPF Integrated Annual Report 2025",
-    "Confidence": "H",
     "Notes": "GIPF 2025 Integrated Annual Report lists Namibia Mid Cap Fund in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "SME Finance",
@@ -6801,7 +6388,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "Allocator annual report",
     "Source (short)": "GIPF Integrated Annual Report 2025",
-    "Confidence": "H",
     "Notes": "GIPF 2025 Integrated Annual Report lists Old Mutual Infrastructure Equity Investment Fund Trust in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Infrastructure",
     "Sector / thematic focus": "Infrastructure",
@@ -6823,7 +6409,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "Allocator annual report",
     "Source (short)": "GIPF Integrated Annual Report 2025",
-    "Confidence": "H",
     "Notes": "GIPF 2025 Integrated Annual Report lists Old Mutual Expanded Infrastructure Fund in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Infrastructure",
     "Sector / thematic focus": "Infrastructure",
@@ -6845,7 +6430,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "Allocator annual report",
     "Source (short)": "GIPF Integrated Annual Report 2025",
-    "Confidence": "H",
     "Notes": "GIPF 2025 Integrated Annual Report lists Preferred Investment Property Fund Trust in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Real Estate",
     "Sector / thematic focus": "Property",
@@ -6867,7 +6451,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "Allocator annual report",
     "Source (short)": "GIPF Integrated Annual Report 2025",
-    "Confidence": "H",
     "Notes": "GIPF 2025 Integrated Annual Report lists The Frontier Property Trust in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Real Estate",
     "Sector / thematic focus": "Property",
@@ -6889,7 +6472,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "Allocator annual report",
     "Source (short)": "GIPF Integrated Annual Report 2025",
-    "Confidence": "H",
     "Notes": "GIPF 2025 Integrated Annual Report lists Spitz Capital (Pty) Ltd in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-sector",
@@ -6911,7 +6493,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "Allocator annual report",
     "Source (short)": "GIPF Integrated Annual Report 2025",
-    "Confidence": "H",
     "Notes": "GIPF 2025 Integrated Annual Report lists Tulive Private Equity in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-sector",
@@ -6933,7 +6514,6 @@ const DATASET = {
     "Currency": "NAD",
     "Disclosure type": "Allocator annual report",
     "Source (short)": "GIPF Integrated Annual Report 2025",
-    "Confidence": "H",
     "Notes": "GIPF 2025 Integrated Annual Report lists The VPB Namibia Growth Fund in Namibian Alternative Investments at 31 March 2025. Existing aggregate GIPF rows remain as portfolio context; this row captures the named holding.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Growth Equity",
@@ -6955,7 +6535,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists Old Mutual Private Equity Fund IV under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-sector",
@@ -6977,7 +6556,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists AP Ventures Fund II LP under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Venture Capital",
     "Sector / thematic focus": "Climate / Energy Transition",
@@ -6999,7 +6577,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists AP Ventures Fund I LP under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Venture Capital",
     "Sector / thematic focus": "Climate / Energy Transition",
@@ -7021,7 +6598,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists Arch Property Fund (Pty) Ltd under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Real Estate",
     "Sector / thematic focus": "Property",
@@ -7043,7 +6619,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists Africa50 Project Finance under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Infrastructure",
     "Sector / thematic focus": "Infrastructure",
@@ -7065,7 +6640,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists Sanlam Private Equity Mid-Market Fund under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Mid-market",
@@ -7087,7 +6661,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists Housing Impact Fund of South Africa under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Real Estate",
     "Sector / thematic focus": "Affordable Housing",
@@ -7109,7 +6682,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists Virunga Africa Fund I under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable. Normalized from annexure numeral style \"Fund 1\" to dashboard style \"Fund I\".",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-sector",
@@ -7131,7 +6703,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists Trinitas Private Equity Continuity Fund under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-sector",
@@ -7153,7 +6724,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists Schools and Education Investment Impact Fund of SA under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Education",
@@ -7175,7 +6745,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists Convergence Partners Digital Infrastructure Fund under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Infrastructure",
     "Sector / thematic focus": "Digital Infrastructure",
@@ -7197,7 +6766,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists Mahlako Energy Fund I under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Infrastructure",
     "Sector / thematic focus": "Energy",
@@ -7219,7 +6787,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists Kleoss Fund (A & B) under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Mid-market",
@@ -7241,7 +6808,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists Kuramo Africa Opportunity II (Mauritius) LLC under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-sector",
@@ -7263,7 +6829,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists Reimagine Social Impact Retail Fund under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Impact / Retail",
@@ -7285,7 +6850,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists Ethos Private Equity Fund VI under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-sector",
@@ -7307,7 +6871,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists African Infrastructure Investment Fund under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Infrastructure",
     "Sector / thematic focus": "Infrastructure",
@@ -7329,7 +6892,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists Sanari 3S Growth Fund under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Growth Equity",
@@ -7351,7 +6913,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists Pan African Private Equity Fund III under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-sector",
@@ -7373,7 +6934,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists SA SME Fund under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Fund of Funds",
     "Sector / thematic focus": "SME Finance",
@@ -7395,7 +6955,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists Alterra Africa Accelerator Fund under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-sector",
@@ -7417,7 +6976,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists Fireball Fund 1 under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Venture Capital",
     "Sector / thematic focus": "Technology",
@@ -7439,7 +6997,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists Africa50 Project Development Fund under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Infrastructure",
     "Sector / thematic focus": "Infrastructure Project Development",
@@ -7461,7 +7018,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists Neoma African Fund III under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-sector",
@@ -7483,7 +7039,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists West Africa Emerging Markets Growth Fund under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Growth Equity",
@@ -7505,7 +7060,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists Medu Capital Fund III under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Mid-market",
@@ -7527,7 +7081,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists Vantage Mezzanine Fund II under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Credit",
     "Sector / thematic focus": "Mezzanine",
@@ -7549,7 +7102,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists South African Workforce Housing Fund I under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Real Estate",
     "Sector / thematic focus": "Affordable / Workforce Housing",
@@ -7571,7 +7123,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists Temo Mezzanine Finance and Principal Investment Fund I under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Credit",
     "Sector / thematic focus": "Mezzanine",
@@ -7593,7 +7144,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Allocator annual financial statement annexure",
     "Source (short)": "GEPF 2025 AFS annexures - unlisted equities schedule",
-    "Confidence": "H",
     "Notes": "GEPF 2025 AFS annexure lists IDF Capital under Unlisted equities (Other). Amount recorded as fair value disclosed in annexure because PDF extraction line-wrapping makes some numeric fields unreliable.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "SME Finance",
@@ -7615,7 +7165,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Annual financial statements",
     "Source (short)": "CRF FY2025 investment schedule",
-    "Confidence": "H",
     "Notes": "GP reports ZAR 2.8bn final close in October 2026 and domestic pension, insurance, bank and asset manager LPs.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-Sector",
@@ -7637,7 +7186,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Annual financial statements",
     "Source (short)": "CRF FY2025 investment schedule",
-    "Confidence": "H",
     "Notes": "Underlying asset unspecified.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-Sector",
@@ -7659,7 +7207,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Annual financial statements",
     "Source (short)": "CRF FY2025 investment schedule",
-    "Confidence": "H",
     "Notes": "Separate e4 co-investment partnership in audited schedule.",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Digital / Technology",
@@ -7681,7 +7228,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Annual financial statements",
     "Source (short)": "CRF FY2025 investment schedule",
-    "Confidence": "H",
     "Notes": "Local infrastructure partnership.",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
     "Sector / thematic focus": "Infrastructure",
@@ -7703,7 +7249,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Annual financial statements",
     "Source (short)": "CRF FY2025 investment schedule",
-    "Confidence": "H",
     "Notes": "Venture capital fund of funds. DSTI identifies CRF ticket separately from vehicle total. PIC also participated.",
     "Asset class normalized": "Venture Capital",
     "Sector / thematic focus": "SME Finance",
@@ -7725,7 +7270,6 @@ const DATASET = {
     "Currency": "ZAR",
     "Disclosure type": "Annual financial statements",
     "Source (short)": "CRF FY2025 investment schedule",
-    "Confidence": "H",
     "Notes": "Foreign instrument and Regulation 28 schedules identify III at ZAR 141,243,946 carrying value. Commitment schedule labels it II and reports ZAR 153,116,000. Ticket pending reconciliation.",
     "Asset class normalized": "Private Credit",
     "Sector / thematic focus": "Multi-Sector",
@@ -7747,7 +7291,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Project financier",
     "Source (short)": "PIDG: Takoradi floating dock financing",
-    "Confidence": "H",
     "Notes": "Project closed 10 November. USD 137m is total project cost. Individual schemes and Petra tranche undisclosed.",
     "Asset class normalized": "Private Credit",
     "Sector / thematic focus": "Infrastructure",
@@ -7769,7 +7312,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Annual financial statements",
     "Source (short)": "FSDEA 2024 accounts, investment review and equity holdings",
-    "Confidence": "H",
     "Notes": "Acquisition cost for 0.20% of share capital.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Financial Inclusion / Financial Services",
@@ -7791,7 +7333,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Annual financial statements",
     "Source (short)": "FSDEA 2024 accounts, investment review and equity holdings",
-    "Confidence": "H",
     "Notes": "Acquisition cost for 0.54% of share capital.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Infrastructure",
@@ -7813,7 +7354,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Annual financial statements",
     "Source (short)": "FSDEA 2024 accounts, investment review and equity holdings",
-    "Confidence": "H",
     "Notes": "Acquisition cost for 0.19% of share capital.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Financial Inclusion / Financial Services",
@@ -7835,7 +7375,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Annual financial statements",
     "Source (short)": "FSDEA 2024 accounts, investment review and equity holdings",
-    "Confidence": "H",
     "Notes": "Equity investment announced October 2024. Existing shareholders included Boxmoor Hills DMCC and Eagle Eye Asset Holdings Pte Ltd.",
     "Asset class normalized": "Direct Equity / Strategic Stake",
     "Sector / thematic focus": "Mining / Natural Resources",
@@ -7857,7 +7396,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Government audit",
     "Source (short)": "Tanzania CAG public authorities report 2016/17",
-    "Confidence": "H",
     "Notes": "JV launched January 2014 with Azimio. Original agreed NSSF interest 45%. USD 129m is cumulative deployment. Project stalled and sale efforts resumed in 2026.",
     "Asset class normalized": "Real Estate",
     "Sector / thematic focus": "Real Estate / Housing",
@@ -7879,7 +7417,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Unitholder registers / cross-reference",
     "Source (short)": "ALP H1 2026; Acorn I-REIT H1 2025",
-    "Confidence": "M",
     "Notes": "Kenyan pension participation confirmed to the project team. County Pension Fund attribution is inferred: ALP lists Equity Nominees Limited A/C 00132 with 1,000,000 units (2.5%) at 30 June 2026; Acorn separately identifies the same nominee account as County Pension Fund. ALP-specific beneficial ownership and subscription amount remain unverified.",
     "Asset class normalized": "Real Estate",
     "Sector / thematic focus": "Industrial / Logistics",
@@ -7901,7 +7438,6 @@ const DATASET = {
     "Currency": "XOF",
     "Disclosure type": "DFI press release",
     "Source (short)": "IFC, 17 July 2025",
-    "Confidence": "H",
     "Notes": "IFC confirms pension funds participated among local and regional investors. Scheme names, domiciles, number and tickets are undisclosed. XOF 52bn (USD 90.4m) is the total issue. Keur Samba issued the bond for NSIA Banque Benin. IFC invested nearly XOF 14bn, and BOAD and BII invested nearly XOF 8bn each.",
     "Asset class normalized": "Private Credit",
     "Sector / thematic focus": "SME Finance; Gender Lens; Climate / Energy Transition",
@@ -7923,7 +7459,6 @@ const DATASET = {
     "Currency": null,
     "Disclosure type": "Annual financial statements",
     "Source (short)": "CRF FY2025 investment schedule",
-    "Confidence": "H",
     "Notes": "CRF reports a ZAR 6,257,222 holding at 30 June 2025. Original subscription amount and date are undisclosed. The fund first closed in 2019.",
     "Asset class normalized": "Private Credit",
     "Sector / thematic focus": "Financial inclusion; Infrastructure; Telecoms",
@@ -7947,7 +7482,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Trade press",
     "Source (short)": "ImpactAlpha planned FoF coverage Apr 2026",
-    "Pipeline confidence": "M",
     "Next milestone": "Manager selection and disclosure of the NSSF anchor subscription or first close.",
     "Source URL": "https://aspiremarketguides.com/alternative-investments/impactalpha-africa-introducing-african-pension-funds-to-alternative-assets/",
     "Asset class normalized": "Fund of Funds",
@@ -7968,7 +7502,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Programme announcement",
     "Source (short)": "FSD Africa, 10 November 2026",
-    "Pipeline confidence": "M",
     "Next milestone": "First close and disclosure of subscribing pension funds.",
     "Source URL": "https://fsdafrica.org/uk-funded-fsd-africa-partners-with-nigerias-pension-industry-on-proposed-us750-million-infrastructure-fund/",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
@@ -7989,7 +7522,6 @@ const DATASET = {
     "Currency": "EUR",
     "Disclosure type": "News story reporting joint press release",
     "Source (short)": "FONSIS-KfW programme operationalisation",
-    "Pipeline confidence": "M",
     "Next milestone": "Announcement of the recipient funds and amounts allocated.",
     "Source URL": "https://www.fonsis.org/fonsis-kfw/",
     "Asset class normalized": "Fund of Funds / SME Finance",
@@ -8010,7 +7542,6 @@ const DATASET = {
     "Currency": null,
     "Disclosure type": "Public tender",
     "Source (short)": "NSSF Kenya, RFP MC/27/2025/26",
-    "Pipeline confidence": "H",
     "Next milestone": "Contract award, pilot-phase financing terms and disclosure of the NSSF contribution.",
     "Source URL": "https://www.nssf.or.ke/tenders",
     "Asset class normalized": "Real Estate",
@@ -8031,7 +7562,6 @@ const DATASET = {
     "Currency": "GHS",
     "Disclosure type": "Government report",
     "Source (short)": "Ghana Ministry of Finance, 2025 PPP report, p. 12",
-    "Pipeline confidence": "H",
     "Next milestone": "Financial close and disclosure of GIIF financing for the 10,000-bed project.",
     "Source URL": "https://mofep.gov.gh/sites/default/files/reports/economic/2025-Annual-Report-on-PPP-Projects.pdf#page=13",
     "Asset class normalized": "Real Estate",
@@ -8052,7 +7582,6 @@ const DATASET = {
     "Currency": "EUR",
     "Disclosure type": "Management interview",
     "Source (short)": "Agence de Presse Senegalaise, November 2026",
-    "Pipeline confidence": "M",
     "Next milestone": "Legal formation, manager appointment and first capital subscriptions.",
     "Source URL": "https://aps.sn/investissement-le-fonsis-prepare-deux-nouveaux-fonds-dun-montant-global-de-531-milliards-de-francs-cfa/",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
@@ -8073,7 +7602,6 @@ const DATASET = {
     "Currency": null,
     "Disclosure type": "Partnership announcement",
     "Source (short)": "Africa.com, November 2026",
-    "Pipeline confidence": "M",
     "Next milestone": "Identify the first new project and FSDEA financing under the partnership. Baomahun is an existing holding.",
     "Source URL": "https://sound.africa.com/business/fsdea-and-boxmoor-sign-strategic-partnership-to-advance-mining-investment-across-africa",
     "Asset class normalized": "Private Equity",
@@ -8094,7 +7622,6 @@ const DATASET = {
     "Currency": "USD",
     "Disclosure type": "Management interview",
     "Source (short)": "The EastAfrican, 19 September 2026",
-    "Pipeline confidence": "M",
     "Next milestone": "Formal establishment and signed subscriptions by the participating pension schemes.",
     "Source URL": "https://www.theeastafrican.co.ke/tea/business-tech/nssf-uganda-targets-to-raise-300m-from-east-africa-diaspora-5600714",
     "Asset class normalized": "Real Assets / Infrastructure Equity",
@@ -10215,7 +9742,7 @@ const DATASET = {
     "Title / publication": "Côte d'Ivoire's CNPS Assets Grow from $40M to $2B in 13 Years – Pension Policy International (citing Agence Ecofin)",
     "Date accessed": "2026-06-08",
     "URL": "https://www.pensionpolicyinternational.com/cote-divoires-cnps-assets-grow-from-40m-to-2b-in-13-years/",
-    "Used for": "CNPS-CI reported to invest in \"investment funds such as one launched by Amethis and the Africa50 fund\". Specific fund name unconfirmed. Added as Commitments DB row 111 with confidence M.",
+    "Used for": "CNPS-CI reported to invest in \"investment funds such as one launched by Amethis and the Africa50 fund\". Specific fund name unconfirmed. Added as Commitments DB row 111.",
     "Source ID": "S235"
   },
   {
@@ -13170,7 +12697,7 @@ const DATASET = {
     "DFI LPs (count)": 1,
     "Named DFI LPs": "BOAD (Banque Ouest Africaine de Développement)",
     "Other named LPs": "Colina Group (Saham)",
-    "Co-investor pattern note": "First PE fund registered in Francophone Africa; CIMA Code–eligible structure; CNPS-CI (Côte d'Ivoire) also likely LP (M confidence per Pension Policy International).",
+    "Co-investor pattern note": "First PE fund registered in Francophone Africa; CIMA Code–eligible structure; CNPS-CI (Côte d'Ivoire) also likely LP (per Pension Policy International).",
     "Asset class normalized": "Private Equity",
     "Sector / thematic focus": "Multi-sector",
     "Investment approach": "Fund LP"
@@ -15558,7 +15085,6 @@ const DATASET = {
     "Vehicle / entity": "Growth Investment Partners (GIP) Ghana",
     "Column H / named African PF/SWF evidence": "Axis Pension Trust (USD 5m, 2026)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies a named African PF/SWF, a named cohort, or the allocator itself is an African SWF/PF vehicle.",
     "Source URLs": null
   },
@@ -15568,7 +15094,6 @@ const DATASET = {
     "Vehicle / entity": "Growth Investment Partners (GIP) Zambia",
     "Column H / named African PF/SWF evidence": "NAPSA Zambia (USD 17.5m)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies a named African PF/SWF, a named cohort, or the allocator itself is an African SWF/PF vehicle.",
     "Source URLs": null
   },
@@ -15578,7 +15103,6 @@ const DATASET = {
     "Vehicle / entity": "Ci-Gaba Fund of Funds",
     "Column H / named African PF/SWF evidence": "Axis Pension Trust, Enterprise Trustees, plus Stanbic IMS Ghana & CAL AM Ghana managing additional pension money",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies a named African PF/SWF, a named cohort, or the allocator itself is an African SWF/PF vehicle.",
     "Source URLs": null
   },
@@ -15588,7 +15112,6 @@ const DATASET = {
     "Vehicle / entity": "ARM-Harith Infrastructure Fund I",
     "Column H / named African PF/SWF evidence": "Stanbic IBTC Pension Managers, ARM Pension, other PFAs (named in industry coverage)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies a named African PF/SWF, a named cohort, or the allocator itself is an African SWF/PF vehicle.",
     "Source URLs": null
   },
@@ -15598,7 +15121,6 @@ const DATASET = {
     "Vehicle / entity": "ARM-Harith Climate & Transition Infrastructure Fund (ACT Fund)",
     "Column H / named African PF/SWF evidence": "Nigerian PFAs (expected; 75% local-currency tranche designed to unlock them)",
     "Decision": "Exclude",
-    "Audit confidence": "Excluded - insufficient actual African PF/SWF evidence",
     "Rationale": "Pipeline/catalytic structure only. Public evidence says FSDAi commitment is expected to unlock Nigerian pension contributions; no named/closed PFA LP evidence found.",
     "Source URLs": "https://fsdafrica.org/nairobi-15-april-2025-10am-eat-fsd-africa-investments-fsdai-the-uk-backed-specialist-development-finance-investor-is-investing-gbp-10-million-into-arm-hariths-climate-and-transition-in/"
   },
@@ -15608,7 +15130,6 @@ const DATASET = {
     "Vehicle / entity": "Oyass Capital (SME fund)",
     "Column H / named African PF/SWF evidence": "FONSIS",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Retain as a fund/financing vehicle, not a GP. FONSIS describes Oyass Capital as an SME private-equity fund/financing vehicle; SEAF is the manager.",
     "Source URLs": null
   },
@@ -15618,7 +15139,6 @@ const DATASET = {
     "Vehicle / entity": "Yield Uganda Investment Fund",
     "Column H / named African PF/SWF evidence": "NSSF Uganda (EUR 12m founding)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies a named African PF/SWF, a named cohort, or the allocator itself is an African SWF/PF vehicle.",
     "Source URLs": null
   },
@@ -15628,7 +15148,6 @@ const DATASET = {
     "Vehicle / entity": "Ascent Rift Valley Fund I (ARVF I)",
     "Column H / named African PF/SWF evidence": "KPLC Pension Fund (USD 4m, 2014 — 'first East African pension LP in PE'), NMG Pension Fund (USD 1m, 2015 via STANLIB)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies a named African PF/SWF, a named cohort, or the allocator itself is an African SWF/PF vehicle.",
     "Source URLs": null
   },
@@ -15638,7 +15157,6 @@ const DATASET = {
     "Vehicle / entity": "Ascent Rift Valley Fund II (ARVF II)",
     "Column H / named African PF/SWF evidence": "KPLC Pension Fund x2 (likely main + Staff RBS), NMG Pension Fund",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies a named African PF/SWF, a named cohort, or the allocator itself is an African SWF/PF vehicle.",
     "Source URLs": null
   },
@@ -15648,7 +15166,6 @@ const DATASET = {
     "Vehicle / entity": "Adenia Capital V",
     "Column H / named African PF/SWF evidence": "PIC South Africa (named); Kenyan pension funds (cohort); Ghanaian pension funds (cohort)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies a named African PF/SWF, a named cohort, or the allocator itself is an African SWF/PF vehicle.",
     "Source URLs": "https://impactalpha.com/african-pension-funds-back-adenia-capitals-fifth-impact-private-equity-fund/ ; https://www.adenia.com/investments/"
   },
@@ -15658,7 +15175,6 @@ const DATASET = {
     "Vehicle / entity": "Adenia Africa Entrepreneurial Fund (AEF)",
     "Column H / named African PF/SWF evidence": "Not individually named",
     "Decision": "Exclude",
-    "Audit confidence": "Excluded - insufficient actual African PF/SWF evidence",
     "Rationale": "No public African PF/SWF LP identified for AEF; available DFI disclosures name Proparco/BIO/AfDB-style support rather than African pension/SWF LPs.",
     "Source URLs": null
   },
@@ -15668,7 +15184,6 @@ const DATASET = {
     "Vehicle / entity": "Catalyst Fund II",
     "Column H / named African PF/SWF evidence": "'Local pension funds' (NSSF Uganda likely; others not named)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies a named African PF/SWF, a named cohort, or the allocator itself is an African SWF/PF vehicle.",
     "Source URLs": null
   },
@@ -15678,7 +15193,6 @@ const DATASET = {
     "Vehicle / entity": "Helios CLEAR Fund (Climate, Energy Access & Resilience)",
     "Column H / named African PF/SWF evidence": "None publicly named (Helios indicates SWFs + pension funds among LPs but unspecified)",
     "Decision": "Exclude",
-    "Audit confidence": "Excluded - insufficient actual African PF/SWF evidence",
     "Rationale": "First-close evidence names DFIs/impact investors; no African PF/SWF LP publicly named. Generic Helios pension/SWF investor-base language is not fund-specific enough.",
     "Source URLs": null
   },
@@ -15688,7 +15202,6 @@ const DATASET = {
     "Vehicle / entity": "Helios Fund V",
     "Column H / named African PF/SWF evidence": "Not yet disclosed publicly",
     "Decision": "Exclude",
-    "Audit confidence": "Excluded - insufficient actual African PF/SWF evidence",
     "Rationale": "Newer fundraising row with no disclosed African PF/SWF LP.",
     "Source URLs": null
   },
@@ -15698,7 +15211,6 @@ const DATASET = {
     "Vehicle / entity": "DPI African Development Partners IV (ADP IV)",
     "Column H / named African PF/SWF evidence": "Not yet disclosed publicly (DPI LP base described as including 'sovereign wealth funds + public pension funds' generally)",
     "Decision": "Exclude",
-    "Audit confidence": "Excluded - insufficient actual African PF/SWF evidence",
     "Rationale": "Generic global LP-base language only; no African PF/SWF commitment publicly named for ADP IV.",
     "Source URLs": null
   },
@@ -15708,7 +15220,6 @@ const DATASET = {
     "Vehicle / entity": "Phatisa Food Fund 3",
     "Column H / named African PF/SWF evidence": "Not publicly named",
     "Decision": "Exclude",
-    "Audit confidence": "Excluded - insufficient actual African PF/SWF evidence",
     "Rationale": "First-close release names BII, FinDev Canada, Norfund, Swedfund, IFC and Phatisa; no African PF/SWF LP.",
     "Source URLs": "https://www.phatisa.com/post/phatisa-food-fund-3-reaches-us-86-million-first-close-and-signs-its-first-investment"
   },
@@ -15718,7 +15229,6 @@ const DATASET = {
     "Vehicle / entity": "Vantage Mezzanine IV (Pan-African sub-fund)",
     "Column H / named African PF/SWF evidence": "'A number of Southern African pension funds' (per Vantage disclosure; SA pension funds incl. BPOPF — see Phase 2 entry)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies a named African PF/SWF, a named cohort, or the allocator itself is an African SWF/PF vehicle.",
     "Source URLs": null
   },
@@ -15728,7 +15238,6 @@ const DATASET = {
     "Vehicle / entity": "BluePeak Private Capital Fund II",
     "Column H / named African PF/SWF evidence": "Not publicly named",
     "Decision": "Exclude",
-    "Audit confidence": "Excluded - insufficient actual African PF/SWF evidence",
     "Rationale": "First-close releases identify European DFIs only: BII, FMO, Swedfund and SIFEM; no African PF/SWF LP.",
     "Source URLs": "https://sifem.ch/sifem-invests-in-bluepeak-fund-ii/ ; https://www.fmo.nl/news-detail/6cae1491-d8e7-4b1e-924a-fd5f01b4bd08/european-dfis-invest-in-bluepeak-private-capital-fund-ii-to-boost-jobs-resilience-and-private-sector-growth"
   },
@@ -15738,7 +15247,6 @@ const DATASET = {
     "Vehicle / entity": "East Africa Growth Holdings (EAGH)",
     "Column H / named African PF/SWF evidence": "Not publicly named",
     "Decision": "Exclude",
-    "Audit confidence": "Excluded - insufficient actual African PF/SWF evidence",
     "Rationale": "Vehicle evidence identifies AfricInvest/FMO/Norfund and I&M transaction context, not an African PF/SWF LP.",
     "Source URLs": null
   },
@@ -15748,7 +15256,6 @@ const DATASET = {
     "Vehicle / entity": "AfricInvest FIVE (Financial Inclusion Vehicle)",
     "Column H / named African PF/SWF evidence": "CBK Pension Fund Kenya (since Oct 2018 second close)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies a named African PF/SWF, a named cohort, or the allocator itself is an African SWF/PF vehicle.",
     "Source URLs": null
   },
@@ -15758,7 +15265,6 @@ const DATASET = {
     "Vehicle / entity": "Aleyo Capital Fund I",
     "Column H / named African PF/SWF evidence": "BPOPF (anchor, BWP 500m / USD ~43m)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies a named African PF/SWF, a named cohort, or the allocator itself is an African SWF/PF vehicle.",
     "Source URLs": null
   },
@@ -15768,7 +15274,6 @@ const DATASET = {
     "Vehicle / entity": "Africa Lighthouse Capital Fund I",
     "Column H / named African PF/SWF evidence": "BPOPF (anchor, BWP 500m / USD ~43m)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies a named African PF/SWF, a named cohort, or the allocator itself is an African SWF/PF vehicle.",
     "Source URLs": null
   },
@@ -15778,7 +15283,6 @@ const DATASET = {
     "Vehicle / entity": "Africa50 (general)",
     "Column H / named African PF/SWF evidence": "PIC SA (USD 40m equity, April 2025); 31+ African government shareholders",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies a named African PF/SWF, a named cohort, or the allocator itself is an African SWF/PF vehicle.",
     "Source URLs": null
   },
@@ -15788,7 +15292,6 @@ const DATASET = {
     "Vehicle / entity": "Africa50 Infrastructure Acceleration Fund (IAF)",
     "Column H / named African PF/SWF evidence": "NSIA Nigeria, CDC Sénégal, CDC Benin, CNSS Togo, CDG Invest Morocco",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies a named African PF/SWF, a named cohort, or the allocator itself is an African SWF/PF vehicle.",
     "Source URLs": null
   },
@@ -15798,7 +15301,6 @@ const DATASET = {
     "Vehicle / entity": "Africa Finance Corporation (AFC) — equity shareholders",
     "Column H / named African PF/SWF evidence": "PIC SA (USD 100m, 2022), Seychelles Pension Fund, Mauritius NPF + NSF, GIIF Ghana, CNPS Cameroon, CDC Gabon, Côte d'Ivoire, Sierra Leone, Egypt (2024), Rawbank DRC",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies a named African PF/SWF, a named cohort, or the allocator itself is an African SWF/PF vehicle.",
     "Source URLs": null
   },
@@ -15808,7 +15310,6 @@ const DATASET = {
     "Vehicle / entity": "Pembani Remgro Infrastructure Fund",
     "Column H / named African PF/SWF evidence": "PIC South Africa (anchor, ~USD 250m)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies a named African PF/SWF, a named cohort, or the allocator itself is an African SWF/PF vehicle.",
     "Source URLs": null
   },
@@ -15818,7 +15319,6 @@ const DATASET = {
     "Vehicle / entity": "Convergence Partners Communications Infrastructure Fund",
     "Column H / named African PF/SWF evidence": "PIC South Africa (historical)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies a named African PF/SWF, a named cohort, or the allocator itself is an African SWF/PF vehicle.",
     "Source URLs": null
   },
@@ -15828,7 +15328,6 @@ const DATASET = {
     "Vehicle / entity": "Wessal Capital (SWF joint investment vehicle)",
     "Column H / named African PF/SWF evidence": "Ithmar Capital (Morocco SWF)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Retain as a direct SWF joint investment vehicle/platform rather than a conventional GP-managed fund. Ithmar names Wessal as an investment vehicle and identifies Wessal Bouregreg and Wessal Casa-Port as launched projects.",
     "Source URLs": "https://www.ithmar.gov.ma/en/our-portfolio/"
   },
@@ -15838,7 +15337,6 @@ const DATASET = {
     "Vehicle / entity": "Mohammed VI Fund for Investment",
     "Column H / named African PF/SWF evidence": "Mohammed VI Fund itself (the allocator)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies a named African PF/SWF, a named cohort, or the allocator itself is an African SWF/PF vehicle.",
     "Source URLs": null
   },
@@ -15848,7 +15346,6 @@ const DATASET = {
     "Vehicle / entity": "Nigeria Infrastructure Fund (NIF, NSIA sub-fund)",
     "Column H / named African PF/SWF evidence": "NSIA (the SWF itself)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies a named African PF/SWF, a named cohort, or the allocator itself is an African SWF/PF vehicle.",
     "Source URLs": null
   },
@@ -15858,7 +15355,6 @@ const DATASET = {
     "Vehicle / entity": "TSFE-ADQ Egyptian Health Platform",
     "Column H / named African PF/SWF evidence": "TSFE (the SWF itself)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies a named African PF/SWF, a named cohort, or the allocator itself is an African SWF/PF vehicle.",
     "Source URLs": null
   },
@@ -15868,7 +15364,6 @@ const DATASET = {
     "Vehicle / entity": "KEPFIC pooled mandates (Kenya)",
     "Column H / named African PF/SWF evidence": "24 Kenyan retirement benefit funds (named on KEPFIC site); collective ~1/3 of total Kenyan pension AUM",
     "Decision": "Move to Pipeline & Mandates",
-    "Audit confidence": "Moved - aggregate pooled mandate",
     "Rationale": "Aggregate pooled mandate / consortium archetype, not a conventional fund vehicle LP row. Kept out of Fund Vehicles and Commitments Database to avoid treating a mandate platform as a fund commitment.",
     "Source URLs": "https://www.ifc.org/en/stories/2023/pooling-pensions-in-kenya ; https://www.midaadvisors.com/advisory-firm-financing-the-development-of-critical-infrastructure-in-kenya-with-local-institutional-capital"
   },
@@ -15878,7 +15373,6 @@ const DATASET = {
     "Vehicle / entity": "Sahel Capital Fund for Agricultural Finance in Nigeria (FAFIN)",
     "Column H / named African PF/SWF evidence": "NSIA Nigeria",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies a named African PF/SWF, a named cohort, or the allocator itself is an African SWF/PF vehicle.",
     "Source URLs": null
   },
@@ -15888,7 +15382,6 @@ const DATASET = {
     "Vehicle / entity": "Sahel Agribusiness Private Debt Fund",
     "Column H / named African PF/SWF evidence": "Targets Nigerian PFAs + insurers as core LPs; not individually disclosed",
     "Decision": "Exclude",
-    "Audit confidence": "Excluded - insufficient actual African PF/SWF evidence",
     "Rationale": "Launch evidence says subscription is open to/targeting qualified institutional investors including pension funds; no actual PFA allocation disclosed.",
     "Source URLs": "https://www.ecofinagency.com/news-finances/2502-53253-nigerian-investment-firm-sahel-capital-launches-55-million-fund-to-narrow-farm-finance-gap"
   },
@@ -15898,7 +15391,6 @@ const DATASET = {
     "Vehicle / entity": "Adenia Africa Entrepreneurial Fund (AEF)",
     "Column H / named African PF/SWF evidence": "Not individually named; possibly some Kenyan/Ghanaian PF cohort",
     "Decision": "Exclude",
-    "Audit confidence": "Excluded - insufficient actual African PF/SWF evidence",
     "Rationale": "No public African PF/SWF LP identified for AEF; available DFI disclosures name Proparco/BIO/AfDB-style support rather than African pension/SWF LPs.",
     "Source URLs": null
   },
@@ -15908,7 +15400,6 @@ const DATASET = {
     "Vehicle / entity": "Rwanda SME Growth Fund",
     "Column H / named African PF/SWF evidence": "RSSB (Rwanda Social Security Board) — USD 30m anchor + USD 3m TA seed",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies a named African PF/SWF, a named cohort, or the allocator itself is an African SWF/PF vehicle.",
     "Source URLs": null
   },
@@ -15918,7 +15409,6 @@ const DATASET = {
     "Vehicle / entity": "AOFSA pooled infrastructure mandates (South Africa)",
     "Column H / named African PF/SWF evidence": "GEPF; EPPF; Telkom Retirement Fund; Transnet Retirement Fund; National Fund for Municipal Workers; KZN Joint Municipal Pension Fund (NJMPF); KZN Municipal Pension Fund; Motor Industry Retirement Fund (named); 4-7 additional founding members not individually named",
     "Decision": "Move to Pipeline & Mandates",
-    "Audit confidence": "Moved - aggregate pooled mandate",
     "Rationale": "Aggregate pooled mandate / consortium archetype, not a conventional fund vehicle LP row. Kept out of Fund Vehicles and Commitments Database to avoid treating a mandate platform as a fund commitment.",
     "Source URLs": "https://www.engineeringnews.co.za/article/aofsa-exceeds-infrastructure-investment-target-as-it-marks-first-anniversary-2022-11-21 ; https://www.midaadvisors.com/advisory-firm-what-we-do/institutional-investors-capacity-development"
   },
@@ -15928,7 +15418,6 @@ const DATASET = {
     "Vehicle / entity": "Mirepa Capital SME Fund I",
     "Column H / named African PF/SWF evidence": "Petra Trust; Axis Pensions; multiple schemes via CAL Asset Management Company (CAMCOL); Venture Capital Trust Fund (VCTF)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies a named African PF/SWF, a named cohort, or the allocator itself is an African SWF/PF vehicle.",
     "Source URLs": null
   },
@@ -15938,7 +15427,6 @@ const DATASET = {
     "Vehicle / entity": "Injaro Ghana Venture Capital Fund (IGVCF)",
     "Column H / named African PF/SWF evidence": "Specific names not individually disclosed",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies a named African PF/SWF, a named cohort, or the allocator itself is an African SWF/PF vehicle.",
     "Source URLs": null
   },
@@ -15948,7 +15436,6 @@ const DATASET = {
     "Vehicle / entity": "NSSF Uganda Fund of Funds (planned)",
     "Column H / named African PF/SWF evidence": "NSSF Uganda anchor (≥USD 15m + target other regional institutional investors)",
     "Decision": "Exclude",
-    "Audit confidence": "Excluded - insufficient actual African PF/SWF evidence",
     "Rationale": "Planned/prospective fund of funds, not a closed commitment as of audit date.",
     "Source URLs": null
   },
@@ -15958,7 +15445,6 @@ const DATASET = {
     "Vehicle / entity": "SA infrastructure mandates via AOFSA",
     "Column H / named African PF/SWF evidence": "KZN Municipal Pension Fund",
     "Decision": "Exclude",
-    "Audit confidence": "Excluded - mandate/member/planned evidence only",
     "Rationale": "Removed from commitments because the row evidenced membership, eligibility, MoU, expected follow-on, or planned allocation rather than an actual allocator-to-vehicle commitment.",
     "Source URLs": null
   },
@@ -15968,7 +15454,6 @@ const DATASET = {
     "Vehicle / entity": "KEPFIC infrastructure + alts mandates",
     "Column H / named African PF/SWF evidence": "KenGen Staff Retirement Benefits Scheme",
     "Decision": "Exclude",
-    "Audit confidence": "Excluded - mandate/member/planned evidence only",
     "Rationale": "Removed from commitments because the row evidenced membership, eligibility, MoU, expected follow-on, or planned allocation rather than an actual allocator-to-vehicle commitment.",
     "Source URLs": null
   },
@@ -15978,7 +15463,6 @@ const DATASET = {
     "Vehicle / entity": "KEPFIC infrastructure + alts mandates",
     "Column H / named African PF/SWF evidence": "Kenya Pipeline Company Staff Retirement Benefits Scheme",
     "Decision": "Exclude",
-    "Audit confidence": "Excluded - mandate/member/planned evidence only",
     "Rationale": "Removed from commitments because the row evidenced membership, eligibility, MoU, expected follow-on, or planned allocation rather than an actual allocator-to-vehicle commitment.",
     "Source URLs": null
   },
@@ -15988,7 +15472,6 @@ const DATASET = {
     "Vehicle / entity": "KEPFIC infrastructure + alts mandates",
     "Column H / named African PF/SWF evidence": "Kenya Revenue Authority (KRA) Staff Pension Scheme",
     "Decision": "Exclude",
-    "Audit confidence": "Excluded - mandate/member/planned evidence only",
     "Rationale": "Removed from commitments because the row evidenced membership, eligibility, MoU, expected follow-on, or planned allocation rather than an actual allocator-to-vehicle commitment.",
     "Source URLs": null
   },
@@ -15998,7 +15481,6 @@ const DATASET = {
     "Vehicle / entity": "SA infrastructure mandates via AOFSA",
     "Column H / named African PF/SWF evidence": "KwaZulu-Natal Joint Municipal Pension Fund (NJMPF)",
     "Decision": "Exclude",
-    "Audit confidence": "Excluded - mandate/member/planned evidence only",
     "Rationale": "Removed from commitments because the row evidenced membership, eligibility, MoU, expected follow-on, or planned allocation rather than an actual allocator-to-vehicle commitment.",
     "Source URLs": null
   },
@@ -16008,7 +15490,6 @@ const DATASET = {
     "Vehicle / entity": "SA infrastructure mandates via AOFSA",
     "Column H / named African PF/SWF evidence": "Motor Industry Retirement Fund (MIRF)",
     "Decision": "Exclude",
-    "Audit confidence": "Excluded - mandate/member/planned evidence only",
     "Rationale": "Removed from commitments because the row evidenced membership, eligibility, MoU, expected follow-on, or planned allocation rather than an actual allocator-to-vehicle commitment.",
     "Source URLs": null
   },
@@ -16018,7 +15499,6 @@ const DATASET = {
     "Vehicle / entity": "ARM-Harith Climate and Transition Infrastructure Fund (ACT Fund)",
     "Column H / named African PF/SWF evidence": "Multiple Nigerian PFAs (expected)",
     "Decision": "Exclude",
-    "Audit confidence": "Excluded - mandate/member/planned evidence only",
     "Rationale": "Removed from commitments because the row evidenced membership, eligibility, MoU, expected follow-on, or planned allocation rather than an actual allocator-to-vehicle commitment.",
     "Source URLs": null
   },
@@ -16028,7 +15508,6 @@ const DATASET = {
     "Vehicle / entity": "Sahel Agribusiness Private Debt Fund",
     "Column H / named African PF/SWF evidence": "Multiple Nigerian institutional investors (incl. PFAs)",
     "Decision": "Exclude",
-    "Audit confidence": "Excluded - mandate/member/planned evidence only",
     "Rationale": "Removed from commitments because the row evidenced membership, eligibility, MoU, expected follow-on, or planned allocation rather than an actual allocator-to-vehicle commitment.",
     "Source URLs": null
   },
@@ -16038,7 +15517,6 @@ const DATASET = {
     "Vehicle / entity": "NSSF Uganda Fund of Funds (planned)",
     "Column H / named African PF/SWF evidence": "NSSF Uganda",
     "Decision": "Exclude",
-    "Audit confidence": "Excluded - mandate/member/planned evidence only",
     "Rationale": "Removed from commitments because the row evidenced membership, eligibility, MoU, expected follow-on, or planned allocation rather than an actual allocator-to-vehicle commitment.",
     "Source URLs": null
   },
@@ -16048,7 +15526,6 @@ const DATASET = {
     "Vehicle / entity": "SA infrastructure mandates via AOFSA",
     "Column H / named African PF/SWF evidence": "National Fund for Municipal Workers (NFMW)",
     "Decision": "Exclude",
-    "Audit confidence": "Excluded - mandate/member/planned evidence only",
     "Rationale": "Removed from commitments because the row evidenced membership, eligibility, MoU, expected follow-on, or planned allocation rather than an actual allocator-to-vehicle commitment.",
     "Source URLs": null
   },
@@ -16058,7 +15535,6 @@ const DATASET = {
     "Vehicle / entity": "KEPFIC infrastructure + alts mandates",
     "Column H / named African PF/SWF evidence": "Safaricom Staff Pension Scheme",
     "Decision": "Exclude",
-    "Audit confidence": "Excluded - mandate/member/planned evidence only",
     "Rationale": "Removed from commitments because the row evidenced membership, eligibility, MoU, expected follow-on, or planned allocation rather than an actual allocator-to-vehicle commitment.",
     "Source URLs": null
   },
@@ -16068,7 +15544,6 @@ const DATASET = {
     "Vehicle / entity": "Climate / infra mandate",
     "Column H / named African PF/SWF evidence": "The Sovereign Fund of Egypt (TSFE)",
     "Decision": "Exclude",
-    "Audit confidence": "Excluded - mandate/member/planned evidence only",
     "Rationale": "Removed from commitments because the row evidenced membership, eligibility, MoU, expected follow-on, or planned allocation rather than an actual allocator-to-vehicle commitment.",
     "Source URLs": null
   },
@@ -16078,7 +15553,6 @@ const DATASET = {
     "Vehicle / entity": "Africa Food Security Fund (AFSF)",
     "Column H / named African PF/SWF evidence": "PIC on behalf of GEPF (South Africa)",
     "Decision": "Include",
-    "Audit confidence": "Include - confirmed African PF/SWF LP",
     "Rationale": "DGGF names PIC on behalf of GEPF as a first-round investor in AFSF alongside DFIs and DGGF; this is confirmed African pension fund involvement in a fund vehicle.",
     "Source URLs": "https://english.dggf.nl/latest/news/2019/01/24/zebu-s-africa-food-security-fund-a-dggf-investee-reaches-total-fund-size-of-usd-84-million"
   },
@@ -16088,7 +15562,6 @@ const DATASET = {
     "Vehicle / entity": "Alitheia IDF Fund",
     "Column H / named African PF/SWF evidence": "NSIA Nigeria",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies NSIA, an African SWF, as a named LP/sponsor in the vehicle.",
     "Source URLs": "https://nsia.com.ng/the-nsia-model-catalyzing-development-through-sustainable-investments/"
   },
@@ -16098,7 +15571,6 @@ const DATASET = {
     "Vehicle / entity": "Ingressive Capital Fund / funds",
     "Column H / named African PF/SWF evidence": "NSIA Nigeria",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies NSIA, an African SWF, as a named LP/sponsor in the vehicle.",
     "Source URLs": "https://nsia.com.ng/the-nsia-model-catalyzing-development-through-sustainable-investments/"
   },
@@ -16108,7 +15580,6 @@ const DATASET = {
     "Vehicle / entity": "Verod Growth Fund II",
     "Column H / named African PF/SWF evidence": "NSIA Nigeria",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies NSIA, an African SWF, as a named LP/sponsor in the vehicle.",
     "Source URLs": "https://nsia.com.ng/the-nsia-model-catalyzing-development-through-sustainable-investments/"
   },
@@ -16118,7 +15589,6 @@ const DATASET = {
     "Vehicle / entity": "Verod Growth Fund III",
     "Column H / named African PF/SWF evidence": "NSIA Nigeria",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies NSIA, an African SWF, as a named LP/sponsor in the vehicle.",
     "Source URLs": "https://nsia.com.ng/the-nsia-model-catalyzing-development-through-sustainable-investments/"
   },
@@ -16128,7 +15598,6 @@ const DATASET = {
     "Vehicle / entity": "MedServe oncology and diagnostics expansion",
     "Column H / named African PF/SWF evidence": "NSIA Nigeria",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies NSIA, an African SWF, as a named LP/sponsor in the vehicle.",
     "Source URLs": "https://www.ifc.org/en/pressroom/2026/ifc-and-nsia-to-scale-oncology-and-diagnostic-services-for-underserved-communities"
   },
@@ -16138,7 +15607,6 @@ const DATASET = {
     "Vehicle / entity": "InfraCredit",
     "Column H / named African PF/SWF evidence": "NSIA Nigeria",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies NSIA, an African SWF, as sponsor/anchor investor; InfraCredit also has named Nigerian pension shareholders.",
     "Source URLs": "https://nsia.com.ng/portfolio/infracredit/"
   },
@@ -16148,7 +15616,6 @@ const DATASET = {
     "Vehicle / entity": "Construction Finance Warehouse Facility (CFWF)",
     "Column H / named African PF/SWF evidence": "NSIA Nigeria",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Column H identifies NSIA, an African SWF, as sponsor/anchor investor; InfraCredit also has named Nigerian pension shareholders.",
     "Source URLs": "https://infracredit.ng/nsia-invests-ngn10-billion-into-an-innovative-construction-finance-warehouse-facility-in-collaboration-with-infracredit-to-support-bankable-greenfield-infrastructure-project-finance-in-nigeria/"
   },
@@ -16158,7 +15625,6 @@ const DATASET = {
     "Vehicle / entity": "Oasis Africa VC Fund (OAF)",
     "Column H / named African PF/SWF evidence": "Venture Capital Trust Fund (VCTF)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "VCTF is a Ghanaian government-backed venture capital fund of funds; VCTF 2015 annual report confirms USD 2m commitment and DGGF research confirms the fund was locally domiciled to access VCTF co-investment.",
     "Source URLs": "https://vctf.com.gh/wp-content/uploads/2022/09/Venture-Capital-Annual-report-2015.pdf; https://english.dggf.nl/site/binaries/site-content/collections/documents/2025/11/17/getting-sme-risk-capital-funds-to-first-close/dggf-knowledge-product-getting-sme-risk-capital-funds-to-first-close.pdf"
   },
@@ -16168,7 +15634,6 @@ const DATASET = {
     "Vehicle / entity": "Enko Impact Credit Fund",
     "Column H / named African PF/SWF evidence": "PIC (mgr for GEPF) (USD 30m)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Named African public pension asset manager commitment to a specific private credit fund, with amount disclosed.",
     "Source URLs": "https://www.bii.co.uk/en/news-insight/news/bii-and-pic-announce-first-investment-under-new-partnership-to-drive-growth-for-african-businesses/; https://www.ecofinagency.com/news-finances/2411-50773-enko-capital-raises-130mln-for-its-private-credit-fund"
   },
@@ -16178,7 +15643,6 @@ const DATASET = {
     "Vehicle / entity": "Hlayisani Venture Fund II",
     "Column H / named African PF/SWF evidence": "PIC (mgr for GEPF)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Fund manager names PIC as anchor investor in ZAR 500m first close.",
     "Source URLs": "https://hlayisani.com/news/"
   },
@@ -16188,7 +15652,6 @@ const DATASET = {
     "Vehicle / entity": "African Women Impact Fund (AWIF)",
     "Column H / named African PF/SWF evidence": "Motor Industry Retirement Fund (MIRF); Copartes Pension Fund",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "UNECA names African pension funds and amount brought under AWIF initiative; fund-of-funds/gender-lens alternatives vehicle.",
     "Source URLs": "https://www.uneca.org/stories/african-women-impact-fund-launches-with-usd%2460-million-commitment-to-drive-an-inclusive; https://www.midaadvisors.com/advisory-firm-the-african-women-impact-fund"
   },
@@ -16198,7 +15661,6 @@ const DATASET = {
     "Vehicle / entity": "Kholo Capital Mezzanine Debt Fund I",
     "Column H / named African PF/SWF evidence": "Mineworkers Provident Fund; National Fund for Municipal Workers (NFMW)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "First-close coverage names two South African pension funds as institutional investors in a specific mezzanine/private debt fund.",
     "Source URLs": "https://www.africaprivateequitynews.com/p/kholo-capital-mezzanine-debt-fund-i-achieves-first-close; https://ffnews.com/newsarticle/debt-fund-kholo-capital-mezzanine-debt-fund-i-achieve-first-close-at-r870m/"
   },
@@ -16208,7 +15670,6 @@ const DATASET = {
     "Vehicle / entity": "Africa50 Infrastructure Acceleration Fund (IAF)",
     "Column H / named African PF/SWF evidence": "Public Service Superannuation Scheme/Fund Kenya",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Africa50 official release names Public Service Superannuation Fund (Kenya) as a recent IAF commitment; reconciled to existing PSSS institution name.",
     "Source URLs": "https://www.africa50.com/media/news/article/africa50-infrastructure-acceleration-fund-marks-inaugural-investment-in-port-operator-mass-cereales-al-maghreb/"
   },
@@ -16218,7 +15679,6 @@ const DATASET = {
     "Vehicle / entity": "Africa50 Infrastructure Acceleration Fund (IAF)",
     "Column H / named African PF/SWF evidence": "CNPS Cameroon",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Africa50 official release names CNPS Cameroon as a recent IAF commitment; distinct from existing AFC equity holding.",
     "Source URLs": "https://www.africa50.com/media/news/article/africa50-infrastructure-acceleration-fund-marks-inaugural-investment-in-port-operator-mass-cereales-al-maghreb/"
   },
@@ -16228,7 +15688,6 @@ const DATASET = {
     "Vehicle / entity": "Africa Credit Opportunities Fund III (ACO Fund 3)",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF official annual report names approved allocation to Ninety One Credit Fund / Africa Credit Opportunities Fund III; GP/DFI sources confirm fund first close and co-investor base.",
     "Source URLs": "https://gepf.co.za/wp-content/uploads/2025/11/GEPF_AR_2025_digital.pdf; https://ninetyone.com/en/newsroom/ninety-one-announces-usd260-million-first-close-of-aco-fund-3; https://www.findevcanada.ca/en/news/findev-canada-commits-usd-20-million-ninety-ones-africa-credit-opportunities-fund-iii-support"
   },
@@ -16238,7 +15697,6 @@ const DATASET = {
     "Vehicle / entity": "Pan African Infrastructure Development Fund II (PAIDF II)",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC) (USD 350m)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF annual report discloses a specific committed amount to PAIDF II.",
     "Source URLs": "https://gepf.co.za/wp-content/uploads/2025/11/GEPF_AR_2025_digital.pdf"
   },
@@ -16248,7 +15706,6 @@ const DATASET = {
     "Vehicle / entity": "Pan African Infrastructure Development Fund I (PAIDF I)",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC) (USD 250m)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF annual report discloses a specific committed amount to PAIDF I.",
     "Source URLs": "https://gepf.co.za/wp-content/uploads/2025/11/GEPF_AR_2025_digital.pdf"
   },
@@ -16258,7 +15715,6 @@ const DATASET = {
     "Vehicle / entity": "African Infrastructure Investment Fund 4 (AIIF4)",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC) (USD 60m)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF annual report discloses a specific committed amount to AIIF4.",
     "Source URLs": "https://gepf.co.za/wp-content/uploads/2025/11/GEPF_AR_2025_digital.pdf"
   },
@@ -16268,7 +15724,6 @@ const DATASET = {
     "Vehicle / entity": "African Development Partners III (ADP III)",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC) (USD 40m)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF annual report adds a named GEPF/PIC commitment to an already included ADP III fund row.",
     "Source URLs": "https://gepf.co.za/wp-content/uploads/2025/11/GEPF_AR_2025_digital.pdf"
   },
@@ -16278,7 +15733,6 @@ const DATASET = {
     "Vehicle / entity": "African Development Partners II (ADP II)",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC) (USD 30m)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF annual report discloses a specific committed amount to ADP II.",
     "Source URLs": "https://gepf.co.za/wp-content/uploads/2025/11/GEPF_AR_2025_digital.pdf"
   },
@@ -16288,7 +15742,6 @@ const DATASET = {
     "Vehicle / entity": "South Suez Africa Fund II",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC) (USD 25m)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF annual report discloses a specific committed amount to South Suez Africa Fund II.",
     "Source URLs": "https://gepf.co.za/wp-content/uploads/2025/11/GEPF_AR_2025_digital.pdf"
   },
@@ -16298,7 +15751,6 @@ const DATASET = {
     "Vehicle / entity": "Capital Alliance Private Equity IV (CAPE IV)",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC) (USD 20m)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF annual report adds a named GEPF/PIC commitment to an already included CAPE IV fund row.",
     "Source URLs": "https://gepf.co.za/wp-content/uploads/2025/11/GEPF_AR_2025_digital.pdf"
   },
@@ -16308,7 +15760,6 @@ const DATASET = {
     "Vehicle / entity": "Verod Capital Growth Fund II",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC) (USD 10m)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF annual report discloses a specific committed amount to Verod Capital Growth Fund II.",
     "Source URLs": "https://gepf.co.za/wp-content/uploads/2025/11/GEPF_AR_2025_digital.pdf"
   },
@@ -16318,7 +15769,6 @@ const DATASET = {
     "Vehicle / entity": "Kuramo Africa Opportunity Fund IV",
     "Column H / named African PF/SWF evidence": "Five Nigerian PFAs (individual PFAs not publicly named)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "AVCA/Kuramo first-close announcement confirms five Nigerian PFAs committed to a specific fund.",
     "Source URLs": "https://www.avca.africa/news-insights/member-news/kuramo-capital-announces-successful-first-close-of-ngn48bn-kuramo-africa-opportunity-fund-iv-lp/"
   },
@@ -16328,7 +15778,6 @@ const DATASET = {
     "Vehicle / entity": "Oryx/Core Plus Commercial Property unlisted vehicle",
     "Column H / named African PF/SWF evidence": "Government Institutions Pension Fund (GIPF) (N$800m)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "News report confirms GIPF commitment to a specific unlisted commercial property vehicle.",
     "Source URLs": "https://www.namibian.com.na/gipf-pumps-n800m-into-oryx-property/"
   },
@@ -16338,7 +15787,6 @@ const DATASET = {
     "Vehicle / entity": "Tunga Real Estate Fund",
     "Column H / named African PF/SWF evidence": "Government Institutions Pension Fund (GIPF) (99% anchor)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "News report confirms GIPF as 99% anchor investor in a specific real estate fund.",
     "Source URLs": "https://www.namibian.com.na/property-fund-distributes-n22m-to-gipf/"
   },
@@ -16348,7 +15796,6 @@ const DATASET = {
     "Vehicle / entity": "FCMB-TLG Private Debt Fund",
     "Column H / named African PF/SWF evidence": "Multiple Nigerian PFAs; Series II included 12 PFAs and PFAs provided 78% of capital; TLG reports backing from 19 Nigerian pension funds",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "Aggregate cohort row is appropriate because public evidence confirms PFA participation and capital share, but does not name individual PFAs.",
     "Source URLs": "https://www.tlgcapital.com/fcmb-tlg-private-credit-fund; https://www.linkedin.com/posts/fcmbassetmanagement_alternativeassets-privatedebtfund-fcmb-activity-7480942133236011008-A0P_; https://proshare.co/articles/fcmb-asset-management-launches-fcmb-tlg-private-debt-fund-series-ii-offer-of-up-to-20bn?category=Public+%26+Private+Offers&classification=Read&menu=Market; https://www.avca.africa/news-insights/member-news/tlg-capitals-debt-fund-closes-series-ii-at-2069bn-oversubscribed/"
   },
@@ -16358,7 +15805,6 @@ const DATASET = {
     "Vehicle / entity": "Impact Innovation Fund",
     "Column H / named African PF/SWF evidence": "Nigeria Sovereign Investment Authority (NSIA) USD 20m contribution within launched USD 50m fund",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "NSIA results release upgrades prior pipeline evidence to launched fund with stated NSIA capital contribution.",
     "Source URLs": "https://nsia.com.ng/nsia-announced-audited-financial-results-for-the-2025-financial-year/; https://nsia.com.ng/nsia-jica-set-to-launch-us50-million-impact-innovation-fund-to-empower-nigerian-startups/"
   },
@@ -16368,7 +15814,6 @@ const DATASET = {
     "Vehicle / entity": "Nampro Fund II",
     "Column H / named African PF/SWF evidence": "Government Institutions Pension Fund (GIPF)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GIPF 2025 Integrated Annual Report discloses this named alternative/unlisted holding in the Namibian alternatives table.",
     "Source URLs": "https://www.gipf.com.na/wp-content/uploads/2026/02/19663_GIPF-Integrated-Report_Interactive.pdf"
   },
@@ -16378,7 +15823,6 @@ const DATASET = {
     "Vehicle / entity": "The Namibia Procurement Fund",
     "Column H / named African PF/SWF evidence": "Government Institutions Pension Fund (GIPF)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GIPF 2025 Integrated Annual Report discloses this named alternative/unlisted holding in the Namibian alternatives table.",
     "Source URLs": "https://www.gipf.com.na/wp-content/uploads/2026/02/19663_GIPF-Integrated-Report_Interactive.pdf"
   },
@@ -16388,7 +15832,6 @@ const DATASET = {
     "Vehicle / entity": "Namibia Infrastructure and Development Investment Fund (Pty) Ltd",
     "Column H / named African PF/SWF evidence": "Government Institutions Pension Fund (GIPF)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GIPF 2025 Integrated Annual Report discloses this named alternative/unlisted holding in the Namibian alternatives table.",
     "Source URLs": "https://www.gipf.com.na/wp-content/uploads/2026/02/19663_GIPF-Integrated-Report_Interactive.pdf"
   },
@@ -16398,7 +15841,6 @@ const DATASET = {
     "Vehicle / entity": "Allegrow Fund (Pty) Ltd",
     "Column H / named African PF/SWF evidence": "Government Institutions Pension Fund (GIPF)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GIPF 2025 Integrated Annual Report discloses this named alternative/unlisted holding in the Namibian alternatives table.",
     "Source URLs": "https://www.gipf.com.na/wp-content/uploads/2026/02/19663_GIPF-Integrated-Report_Interactive.pdf"
   },
@@ -16408,7 +15850,6 @@ const DATASET = {
     "Vehicle / entity": "First Capital Housing Fund",
     "Column H / named African PF/SWF evidence": "Government Institutions Pension Fund (GIPF)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GIPF 2025 Integrated Annual Report discloses this named alternative/unlisted holding in the Namibian alternatives table.",
     "Source URLs": "https://www.gipf.com.na/wp-content/uploads/2026/02/19663_GIPF-Integrated-Report_Interactive.pdf"
   },
@@ -16418,7 +15859,6 @@ const DATASET = {
     "Vehicle / entity": "International Housing Fund II SSA Collector",
     "Column H / named African PF/SWF evidence": "Government Institutions Pension Fund (GIPF)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GIPF 2025 Integrated Annual Report discloses this named alternative/unlisted holding in the Namibian alternatives table.",
     "Source URLs": "https://www.gipf.com.na/wp-content/uploads/2026/02/19663_GIPF-Integrated-Report_Interactive.pdf"
   },
@@ -16428,7 +15868,6 @@ const DATASET = {
     "Vehicle / entity": "The Desert Stone Fund",
     "Column H / named African PF/SWF evidence": "Government Institutions Pension Fund (GIPF)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GIPF 2025 Integrated Annual Report discloses this named alternative/unlisted holding in the Namibian alternatives table.",
     "Source URLs": "https://www.gipf.com.na/wp-content/uploads/2026/02/19663_GIPF-Integrated-Report_Interactive.pdf"
   },
@@ -16438,7 +15877,6 @@ const DATASET = {
     "Vehicle / entity": "Ino Harith Namibia Infrastructure Fund II",
     "Column H / named African PF/SWF evidence": "Government Institutions Pension Fund (GIPF)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GIPF 2025 Integrated Annual Report discloses this named alternative/unlisted holding in the Namibian alternatives table.",
     "Source URLs": "https://www.gipf.com.na/wp-content/uploads/2026/02/19663_GIPF-Integrated-Report_Interactive.pdf"
   },
@@ -16448,7 +15886,6 @@ const DATASET = {
     "Vehicle / entity": "Ino Harith Namibia Infrastructure Fund I",
     "Column H / named African PF/SWF evidence": "Government Institutions Pension Fund (GIPF)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GIPF 2025 Integrated Annual Report discloses this named alternative/unlisted holding in the Namibian alternatives table.",
     "Source URLs": "https://www.gipf.com.na/wp-content/uploads/2026/02/19663_GIPF-Integrated-Report_Interactive.pdf"
   },
@@ -16458,7 +15895,6 @@ const DATASET = {
     "Vehicle / entity": "Konigstein Affordable Housing Fund",
     "Column H / named African PF/SWF evidence": "Government Institutions Pension Fund (GIPF)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GIPF 2025 Integrated Annual Report discloses this named alternative/unlisted holding in the Namibian alternatives table.",
     "Source URLs": "https://www.gipf.com.na/wp-content/uploads/2026/02/19663_GIPF-Integrated-Report_Interactive.pdf"
   },
@@ -16468,7 +15904,6 @@ const DATASET = {
     "Vehicle / entity": "Konigstein Capital Property Investment Fund",
     "Column H / named African PF/SWF evidence": "Government Institutions Pension Fund (GIPF)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GIPF 2025 Integrated Annual Report discloses this named alternative/unlisted holding in the Namibian alternatives table.",
     "Source URLs": "https://www.gipf.com.na/wp-content/uploads/2026/02/19663_GIPF-Integrated-Report_Interactive.pdf"
   },
@@ -16478,7 +15913,6 @@ const DATASET = {
     "Vehicle / entity": "Mergence Namibia",
     "Column H / named African PF/SWF evidence": "Government Institutions Pension Fund (GIPF)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GIPF 2025 Integrated Annual Report discloses this named alternative/unlisted holding in the Namibian alternatives table.",
     "Source URLs": "https://www.gipf.com.na/wp-content/uploads/2026/02/19663_GIPF-Integrated-Report_Interactive.pdf"
   },
@@ -16488,7 +15922,6 @@ const DATASET = {
     "Vehicle / entity": "Namibia Mid Cap Fund",
     "Column H / named African PF/SWF evidence": "Government Institutions Pension Fund (GIPF)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GIPF 2025 Integrated Annual Report discloses this named alternative/unlisted holding in the Namibian alternatives table.",
     "Source URLs": "https://www.gipf.com.na/wp-content/uploads/2026/02/19663_GIPF-Integrated-Report_Interactive.pdf"
   },
@@ -16498,7 +15931,6 @@ const DATASET = {
     "Vehicle / entity": "Old Mutual Infrastructure Equity Investment Fund Trust",
     "Column H / named African PF/SWF evidence": "Government Institutions Pension Fund (GIPF)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GIPF 2025 Integrated Annual Report discloses this named alternative/unlisted holding in the Namibian alternatives table.",
     "Source URLs": "https://www.gipf.com.na/wp-content/uploads/2026/02/19663_GIPF-Integrated-Report_Interactive.pdf"
   },
@@ -16508,7 +15940,6 @@ const DATASET = {
     "Vehicle / entity": "Old Mutual Expanded Infrastructure Fund",
     "Column H / named African PF/SWF evidence": "Government Institutions Pension Fund (GIPF)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GIPF 2025 Integrated Annual Report discloses this named alternative/unlisted holding in the Namibian alternatives table.",
     "Source URLs": "https://www.gipf.com.na/wp-content/uploads/2026/02/19663_GIPF-Integrated-Report_Interactive.pdf"
   },
@@ -16518,7 +15949,6 @@ const DATASET = {
     "Vehicle / entity": "Preferred Investment Property Fund Trust",
     "Column H / named African PF/SWF evidence": "Government Institutions Pension Fund (GIPF)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GIPF 2025 Integrated Annual Report discloses this named alternative/unlisted holding in the Namibian alternatives table.",
     "Source URLs": "https://www.gipf.com.na/wp-content/uploads/2026/02/19663_GIPF-Integrated-Report_Interactive.pdf"
   },
@@ -16528,7 +15958,6 @@ const DATASET = {
     "Vehicle / entity": "The Frontier Property Trust",
     "Column H / named African PF/SWF evidence": "Government Institutions Pension Fund (GIPF)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GIPF 2025 Integrated Annual Report discloses this named alternative/unlisted holding in the Namibian alternatives table.",
     "Source URLs": "https://www.gipf.com.na/wp-content/uploads/2026/02/19663_GIPF-Integrated-Report_Interactive.pdf"
   },
@@ -16538,7 +15967,6 @@ const DATASET = {
     "Vehicle / entity": "Spitz Capital (Pty) Ltd",
     "Column H / named African PF/SWF evidence": "Government Institutions Pension Fund (GIPF)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GIPF 2025 Integrated Annual Report discloses this named alternative/unlisted holding in the Namibian alternatives table.",
     "Source URLs": "https://www.gipf.com.na/wp-content/uploads/2026/02/19663_GIPF-Integrated-Report_Interactive.pdf"
   },
@@ -16548,7 +15976,6 @@ const DATASET = {
     "Vehicle / entity": "Tulive Private Equity",
     "Column H / named African PF/SWF evidence": "Government Institutions Pension Fund (GIPF)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GIPF 2025 Integrated Annual Report discloses this named alternative/unlisted holding in the Namibian alternatives table.",
     "Source URLs": "https://www.gipf.com.na/wp-content/uploads/2026/02/19663_GIPF-Integrated-Report_Interactive.pdf"
   },
@@ -16558,7 +15985,6 @@ const DATASET = {
     "Vehicle / entity": "The VPB Namibia Growth Fund",
     "Column H / named African PF/SWF evidence": "Government Institutions Pension Fund (GIPF)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GIPF 2025 Integrated Annual Report discloses this named alternative/unlisted holding in the Namibian alternatives table.",
     "Source URLs": "https://www.gipf.com.na/wp-content/uploads/2026/02/19663_GIPF-Integrated-Report_Interactive.pdf"
   },
@@ -16568,7 +15994,6 @@ const DATASET = {
     "Vehicle / entity": "Old Mutual Private Equity Fund IV",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16578,7 +16003,6 @@ const DATASET = {
     "Vehicle / entity": "AP Ventures Fund II LP",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16588,7 +16012,6 @@ const DATASET = {
     "Vehicle / entity": "AP Ventures Fund I LP",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16598,7 +16021,6 @@ const DATASET = {
     "Vehicle / entity": "Arch Property Fund (Pty) Ltd",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16608,7 +16030,6 @@ const DATASET = {
     "Vehicle / entity": "Africa50 Project Finance",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16618,7 +16039,6 @@ const DATASET = {
     "Vehicle / entity": "Sanlam Private Equity Mid-Market Fund",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16628,7 +16048,6 @@ const DATASET = {
     "Vehicle / entity": "Housing Impact Fund of South Africa",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16638,7 +16057,6 @@ const DATASET = {
     "Vehicle / entity": "Virunga Africa Fund I",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding; dashboard vehicle name normalized from Fund 1 to Fund I.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16648,7 +16066,6 @@ const DATASET = {
     "Vehicle / entity": "Trinitas Private Equity Continuity Fund",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16658,7 +16075,6 @@ const DATASET = {
     "Vehicle / entity": "Schools and Education Investment Impact Fund of SA",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16668,7 +16084,6 @@ const DATASET = {
     "Vehicle / entity": "Convergence Partners Digital Infrastructure Fund",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16678,7 +16093,6 @@ const DATASET = {
     "Vehicle / entity": "Mahlako Energy Fund I",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16688,7 +16102,6 @@ const DATASET = {
     "Vehicle / entity": "Kleoss Fund (A & B)",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16698,7 +16111,6 @@ const DATASET = {
     "Vehicle / entity": "Kuramo Africa Opportunity II (Mauritius) LLC",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16708,7 +16120,6 @@ const DATASET = {
     "Vehicle / entity": "Reimagine Social Impact Retail Fund",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16718,7 +16129,6 @@ const DATASET = {
     "Vehicle / entity": "Ethos Private Equity Fund VI",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16728,7 +16138,6 @@ const DATASET = {
     "Vehicle / entity": "African Infrastructure Investment Fund",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16738,7 +16147,6 @@ const DATASET = {
     "Vehicle / entity": "Sanari 3S Growth Fund",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16748,7 +16156,6 @@ const DATASET = {
     "Vehicle / entity": "Pan African Private Equity Fund III",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16758,7 +16165,6 @@ const DATASET = {
     "Vehicle / entity": "SA SME Fund",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16768,7 +16174,6 @@ const DATASET = {
     "Vehicle / entity": "Alterra Africa Accelerator Fund",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16778,7 +16183,6 @@ const DATASET = {
     "Vehicle / entity": "Fireball Fund 1",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16788,7 +16192,6 @@ const DATASET = {
     "Vehicle / entity": "Africa50 Project Development Fund",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16798,7 +16201,6 @@ const DATASET = {
     "Vehicle / entity": "Neoma African Fund III",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16808,7 +16210,6 @@ const DATASET = {
     "Vehicle / entity": "West Africa Emerging Markets Growth Fund",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16818,7 +16219,6 @@ const DATASET = {
     "Vehicle / entity": "Medu Capital Fund III",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16828,7 +16228,6 @@ const DATASET = {
     "Vehicle / entity": "Vantage Mezzanine Fund II",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16838,7 +16237,6 @@ const DATASET = {
     "Vehicle / entity": "South African Workforce Housing Fund I",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16848,7 +16246,6 @@ const DATASET = {
     "Vehicle / entity": "Temo Mezzanine Finance and Principal Investment Fund I",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16858,7 +16255,6 @@ const DATASET = {
     "Vehicle / entity": "IDF Capital",
     "Column H / named African PF/SWF evidence": "GEPF (via PIC)",
     "Decision": "Include",
-    "Audit confidence": "Include",
     "Rationale": "GEPF 2025 AFS annexures disclose this named unlisted equity/private-market holding.",
     "Source URLs": "https://www.gepf.co.za/wp-content/uploads/2025/11/ANNEXURES-TO-THE-GEPF-ANNUAL-FINANCIAL-STATEMENTS-31-March-2025.pdf"
   },
@@ -16868,7 +16264,6 @@ const DATASET = {
     "Vehicle / entity": "Infinite Partners Core Equity Fund II",
     "Column H / named African PF/SWF evidence": "Consolidated Retirement Fund for Local Government (CRF)",
     "Decision": "Include",
-    "Audit confidence": "High",
     "Rationale": "GP reports ZAR 2.8bn final close in October 2026 and domestic pension, insurance, bank and asset manager LPs.",
     "Source URLs": "https://crfund.co.za/wp-content/uploads/2026/01/Annual-financial-statements-30-June-2025-26-01-2026.pdf#page=83"
   },
@@ -16878,7 +16273,6 @@ const DATASET = {
     "Vehicle / entity": "Infinite Partners Co-Investment Partnership",
     "Column H / named African PF/SWF evidence": "Consolidated Retirement Fund for Local Government (CRF)",
     "Decision": "Include",
-    "Audit confidence": "High",
     "Rationale": "Underlying asset unspecified.",
     "Source URLs": "https://crfund.co.za/wp-content/uploads/2026/01/Annual-financial-statements-30-June-2025-26-01-2026.pdf#page=83"
   },
@@ -16888,7 +16282,6 @@ const DATASET = {
     "Vehicle / entity": "Infinite Partners Co-Investment Partnership (e4)",
     "Column H / named African PF/SWF evidence": "Consolidated Retirement Fund for Local Government (CRF)",
     "Decision": "Include",
-    "Audit confidence": "High",
     "Rationale": "Separate e4 co-investment partnership in audited schedule.",
     "Source URLs": "https://crfund.co.za/wp-content/uploads/2026/01/Annual-financial-statements-30-June-2025-26-01-2026.pdf#page=83"
   },
@@ -16898,7 +16291,6 @@ const DATASET = {
     "Vehicle / entity": "Infra Impact Mid-Market Infrastructure Fund I",
     "Column H / named African PF/SWF evidence": "Consolidated Retirement Fund for Local Government (CRF)",
     "Decision": "Include",
-    "Audit confidence": "High",
     "Rationale": "Local infrastructure partnership.",
     "Source URLs": "https://crfund.co.za/wp-content/uploads/2026/01/Annual-financial-statements-30-June-2025-26-01-2026.pdf#page=83"
   },
@@ -16908,7 +16300,6 @@ const DATASET = {
     "Vehicle / entity": "SA SME Fund of VC Funds",
     "Column H / named African PF/SWF evidence": "Consolidated Retirement Fund for Local Government (CRF)",
     "Decision": "Include",
-    "Audit confidence": "High",
     "Rationale": "Venture capital fund of funds. DSTI identifies CRF ticket separately from vehicle total. PIC also participated.",
     "Source URLs": "https://crfund.co.za/wp-content/uploads/2026/01/Annual-financial-statements-30-June-2025-26-01-2026.pdf#page=83"
   },
@@ -16918,7 +16309,6 @@ const DATASET = {
     "Vehicle / entity": "Vantage Mezzanine III Pan Africa Sub Fund",
     "Column H / named African PF/SWF evidence": "Consolidated Retirement Fund for Local Government (CRF)",
     "Decision": "Include",
-    "Audit confidence": "High",
     "Rationale": "Foreign instrument and Regulation 28 schedules identify III at ZAR 141,243,946 carrying value. Commitment schedule labels it II and reports ZAR 153,116,000. Ticket pending reconciliation.",
     "Source URLs": "https://crfund.co.za/wp-content/uploads/2026/01/Annual-financial-statements-30-June-2025-26-01-2026.pdf#page=83"
   },
@@ -16928,7 +16318,6 @@ const DATASET = {
     "Vehicle / entity": "Project Shiprite (Takoradi Floating Dock)",
     "Column H / named African PF/SWF evidence": "Petra Pension Schemes",
     "Decision": "Include",
-    "Audit confidence": "High",
     "Rationale": "Project closed 10 November. USD 137m is total project cost. Individual schemes and Petra tranche undisclosed.",
     "Source URLs": "https://pidg.org/pidg-funding-enables-usd-137m-maritime-infrastructure-project-in-ghana/"
   },
@@ -16938,7 +16327,6 @@ const DATASET = {
     "Vehicle / entity": "Eastern and Southern African Trade and Development Bank (TDB)",
     "Column H / named African PF/SWF evidence": "Fundo Soberano de Angola (FSDEA)",
     "Decision": "Include",
-    "Audit confidence": "High",
     "Rationale": "Acquisition cost for 0.20% of share capital.",
     "Source URLs": "https://fundosoberano.ao/PublicFiles/Files/6/SubContent/1fd7afcc-5cde-4ef9-8f84-5bdc9f686f08.pdf"
   },
@@ -16948,7 +16336,6 @@ const DATASET = {
     "Vehicle / entity": "Africa Finance Corporation (AFC)",
     "Column H / named African PF/SWF evidence": "Fundo Soberano de Angola (FSDEA)",
     "Decision": "Include",
-    "Audit confidence": "High",
     "Rationale": "Acquisition cost for 0.54% of share capital.",
     "Source URLs": "https://fundosoberano.ao/PublicFiles/Files/6/SubContent/1fd7afcc-5cde-4ef9-8f84-5bdc9f686f08.pdf"
   },
@@ -16958,7 +16345,6 @@ const DATASET = {
     "Vehicle / entity": "African Export-Import Bank (Afreximbank)",
     "Column H / named African PF/SWF evidence": "Fundo Soberano de Angola (FSDEA)",
     "Decision": "Include",
-    "Audit confidence": "High",
     "Rationale": "Acquisition cost for 0.19% of share capital.",
     "Source URLs": "https://fundosoberano.ao/PublicFiles/Files/6/SubContent/1fd7afcc-5cde-4ef9-8f84-5bdc9f686f08.pdf"
   },
@@ -16968,7 +16354,6 @@ const DATASET = {
     "Vehicle / entity": "FG Gold Limited (Baomahun gold project)",
     "Column H / named African PF/SWF evidence": "Fundo Soberano de Angola (FSDEA)",
     "Decision": "Include",
-    "Audit confidence": "High",
     "Rationale": "Equity investment announced October 2024. Existing shareholders included Boxmoor Hills DMCC and Eagle Eye Asset Holdings Pte Ltd.",
     "Source URLs": "https://fundosoberano.ao/PublicFiles/Files/6/SubContent/1fd7afcc-5cde-4ef9-8f84-5bdc9f686f08.pdf"
   },
@@ -16978,7 +16363,6 @@ const DATASET = {
     "Vehicle / entity": "Dege Eco Village (Hifadhi Builders Limited)",
     "Column H / named African PF/SWF evidence": "National Social Security Fund (NSSF Tanzania)",
     "Decision": "Include",
-    "Audit confidence": "High",
     "Rationale": "JV launched January 2014 with Azimio. Original agreed NSSF interest 45%. USD 129m is cumulative deployment. Project stalled and sale efforts resumed in 2026.",
     "Source URLs": "https://nao.go.tz/uploads/PUBLIC-AUTHORITIES-OTHER-BODIES-GENERAL-REPORTS-2016-2017.pdf#page=116"
   },
@@ -16988,7 +16372,6 @@ const DATASET = {
     "Vehicle / entity": "ALP Industrial REIT",
     "Column H / named African PF/SWF evidence": "County Pension Fund (CPF Financial Services)",
     "Decision": "Include",
-    "Audit confidence": "Medium",
     "Rationale": "Kenyan pension participation confirmed to the project team. County Pension Fund attribution is inferred: ALP lists Equity Nominees Limited A/C 00132 with 1,000,000 units (2.5%) at 30 June 2026; Acorn separately identifies the same nominee account as County Pension Fund. ALP-specific beneficial ownership and subscription amount remain unverified.",
     "Source URLs": "https://www.alp.africa/half-year-report-2026.pdf#page=13"
   },
@@ -16998,7 +16381,6 @@ const DATASET = {
     "Vehicle / entity": "NSIA Banque Benin 2025–2030 securitization (Keur Samba)",
     "Column H / named African PF/SWF evidence": "Local and regional pension funds (unnamed)",
     "Decision": "Include",
-    "Audit confidence": "High",
     "Rationale": "IFC confirms pension funds participated among local and regional investors. Scheme names, domiciles, number and tickets are undisclosed. XOF 52bn (USD 90.4m) is the total issue. Keur Samba issued the bond for NSIA Banque Benin. IFC invested nearly XOF 14bn, and BOAD and BII invested nearly XOF 8bn each.",
     "Source URLs": "https://www.ifc.org/en/pressroom/2025/ifc-boad-and-bii-invest-in-west-africa-s-first-multi-country-securitization-to-boo"
   },
@@ -17008,7 +16390,6 @@ const DATASET = {
     "Vehicle / entity": "Ninety One Africa Credit Opportunities Fund 2 (ACO II)",
     "Column H / named African PF/SWF evidence": "Consolidated Retirement Fund for Local Government (CRF)",
     "Decision": "Include",
-    "Audit confidence": "High",
     "Rationale": "CRF reports a ZAR 6,257,222 holding at 30 June 2025. Original subscription amount and date are undisclosed. The fund first closed in 2019.",
     "Source URLs": "https://crfund.co.za/wp-content/uploads/2026/01/Annual-financial-statements-30-June-2025-26-01-2026.pdf#page=91"
   }
@@ -17024,7 +16405,6 @@ const DATASET = {
     "Geographic focus": "Sub-Saharan Africa",
     "Vintage / year": "2019",
     "Fund size / commitment evidence": "DGGF says AFSF reached USD 84m; BII page says total commitments USD 90m",
-    "Confidence": "H",
     "Recommended action": "Already added to Commitments, Fund Vehicles, Source Library, Inclusion Audit, and DFI/Other LP patterns.",
     "Evidence summary": "DGGF names PIC on behalf of GEPF in first-round investors alongside DFIs and DGGF; BII confirms CDC invested alongside PIC and DFI group.",
     "Primary source URL": "https://english.dggf.nl/latest/news/2019/01/24/zebu-s-africa-food-security-fund-a-dggf-investee-reaches-total-fund-size-of-usd-84-million",
@@ -17042,7 +16422,6 @@ const DATASET = {
     "Geographic focus": "Pan-Africa",
     "Vintage / year": "2007",
     "Fund size / commitment evidence": "AfDB says target up to USD 450m initially; DBSA annual report says first close in Sep 2007 at USD 625m and DBSA committed USD 100m.",
-    "Confidence": "H",
     "Recommended action": "Add to Commitments and Fund Vehicles if historical scope includes older infrastructure funds; likely multiple African PF/SWF LP rows or a single aggregate historical PAIDF row.",
     "Evidence summary": "AfDB page names PIC/GEPF and EPPF as potential/reputable investors and PIC as chief sponsor; DBSA annual report says DBSA invested alongside PIC, AfDB, and SSNIT.",
     "Primary source URL": "https://www.afdb.org/en/news-and-events/pan-african-infrastructure-development-fund-paidf-afdb-group-proposes-us-50-million-investment-in-paidf-3476",
@@ -17060,7 +16439,6 @@ const DATASET = {
     "Geographic focus": "South Africa",
     "Vintage / year": "2026",
     "Fund size / commitment evidence": "R500m / about USD 30m commitments to date; final close targeted June 2026.",
-    "Confidence": "H",
     "Recommended action": "Added to Commitments Database, Fund Vehicles, Source Library, Inclusion Audit, and DFI/Other LP patterns where applicable.",
     "Evidence summary": "Hlayisani and multiple trade sources say Fund II is anchored by PIC and SA SME Fund with R500m committed to date.",
     "Primary source URL": "https://hlayisani.com/",
@@ -17078,7 +16456,6 @@ const DATASET = {
     "Geographic focus": "South Africa",
     "Vintage / year": "2008",
     "Fund size / commitment evidence": "DBSA annual report says capitalisation R850m; DBSA provided R100m.",
-    "Confidence": "M-H",
     "Recommended action": "Review whether the vehicle is in scope as alternatives/fund LP; likely add if historical South Africa domestic PE vehicles are included.",
     "Evidence summary": "DBSA annual report identifies Medu II investors including EPPF, PIC, CDC, FMO and DBSA.",
     "Primary source URL": "https://www.dbsa.org/sites/default/files/media/documents/2021-09/DBSA%20and%20Development%20Fund%20Annual%20Reports%202008.pdf",
@@ -17096,7 +16473,6 @@ const DATASET = {
     "Geographic focus": "Egypt, Kenya, Morocco, Rwanda, South Africa / Africa",
     "Vintage / year": 2026,
     "Fund size / commitment evidence": "USD 500m target; proposed IFC commitment only.",
-    "Confidence": "M-H",
     "Recommended action": "Keep in Pipeline & Mandates; do not count in confirmed commitments until first close or official RSSB commitment evidence is public.",
     "Evidence summary": "IFC disclosure and local/trade coverage show Fund II is proposed/raising and follows the RSSB/QIA-anchored Fund I; no official RSSB Fund II commitment evidence located in this audit.",
     "Primary source URL": "https://www.newtimes.co.rw/article/36220/news/featured/world-banks-ifc-to-back-admaius-500-million-virunga-africa-fund-ii",
@@ -17114,7 +16490,6 @@ const DATASET = {
     "Geographic focus": "Africa",
     "Vintage / year": 2022,
     "Fund size / commitment evidence": "KIFC article cites USD 350m domiciliation as part of USD 600m attracted to KIFC.",
-    "Confidence": "M",
     "Recommended action": "Exclude from confirmed commitments and funds unless a named African PF/SWF allocator commitment is found.",
     "Evidence summary": "This explains a likely false-positive KIFC search result: KIFC-domiciled fund, but no named African PF/SWF LP evidence.",
     "Primary source URL": "https://kifc.rw/how-kigali-international-financial-centre-aims-to-fast-track-rwanda-as-a-preferred-financial-centre-for-investments-in-africa/",
@@ -17132,7 +16507,6 @@ const DATASET = {
     "Geographic focus": "Regional Africa",
     "Vintage / year": 2022,
     "Fund size / commitment evidence": "KIFC article cites USD 10m SPV.",
-    "Confidence": "M",
     "Recommended action": "Exclude from confirmed commitments; only revisit if a pension fund or SWF LP is publicly named.",
     "Evidence summary": "Useful negative-control result from KIFC domiciliation searches; not every KIFC vehicle is in scope for the dashboard.",
     "Primary source URL": "https://kifc.rw/how-kigali-international-financial-centre-aims-to-fast-track-rwanda-as-a-preferred-financial-centre-for-investments-in-africa/",
@@ -17150,7 +16524,6 @@ const DATASET = {
     "Geographic focus": "Ethiopia / international listed issuer",
     "Vintage / year": 2025,
     "Fund size / commitment evidence": "USD 3m private placement; 7.4% ownership stake.",
-    "Confidence": "H",
     "Recommended action": "Decide whether listed-company private placement by an African SWF into an Ethiopia-linked mining company belongs in Commitments Database or remains out of PE/infra fund scope.",
     "Evidence summary": "Issuer and multiple local sources report EIH first international investment in Akobo Minerals; this is public direct-equity evidence but not a fund LP commitment.",
     "Primary source URL": "https://news.cision.com/akobo-minerals-ab/r/akobo-minerals-secures-ethiopian-sovereign-fund-s-first-international-investment,c4216389",
@@ -17168,7 +16541,6 @@ const DATASET = {
     "Geographic focus": "Morocco",
     "Vintage / year": 2021,
     "Fund size / commitment evidence": "Vehicle names and commitment sizes not resolved in initial sweep.",
-    "Confidence": "M",
     "Recommended action": "Research AMMC OPCI register and CMR reports for named vehicles; likely exclude unless real-estate vehicles are brought into dashboard scope.",
     "Evidence summary": "CMR appears to have diversified into OPCI real-estate vehicles, but no named allocator-to-fund commitment row is yet available.",
     "Primary source URL": "https://leseco.ma/business/retraite-la-cmr-diversifie-ses-placements.html",
@@ -17186,7 +16558,6 @@ const DATASET = {
     "Geographic focus": "Morocco",
     "Vintage / year": 2023,
     "Fund size / commitment evidence": "Mandate evidence only; no named investment vehicle or ticket size found in initial sweep.",
-    "Confidence": "M-H",
     "Recommended action": "Keep out of Commitments Database until underlying vehicle/deal commitments are named; use as lead for CDG Invest/RCAR public-document review.",
     "Evidence summary": "Official RCAR report supports an unlisted-participation mandate but not a specific allocator-to-vehicle commitment.",
     "Primary source URL": "https://www.rcar.ma/uploads/rapport_dactivites/RA%20CNRA%20RCAR%202023%20VFr.pdf",
@@ -17204,7 +16575,6 @@ const DATASET = {
     "Geographic focus": "Pan-Africa / Africa",
     "Vintage / year": "2024/25",
     "Fund size / commitment evidence": "GEPF annual report confirms approved allocation; Ninety One first close USD 260m; GEPF amount not disclosed.",
-    "Confidence": "H",
     "Recommended action": "Added to Commitments Database, Source Library, Inclusion Audit, and fund-level co-investor view.",
     "Evidence summary": "Official GEPF report names a specific African private credit fund allocation approved in FY2024/25; GP/DFI sources confirm ACO Fund 3 first close and co-investor base.",
     "Primary source URL": "https://gepf.co.za/wp-content/uploads/2025/11/GEPF_AR_2025_digital.pdf",
@@ -17222,7 +16592,6 @@ const DATASET = {
     "Geographic focus": "Morocco",
     "Vintage / year": 2024,
     "Fund size / commitment evidence": "Part of 2024 state asset sale proceeds; CNSS vehicle size not isolated in initial sweep.",
-    "Confidence": "M",
     "Recommended action": "Search AMMC OPCI register and state-domain annual report for vehicle name and transaction size; likely exclude unless real estate/OPCI vehicles are in scope.",
     "Evidence summary": "CNSS joined CDG/CMR as institutional investor in dedicated OPCI structure for state asset acquisitions, but named vehicle details are unresolved.",
     "Primary source URL": "https://medias24.com/2025/07/15/financements-innovants-35-mmdh-en-2024/",

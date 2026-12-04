@@ -29,6 +29,16 @@ def safe_val(v):
 def sheet_to_records(sheet_name, header_row=0):
     df = xl.parse(sheet_name, header=header_row)
     df.columns = [str(c).strip() for c in df.columns]
+    # Confidence ratings are internal workbook metadata.
+    df = df.drop(columns=["Confidence", "Pipeline confidence", "Audit confidence"], errors="ignore")
+    if "Used for" in df:
+        df["Used for"] = df["Used for"].replace(
+            " with confidence M[.]$", ".", regex=True
+        )
+    if "Co-investor pattern note" in df:
+        df["Co-investor pattern note"] = df["Co-investor pattern note"].str.replace(
+            "(M confidence per Pension Policy International)", "(per Pension Policy International)", regex=False
+        )
     df = df.dropna(how='all')
     records = []
     for _, row in df.iterrows():
